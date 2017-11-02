@@ -41,7 +41,7 @@ float: _data_ - The new value for the stat.
 int: 1 if setting the value succeeds; otherwise 0.
 
 # UpdateAvgRateStat
-Updates an AVGRATE stat with new values.
+Updates an AVGRATE stat with new values.  The value of these fields can be read with GetStatFloat.
 
 **Parameters**  
 string: _name_ - The stat name within the API.  
