@@ -1,7 +1,8 @@
-1. [Home](Home)
-1. Command Reference
-    1. [General Commands](General-Commands)
-    1. User Stats Commands
-        1. Request and Store
-        2. Achievements
-        3. Setters and Getters
+# Table of Contents
+* [[Home]]
+* Command Reference
+  * [General Commands](General-Commands)
+  * User Stats Commands
+    * [[Request and Store]]
+    * [[Achievements]]
+    * [[Setters and Getters]]
