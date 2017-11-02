@@ -37,6 +37,23 @@ string: _id_ - The achievement ID.
 **Returns**  
 int: 1 when the call succeeds; otherwise 0.
 
+# IndicateAchievementProgress
+Raises a notification about achievemnt progress for progress stat achievements.
+The notification only shows when current progress is less than the max.
+
+SetStat still needs to be used to set the progress stat value.
+
+Steamworks documentation suggests only using this at intervals in the progression rather than every step of the way.  
+ie: Every 25 wins out of 100.
+
+**Parameters**  
+string: _id_ - The achievement ID.  
+int: _curProgress_ - The current progress toward the achievement.  
+int: _maxProgress_ - The maximum progress for this achievement.
+
+**Returns**  
+int: 1 when the call succeeds; otherwise 0.
+
 # ClearAchievement
 _This method is generally just for testing purposes._
 
