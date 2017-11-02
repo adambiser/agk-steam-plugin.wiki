@@ -41,11 +41,12 @@ if Steam.Init()
 			inc numWins
 			Steam.SetStatInt("NumGames", numGames)
 			Steam.SetStatInt("NumWins", numWins)
-			// Give the user the win one game achivement if they don't have it.
+			// Give the win one game achievement.
 			if not Steam.GetAchievement("ACH_WIN_ONE_GAME")
 				Steam.SetAchievement("ACH_WIN_ONE_GAME")
 			endif
-			// Store all stats online.  Will also notify user of achievement.
+			// Store all stats online.
+			// Will also notify user of achievement.
 			Steam.StoreStats()
 		endif
 	endif
