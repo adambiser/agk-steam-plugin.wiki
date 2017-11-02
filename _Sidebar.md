@@ -1,5 +1,6 @@
 # Table of Contents
 * [[Home]]
+* [[Asynchronous Callbacks]]
 * Command Reference
   * [General Commands](General-Commands)
   * User Stats Commands
