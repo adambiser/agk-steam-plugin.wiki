@@ -10,27 +10,6 @@ Once that is done, the Steam API needs to be initialized by calling `Init()`.  I
 
 At the end of your program, you should call `Shutdown()` to shut down the Steam API.
 
-# Asynchronous Callbacks
-
-The Steam API has a lot of asynchronous callbacks which means that just because `RequestStats()` (or `Init()`) was called doesn't mean that the user stats have actually been initialized when the call finishes.
-
-One way to handle these situations is to set up a loop that calls `RunCallbacks()`, which gives all callbacks a chance to run, and then checks `StatsInitialized()` to see when users stats are loaded.  It would probably be a good idea to give this loop some sort of timeout timer to prevent the app from hanging.
-
-_Example timeout loop waiting for a callback to finish:_
-```
-timeout as float
-timeout = Timer() + 2 // Wait no more than 2 seconds.
-while Timer() < timeout
-	// Allow callbacks to run.
-	Steam.RunCallbacks()
-	// Exit the loop when the user stats are ready.
-	if Steam.StatsInitialized()
-		exit
-	endif
-	Sleep(100)
-endwhile
-```
-
 # Achievements
 
 First they need to be added to your project through the Steamworks site.  After that, they are pretty simple to implement.
