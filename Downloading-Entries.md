@@ -11,7 +11,7 @@ int: 1
 # DownloadingLeaderboardEntries
 
 **Returns**  
-int: 1
+int: 1 when DownloadLeaderboardEntries has been called but the callback has not yet finished; otherwise 0.
 
 # GetNumLeaderboardEntries
 
