@@ -1,5 +1,8 @@
 # UploadLeaderboardScore
+**This command is asynchronous.**
+
 Uploads a score to a leaderboard.
+Check UploadingLeaderboardScore and LeaderboardScoreStored to see when the score has been uploaded.
 
 **Parameters**  
 int: _handle_ - The handle of the leaderboard.
