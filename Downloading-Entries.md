@@ -1,40 +1,42 @@
-# DownloadLeaderboardEntries,I,IIII,DownloadLeaderboardEntries,0,0,0,0,0
+# DownloadLeaderboardEntries
 **Parameters**  
 int: _handle_ - The handle of the leaderboard.
-int: _score_ - The score to upload.
+int: _score_ - 
+int: _score_ - 
+int: _score_ - 
 
 **Returns**  
 int: 1
 
-# DownloadingLeaderboardEntries,I,0,DownloadingLeaderboardEntries,0,0,0,0,0
+# DownloadingLeaderboardEntries
 
 **Returns**  
 int: 1
 
-# GetNumLeaderboardEntries,I,0,GetNumLeaderboardEntries,0,0,0,0,0
+# GetNumLeaderboardEntries
 
 **Returns**  
 int: 1
 
-# GetLeaderboardEntryGlobalRank,I,I,GetLeaderboardEntryGlobalRank,0,0,0,0,0
+# GetLeaderboardEntryGlobalRank
 
 **Parameters**  
 int: _index_ - The 0-based entry index.
 
 **Returns**  
-int: 1
+int: The entry's rank.
 
-# GetLeaderboardEntryScore,I,I,GetLeaderboardEntryScore,0,0,0,0,0
+# GetLeaderboardEntryScore
 
 **Parameters**  
 int: _index_ - The 0-based entry index.
 
 **Returns**  
-int: 1
+int: The entry's score.
 
-# GetLeaderboardEntryPersonaName,S,I,GetLeaderboardEntryPersonaName,0,0,0,0,0
+# GetLeaderboardEntryPersonaName
 **Parameters**  
 int: _index_ - The 0-based entry index.
 
 **Returns**  
-string: The entry Steam ID.
+string: The entry's Steam ID.
