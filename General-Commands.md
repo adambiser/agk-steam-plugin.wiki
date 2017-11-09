@@ -28,6 +28,12 @@ Checks to see whether the user is logged on to Steam.
 **Returns**  
 int: 1 when the user is logged on; otherwise 0.
 
+# GetPersonaName
+Gets the current user's Steam ID.
+
+**Returns**  
+string: The current user's Steam ID.
+
 # RunCallbacks
 Allows asynchronous Steam API calls to handle any new results.
 Can be called each frame.
