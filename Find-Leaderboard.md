@@ -3,6 +3,9 @@ In order to use a leaderboard, its handle must first be retrieved from the serve
 # FindLeaderboard
 **This command is asynchronous.**
 
+Sends a request to find the handle for a leaderboard.
+Check FindingLeaderboard and GetLeaderboardHandle to see when the handle has been found.
+
 **Parameters**  
 string: _name_ - The name of the leaderboard to find.
 
