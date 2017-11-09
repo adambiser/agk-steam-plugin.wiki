@@ -4,7 +4,7 @@ In order to use a leaderboard, its handle must first be retrieved from the serve
 **This command is asynchronous.**
 
 **Parameters**  
-int: _name_ - The name of the leaderboard to find.
+string: _name_ - The name of the leaderboard to find.
 
 **Returns**  
 int: 1 when sending the request to find the leaderboard succeeds; otherwise 0.
