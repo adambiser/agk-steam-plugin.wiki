@@ -10,7 +10,7 @@ int: 1 if the
 # UploadingLeaderboardScore
 
 **Returns**  
-int: 1 when FindLeaderboard has been called but the callback has not yet finished; otherwise 0.
+int: 1 when UploadLeaderboardScore has been called but the callback has not yet finished; otherwise 0.
 
 # LeaderboardScoreStored
 
