@@ -7,3 +7,7 @@
     * [[Request and Store]]
     * [[Achievements]]
     * [[Setters and Getters]]
+  * Leaderboard Commands
+    * [[Find Leaderboard]]
+    * [[Uploading Scores]]
+    * [[Downloading Entries]]
