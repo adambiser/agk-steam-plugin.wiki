@@ -21,25 +21,33 @@ Gets whether the uploaded score was successfully received by the server leaderbo
 int: 1 when successfully received; otherwise 0.
 
 # LeaderboardScoreChanged
+**This command should only be called when LeaderboardScoreStored returns 1.**
+
 Gets whether the uploaded score caused the user's leaderboard entry to change or not.
 
 **Returns**  
 int: 1 if the score in the leaderboard changed.  0 if the existing score was better.
 
 # GetLeaderboardUploadedScore
-Gets the uploaded score (set by UploadLeaderboardScore).
+**This command should only be called when LeaderboardScoreStored returns 1.**
+
+Gets the uploaded score returned by the UploadLeaderboardScore callback.
 
 **Returns**  
 int: The uploaded score that was attempted to set.
 
 # GetLeaderboardGlobalRankNew
-Gets the new global rank of the user in this leaderboard.
+**This command should only be called when LeaderboardScoreStored returns 1.**
+
+Gets the new global rank of the user in this leaderboard returned by the UploadLeaderboardScore callback
 
 **Returns**  
 int: The new global rank of the user in this leaderboard.
 
 # GetLeaderboardGlobalRankPrevious
-Gets the previous global rank of the user in this leaderboard.
+**This command should only be called when LeaderboardScoreStored returns 1.**
+
+Gets the previous global rank of the user in this leaderboard returned by the UploadLeaderboardScore callback
 
 **Returns**  
 int: The previous global rank of the user in this leaderboard; 0 if the user had no existing entry.
