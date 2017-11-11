@@ -20,7 +20,7 @@ Each callback in this plugin has a method that returns its current state.  The c
 ### Example
 ```
 errorReported as integer // Flag so the error is reported once and not each frame.
-needToStoreStats as integer // Flag so StoreStats is not called every time the callback goes into an idle state.
+needToStoreStats as integer // Flag so StoreStats is called only when needed.
 do
 	// Game logic...
 	Sync()
