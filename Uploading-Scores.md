@@ -4,7 +4,19 @@
 Uploads a score to a leaderboard.
 
 **Parameters**  
-int: _handle_ - The handle of the leaderboard.
+int: _handle_ - The handle of the leaderboard.  
+int: _score_ - The score to upload.
+
+**Returns**  
+int: 1 if the request to upload the score succeeds; otherwise 0.
+
+# UploadLeaderboardScoreForceUpdate
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
+
+Uploads a score to a leaderboard.  Forces the server to accept the uploaded score.
+
+**Parameters**  
+int: _handle_ - The handle of the leaderboard.  
 int: _score_ - The score to upload.
 
 **Returns**  
