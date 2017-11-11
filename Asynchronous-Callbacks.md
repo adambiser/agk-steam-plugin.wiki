@@ -42,7 +42,8 @@ do
 				Message("StatsStored: " + str(Steam.StatsStored()))
 			endcase
 			case STATE_SERVER_ERROR, STATE_CLIENT_ERROR
-				// Report the error.  Maybe add code to try storing again...
+				// Report the error.
+				// Maybe add code to try storing again...
 				if not errorReported
 					errorReported = 1
 					Message("Error storing user stats.")
