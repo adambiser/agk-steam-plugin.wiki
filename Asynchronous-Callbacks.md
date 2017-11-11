@@ -30,7 +30,7 @@ do
 		// Process StoreStats.
 		select Steam.GetStoreStatsCallbackState()
 			case STATE_IDLE // Only StoreStats when in this state.
-				if needToStoreStats // This flag is set by game logic.
+				if needToStoreStats // Flag set by game logic.
 					Steam.StoreStats()
 				endif
 			endcase
