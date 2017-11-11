@@ -1,8 +1,7 @@
 # UploadLeaderboardScore
-**This command is asynchronous.**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
 Uploads a score to a leaderboard.
-Check UploadingLeaderboardScore and LeaderboardScoreStored to see when the score has been uploaded.
 
 **Parameters**  
 int: _handle_ - The handle of the leaderboard.
@@ -11,11 +10,11 @@ int: _score_ - The score to upload.
 **Returns**  
 int: 1 if the request to upload the score succeeds; otherwise 0.
 
-# UploadingLeaderboardScore
-Returns the state of the UploadLeaderboardScore callback. Once the callback finishes, check LeaderboardScoreStored to see whether it succeeded.
+# GetFindLeaderboardCallbackState
+Returns the state of the UploadLeaderboardScore callback.
 
 **Returns**  
-int: 1 when UploadLeaderboardScore has been called but the callback has not yet finished; otherwise 0.
+int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
 
 # LeaderboardScoreStored
 Gets whether the uploaded score was successfully received by the server leaderboard.
