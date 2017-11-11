@@ -1,5 +1,5 @@
 # DownloadLeaderboardEntries
-**This command is asynchronous.**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
 Downloads entries from a leaderboard.
 While the Steam API allows any number of entries to be downloaded, this plugin has a limit of 10 entries.
@@ -13,11 +13,11 @@ int: _nRangeEnd_ - The last index to retrieve entries for relative to eLeaderboa
 **Returns**  
 int: 1
 
-# DownloadingLeaderboardEntries
-Returns the state of the DownloadLeaderboardEntries callback. Once the callback finishes, check GetNumLeaderboardEntries to see whether it succeeded.
+# GetDownloadLeaderboardEntriesCallbackState
+Returns the state of the DownloadLeaderboardEntries callback.
 
 **Returns**  
-int: 1 when DownloadLeaderboardEntries has been called but the callback has not yet finished; otherwise 0.
+int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
 
 # GetNumLeaderboardEntries
 Gets the number of leaderboard entries returned by the DownloadLeaderboardEntries callback.  Limited to 10.
