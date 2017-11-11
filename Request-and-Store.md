@@ -1,19 +1,18 @@
 # RequestStats
-**This command is asynchronous.**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
 Sends a request for user stats to Steam.
-Check RequestingStats and StatsInitialized to see when the user stats have been initialized.
 
-This command is called within Init so AGK code will likely never need to call this command explicitly.
+**This command is called within Init so AGK code will likely never need to call this command explicitly.**
 
 **Returns**  
 int: 1 when sending the request succeeds; otherwise 0.  This is not an indication of whether user stats are initialized.  See StatsInitialized.
 
-# RequestingStats
-Returns the state of the RequestStats callback.  Once the callback finishes, check StatsInitialized to see whether it succeeded.
+# GetRequestStatsCallbackState
+Returns the state of the RequestStats callback.
 
 **Returns**  
-int: 1 when RequestStats has been called but the callback has not yet finished; otherwise 0.
+int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
 
 # StatsInitialized
 Checks to see whether user stats have been initialized after a RequestStats call.
@@ -22,19 +21,17 @@ Checks to see whether user stats have been initialized after a RequestStats call
 int: 1 when users stats are initialized; otherwise 0.
 
 # StoreStats
-**This command is asynchronous.**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
 Stores user stats online.
-Check StoringStats and StatsStored to see when user stats have been stored online.
 
 **Returns**  
 int: 1 when sending the request to store user stats succeeds; otherwise 0.
 
 # ResetAllStats
-**This command is asynchronous.**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
 Resets user stats and optionally all achievements.  This command also triggers the StoreStats callback.
-Check StoringStats and StatsStored to see when user stats have been cleared online.
 
 **Parameters**  
 int: _bAchievementsToo_ - When set to 1, achievements are also cleared.
@@ -42,11 +39,11 @@ int: _bAchievementsToo_ - When set to 1, achievements are also cleared.
 **Returns**  
 int: 1 when sending the request to clear user stats succeeds; otherwise 0.
 
-# StoringStats
-Returns the state of the StoreStats callback.  Once the callback finishes, check StatsStored to see whether it succeeded.
+# GetStoreStatsCallbackState
+Returns the state of the StoreStats callback.
 
 **Returns**  
-int: 1 when StoreStats or ResetAllStats has been called but the callback has not yet finished; otherwise 0.
+int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
 
 # StatsStored
 Checks to see whether user stats have been stored online.
