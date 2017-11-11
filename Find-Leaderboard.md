@@ -1,10 +1,9 @@
 In order to use a leaderboard, its handle must first be retrieved from the server.
 
 # FindLeaderboard
-**This command is asynchronous.**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
 Sends a request to find the handle for a leaderboard.
-Check FindingLeaderboard and GetLeaderboardHandle to see when the handle has been found.
 
 **Parameters**  
 string: _name_ - The name of the leaderboard to find.
@@ -12,12 +11,11 @@ string: _name_ - The name of the leaderboard to find.
 **Returns**  
 int: 1 when sending the request to find the leaderboard succeeds; otherwise 0.
 
-# FindingLeaderboard
+# GetFindLeaderboardCallbackState
 Returns the state of the FindLeaderboard callback.
-Once the callback finishes, check GetLeaderboardHandle to see whether it succeeded.
 
 **Returns**  
-int: 1 when FindLeaderboard has been called but the callback has not yet finished; otherwise 0.
+int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
 
 # GetLeaderboardHandle
 Gets the handle to the leaderboard requested with FindLeaderboard.
