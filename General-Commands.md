@@ -14,6 +14,19 @@ Gets whether the Steam API is currently initialized.
 **Returns**  
 int: 1 when the Steam API is initialized; otherwise 0.
 
+# RestartAppIfNecessary
+**When used, this command should be called near the beginning of the starting process and should be called before Init.**
+
+Tests to see if the game has been started through the Steam Client.
+
+Effectively serves as a basic DRM by forcing the game to be started by the Steam Client.
+
+**Parameters**  
+int: _unOwnAppID_ - This app's sppid.
+
+**Returns**  
+int: 1 when a new instance of the game has been started by Steam Client and this instance should close as soon as possible; otherwise 0 when the game is already running from the Steam Client.  0 will also be reported if the steam_appid.txt file exists.
+
 # GetAppID
 _This method is generally just for testing purposes since the app should already know its AppID._
 
@@ -36,4 +49,4 @@ string: The current user's Steam ID.
 
 # RunCallbacks
 Allows asynchronous Steam API calls to handle any new results.
-Can be called each frame.
+Should be called each frame sync.
