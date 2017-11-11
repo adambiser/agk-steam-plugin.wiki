@@ -1,5 +1,6 @@
 The Steam API uses a lot of asynchronous callbacks.  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow them some time to run.
 
+# States
 Each callback in this plugin has a method that returns its current state.  The constants below are the values reported by the methods.
 ```
 #constant STATE_SERVER_ERROR	-2
@@ -17,7 +18,7 @@ Each callback in this plugin has a method that returns its current state.  The c
 | STATE_RUNNING	| The callback has been started and is running, but has not finished.
 | STATE_DONE | The callback has finished and reports success. Treat this state as an event and do anything that needs to be done when the callback succeeds. <br/> **Note:** This state is only reported **one** time before the state returns to STATE_IDLE.
 
-### Example
+# Example
 ```
 errorReported as integer // Flag so the error is reported once and not each frame.
 needToStoreStats as integer // Flag so StoreStats is called only when needed.
