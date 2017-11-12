@@ -1,4 +1,4 @@
-In order to use a leaderboard, its handle must first be retrieved from the server.
+**User stats must first be requested and finish initializing before these commands can be used.**
 
 # FindLeaderboard
 **[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
@@ -10,6 +10,8 @@ string: _name_ - The name of the leaderboard to find.
 
 **Returns**  
 int: 1 when sending the request to find the leaderboard succeeds; otherwise 0.
+
+**API Reference:** [ISteamUserStats->FindLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindLeaderboard)
 
 # GetFindLeaderboardCallbackState
 Returns the state of the FindLeaderboard callback.
