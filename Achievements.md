@@ -8,6 +8,8 @@ Gets the number of achievements for the app.
 **Returns**  
 int: The number of achievements.
 
+**API Reference:** [ISteamUserStats->GetNumAchievements](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumAchievements)
+
 # GetAchievementID
 _This method is generally just for testing purposes since the app should already know the achievement IDs._
 
@@ -17,6 +19,8 @@ int: _index_ - 0-based index of the achievement.
 **Returns**  
 string: The achievement ID.
 
+**API Reference:** [ISteamUserStats->GetAchievementName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementName)
+
 # GetAchievement
 Gets whether the user has achieved this achievement.
 
@@ -25,6 +29,8 @@ string: _id_ - The achievement ID.
 
 **Returns**  
 int: 1 when the user has achieved this achievement; otherwise 0.
+
+**API Reference:** [ISteamUserStats->GetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievement)
 
 # SetAchievement
 Gives an achievement to the user.
@@ -36,6 +42,8 @@ string: _id_ - The achievement ID.
 
 **Returns**  
 int: 1 when the call succeeds; otherwise 0.
+
+**API Reference:** [ISteamUserStats->SetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#SetAchievement)
 
 # IndicateAchievementProgress
 Raises a notification about achievemnt progress for progress stat achievements.
@@ -54,6 +62,8 @@ int: _maxProgress_ - The maximum progress for this achievement.
 **Returns**  
 int: 1 when the call succeeds; otherwise 0.
 
+**API Reference:** [ISteamUserStats->IndicateAchievementProgress](https://partner.steamgames.com/doc/api/ISteamUserStats#IndicateAchievementProgress)
+
 # ClearAchievement
 _This method is generally just for testing purposes._
 
@@ -66,3 +76,5 @@ string: _id_ - The achievement ID.
 
 **Returns**  
 int: 1 when the call succeeds; otherwise 0.
+
+**API Reference:** [ISteamUserStats->ClearAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#ClearAchievement)
