@@ -1,5 +1,6 @@
 # RequestStats
-**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
+**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**  
+**API reference:**
 
 Sends a request for user stats to Steam.
 
@@ -7,6 +8,8 @@ Sends a request for user stats to Steam.
 
 **Returns**  
 int: 1 when sending the request succeeds; otherwise 0.  This is not an indication of whether user stats are initialized.  See StatsInitialized.
+
+**API Reference:** [ISteamUserStats->RequestUserStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestUserStats)
 
 # GetRequestStatsCallbackState
 Returns the state of the RequestStats callback.
@@ -28,6 +31,8 @@ Stores user stats online.
 **Returns**  
 int: 1 when sending the request to store user stats succeeds; otherwise 0.
 
+**API Reference:** [ISteamUserStats->StoreStats](https://partner.steamgames.com/doc/api/ISteamUserStats#StoreStats)
+
 # ResetAllStats
 **[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
@@ -38,6 +43,8 @@ int: _bAchievementsToo_ - When set to 1, achievements are also cleared.
 
 **Returns**  
 int: 1 when sending the request to clear user stats succeeds; otherwise 0.
+
+**API Reference:** [ISteamUserStats->ResetAllStats](https://partner.steamgames.com/doc/api/ISteamUserStats#ResetAllStats)
 
 # GetStoreStatsCallbackState
 Returns the state of the StoreStats callback.
