@@ -1,6 +1,5 @@
 # Table of Contents
 * [[Home]]
-* [[Plugin Installation]]
 * [[Asynchronous Callbacks]]
 * Command Reference
   * [[General Commands]]
