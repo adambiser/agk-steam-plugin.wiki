@@ -1,3 +1,5 @@
+**In order to use a leaderboard, its handle must first be retrieved from the server.**
+
 # UploadLeaderboardScore
 **[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
@@ -10,6 +12,8 @@ int: _score_ - The score to upload.
 **Returns**  
 int: 1 if the request to upload the score succeeds; otherwise 0.
 
+**API Reference:** [ISteamUserStats->UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
+
 # UploadLeaderboardScoreForceUpdate
 **[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
@@ -21,6 +25,8 @@ int: _score_ - The score to upload.
 
 **Returns**  
 int: 1 if the request to upload the score succeeds; otherwise 0.
+
+**API Reference:** [ISteamUserStats->UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
 
 # GetFindLeaderboardCallbackState
 Returns the state of the UploadLeaderboardScore callback.
