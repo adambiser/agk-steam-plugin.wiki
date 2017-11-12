@@ -1,3 +1,5 @@
+**In order to use a leaderboard, its handle must first be retrieved from the server.**
+
 # DownloadLeaderboardEntries
 **[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
 
@@ -12,6 +14,8 @@ int: _nRangeEnd_ - The last index to retrieve entries for relative to eLeaderboa
 
 **Returns**  
 int: 1
+
+**API Reference:** [ISteamUserStats->DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)
 
 # GetDownloadLeaderboardEntriesCallbackState
 Returns the state of the DownloadLeaderboardEntries callback.
