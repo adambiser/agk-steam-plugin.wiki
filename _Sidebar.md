@@ -1,8 +1,9 @@
 # Table of Contents
 * [[Home]]
+* [[Setup]]
 * [[Asynchronous Callbacks]]
 * Command Reference
-  * [General Commands](General-Commands)
+  * [[General Commands]]
   * User Stats Commands
     * [[Request and Store]]
     * [[Achievements]]
