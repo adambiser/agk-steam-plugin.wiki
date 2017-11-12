@@ -5,8 +5,12 @@ This also calls RequestStats() internally so calling code does not need to do so
 **Returns**  
 int: 1 when Steam API initialization succeeds; otherwise 0.
 
+[API reference](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_Init)
+
 # Shutdown
 Shuts down the plugin and frees memory.
+
+[API reference](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_Shutdown)
 
 # SteamInitialized
 Gets whether the Steam API is currently initialized.
@@ -27,6 +31,8 @@ int: _unOwnAppID_ - This app's sppid.
 **Returns**  
 int: 1 when a new instance of the game has been started by Steam Client and this instance should close as soon as possible; otherwise 0 when the game is already running from the Steam Client.  0 will also be reported if the steam_appid.txt file exists.
 
+[API reference](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_RestartAppIfNecessary)
+
 # GetAppID
 _This method is generally just for testing purposes since the app should already know its AppID._
 
@@ -35,11 +41,15 @@ Returns the AppID or 0 if the Steam API has not been not initialized or the AppI
 **Returns**  
 int: The AppID or 0.
 
+[API reference](https://partner.steamgames.com/doc/api/ISteamUtils#GetAppID)
+
 # LoggedOn
 Checks to see whether the user is logged on to Steam.
 
 **Returns**  
 int: 1 when the user is logged on; otherwise 0.
+
+[API reference](https://partner.steamgames.com/doc/api/ISteamUser#BLoggedOn)
 
 # GetPersonaName
 Gets the current user's Steam ID.
@@ -47,6 +57,10 @@ Gets the current user's Steam ID.
 **Returns**  
 string: The current user's Steam ID.
 
+[API reference](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
+
 # RunCallbacks
 Allows asynchronous Steam API calls to handle any new results.
 Should be called each frame sync.
+
+[API reference](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_RunCallbacks)
