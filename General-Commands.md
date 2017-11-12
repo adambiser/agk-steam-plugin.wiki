@@ -1,5 +1,5 @@
 # Init
-Initializes the Steam API.  This method should be called before attempting to do anything else with this plugin.  
+Initializes the Steam API.  This method should be called before attempting to do anything else with this plugin.
 This also calls RequestStats() internally so calling code does not need to do so. The result of the RequestStats call has no effect on the return value.
 
 **Returns**  
