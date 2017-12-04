@@ -23,41 +23,41 @@ Returns the state of the DownloadLeaderboardEntries callback.
 **Returns**  
 int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
 
-# GetNumLeaderboardEntries
+# GetDownloadedLeaderboardEntryCount
 Gets the number of leaderboard entries returned by the DownloadLeaderboardEntries callback.  Limited to 10.
 
 **Returns**  
 int: The number of leaderboard entries returned.  0 when there are no entries.
 
-# GetLeaderboardEntryGlobalRank
-**This command should only be used when GetNumLeaderboardEntries is greater than 0.**
+# GetDownloadedLeaderboardEntryGlobalRank
+**This command should only be used when GetDownloadedLeaderboardEntryCount is greater than 0.**
 
 Gets a leaderboard entry's global rank.
 
 **Parameters**  
-int: _index_ - The entry index, from 0 to GetNumLeaderboardEntries - 1.
+int: _index_ - The entry index, from 0 to GetDownloadedLeaderboardEntryCount - 1.
 
 **Returns**  
 int: The entry's rank.
 
-# GetLeaderboardEntryScore
-**This command should only be used when GetNumLeaderboardEntries is greater than 0.**
+# GetDownloadedLeaderboardEntryScore
+**This command should only be used when GetDownloadedLeaderboardEntryCount is greater than 0.**
 
 Gets a leaderboard entry's score.
 
 **Parameters**  
-int: _index_ - The entry index, from 0 to GetNumLeaderboardEntries - 1.
+int: _index_ - The entry index, from 0 to GetDownloadedLeaderboardEntryCount - 1.
 
 **Returns**  
 int: The entry's score.
 
-# GetLeaderboardEntryPersonaName
-**This command should only be used when GetNumLeaderboardEntries is greater than 0.**
+# GetDownloadedLeaderboardEntryPersonaName
+**This command should only be used when GetDownloadedLeaderboardEntryCount is greater than 0.**
 
 Gets a leaderboard entry's user name.
 
 **Parameters**  
-int: _index_ - The entry index, from 0 to GetNumLeaderboardEntries - 1.
+int: _index_ - The entry index, from 0 to GetDownloadedLeaderboardEntryCount - 1.
 
 **Returns**  
 string: The entry's Steam user name.
