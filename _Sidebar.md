@@ -9,5 +9,6 @@
     * [[Setters and Getters]]
   * Leaderboard Commands
     * [[Find Leaderboard]]
+    * [[Leaderboard Information]]
     * [[Uploading Scores]]
     * [[Downloading Entries]]
