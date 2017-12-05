@@ -3,6 +3,7 @@
 * [[Asynchronous Callbacks]]
 * Command Reference
   * [[General Commands]]
+  * [[Avatars]]
   * User Stats Commands
     * [[Request and Store]]
     * [[Achievements]]
