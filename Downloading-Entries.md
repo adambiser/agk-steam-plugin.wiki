@@ -61,3 +61,15 @@ int: _index_ - The entry index, from 0 to GetDownloadedLeaderboardEntryCount - 1
 
 **Returns**  
 string: The entry's Steam user name.
+
+# GetDownloadedLeaderboardEntryAvatar
+**This command should only be used when GetDownloadedLeaderboardEntryCount is greater than 0.**
+
+Gets a leaderboard entry's user name.
+
+**Parameters**  
+int: _index_ - The entry index, from 0 to GetDownloadedLeaderboardEntryCount - 1.  
+int: _size_ - [An avatar size.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars#avatar-sizes)
+
+**Returns**  
+int: 0 when no avatar is set, -1 when the avatar needs to download via callback, or an image handle.
