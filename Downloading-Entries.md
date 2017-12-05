@@ -65,7 +65,9 @@ string: The entry's Steam user name.
 # GetDownloadedLeaderboardEntryAvatar
 **This command should only be used when GetDownloadedLeaderboardEntryCount is greater than 0.**
 
-Gets a leaderboard entry's user name.
+Gets a leaderboard entry's avatar of the requested size.
+
+[Read this for further information on handling avatars.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars)
 
 **Parameters**  
 int: _index_ - The entry index, from 0 to GetDownloadedLeaderboardEntryCount - 1.  
@@ -73,3 +75,5 @@ int: _size_ - [An avatar size.](https://github.com/adambiser/agk-steam-plugin/wi
 
 **Returns**  
 int: 0 when no avatar is set, -1 when the avatar needs to download via callback, or an image handle.
+
+**API Reference:** [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar), [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar), [ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
