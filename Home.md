@@ -62,3 +62,6 @@ Function GiveWinAndAchievement()
 	endif
 EndFunction
 ```
+
+# Debugging with the Plugin
+In order to debug while using this plugin, place a copy of the steam_api.dll and steam_appid.txt files into the "App Game Kit 2\Tier 1\Compiler\interpreters" folder.
