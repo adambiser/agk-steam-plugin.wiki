@@ -59,6 +59,33 @@ string: The current user's Steam ID.
 
 **API Reference:** [ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
 
+# GetAvatar
+Gets the current user's avatar.
+
+**Parameters**  
+int: _size_ - [An avatar size.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars#avatar-sizes)
+
+**Returns**  
+int: [0 when no avatar is set, -1 when the avatar needs to download via callback, or an image handle.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars)
+
+**API Reference:** [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar), [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar), [ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
+
+# LoadImageFromHandle
+Loads an image from an image handle into a new image ID.
+
+**Parameters**  
+int: _handle_ - an image handle
+
+**Returns**  
+int: an image ID
+
+# LoadImageFromHandle
+Loads an image from an image handle into the given image ID.
+
+**Parameters**  
+int: _imageID_ - an image ID  
+int: _handle_ - an image handle
+
 # RunCallbacks
 Allows asynchronous Steam API calls to handle any new results.
 Should be called each frame sync.
