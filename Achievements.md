@@ -21,6 +21,50 @@ string: The achievement ID.
 
 **API Reference:** [ISteamUserStats->GetAchievementName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementName)
 
+# GetAchievementDisplayName
+Gets the localized achievement name.
+
+**Parameters**  
+string: _id_ - The achievement ID.
+
+**Returns**  
+string: the localized achievement name
+
+**API Reference:** [ISteamUserStats->GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
+
+# GetAchievementDisplayDesc
+Gets the localized achievement description.
+
+**Parameters**  
+string: _id_ - The achievement ID.
+
+**Returns**  
+string: the localized achievement description
+
+**API Reference:** [ISteamUserStats->GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
+
+# GetAchievementDisplayHidden
+Gets whether an achievement is hidden
+
+**Parameters**  
+string: _id_ - The achievement ID.
+
+**Returns**  
+int: 1 indicates that the achievement is hidden, 0 indicates that it is not hidden.
+
+**API Reference:** [ISteamUserStats->GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
+
+# GetAchievementIcon
+Gets the achievement icon for the current user's current achievement state.
+
+**Parameters**  
+string: _id_ - The achievement ID.
+
+**Returns**  
+int: 0 when no icon is set, -1 when the icon needs to download via callback, or an image handle. [Similar to how avatars work.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars)
+
+**API Reference:** [ISteamUserStats->GetAchievementIcon](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementIcon)
+
 # GetAchievement
 Gets whether the user has achieved this achievement.
 
@@ -31,6 +75,17 @@ string: _id_ - The achievement ID.
 int: 1 when the user has achieved this achievement; otherwise 0.
 
 **API Reference:** [ISteamUserStats->GetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievement)
+
+# GetAchievementUnlockTime
+Gets the time at which an achievement was unlocked, if ever.
+
+**Parameters**  
+string: _id_ - The achievement ID.
+
+**Returns**  
+int: The unload time in Unix time.
+
+**API Reference:** [ISteamUserStats->GetAchievementAndUnlockTime](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementAndUnlockTime)
 
 # SetAchievement
 Gives an achievement to the user.
