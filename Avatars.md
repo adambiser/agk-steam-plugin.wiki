@@ -1,6 +1,6 @@
 Avatars come in three sizes.  The Steam API has a command for each size, but this plugin combines them into a single command for simplicity.
 
-Avatar commands return 0 to indicate that no avatar is set and a positive number as the avatar's image handle.  Use LoadImageFromHandle to get the image from the handle.
+Avatar commands return 0 to indicate that no avatar is set and a positive number as the avatar's image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/General-Commands#loadimagefromhandle) to get the image from the handle.
 
 When requesting the large avatar, a callback might be started in which case the returned image handle will be -1 and calling code can continue to request the avatar until the command returns something other than -1.
 
