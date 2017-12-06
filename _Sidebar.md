@@ -1,9 +1,9 @@
 # Table of Contents
 * [[Home]]
 * [[Asynchronous Callbacks]]
+* [[Avatars]]
 * Command Reference
   * [[General Commands]]
-  * [[Avatars]]
   * User Stats Commands
     * [[Request and Store]]
     * [[Achievements]]
