@@ -10,6 +10,14 @@ The AGK site has [a complete guide to creating, installing, and using AGK plugin
 **Do not run the AGK IDE from the Steam client!**  
 Doing so will cause the Steam API to find and use the IDE's app id instead of your project's app id.
 
+# UTF-8
+
+Tier 1 does not appear to support UTF-8, so characters falling outside of the normal ASCII range do not display correctly.  
+Methods for which the Steam API returns a UTF-8 string which might not display correctly:
+* GetAppName
+* GetPersonaName
+* GetFriendPersonaName
+
 # Using the Plugin
 
 The first thing that needs to be done is to import the plugin into the your project:
