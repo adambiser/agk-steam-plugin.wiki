@@ -17,7 +17,9 @@ endwhile
 ```
 
 # Direct Callbacks
-Direct callbacks are a result of a function call each one has a method that returns its current state.  The constants below are the values reported by the methods.
+Direct callbacks are a result of a function call each one has a method that returns its current state.
+## States
+The constants below are the values reported by the state methods.
 ```
 #constant STATE_SERVER_ERROR	-2
 #constant STATE_CLIENT_ERROR	-1
@@ -25,7 +27,6 @@ Direct callbacks are a result of a function call each one has a method that retu
 #constant STATE_RUNNING		1
 #constant STATE_DONE		2
 ```
-## States
 | State | Meaning |
 |-------|---------|
 | STATE_SERVER_ERROR | The callback finished, but has reported an error. <br/> **Note:** The callback will report this state until an attempt to use it is made again. |
