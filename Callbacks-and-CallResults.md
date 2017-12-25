@@ -5,6 +5,8 @@ Understanding the difference between callbacks and callresults is not needed for
 Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, so each callback handled by the plugin has a method that reports its state and should be checked each frame.
 
 # Callbacks
+Callbacks report when something global has happened for which the application receives notification, such as a friend coming online.
+
 To handle callbacks, the plugin keeps internal lists that accumulate the data reported when the callback fires.  To process these lists, there is a "Has" method and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
 
 ## Example
