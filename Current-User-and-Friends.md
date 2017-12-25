@@ -91,31 +91,39 @@ integer: 0 indicates that no avatar is set and a positive number is an image han
 
 # GetFriendCount
 Gets the number of users the client knows about who meet a specified criteria.
+### Parameters
+* integer: _friendFlags_ - The [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags] to use for the call.
 ### API Reference
 * [ISteamFriends->GetFriendCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendCount)
 
 # GetFriendByIndex
 Gets the Steam ID of the user at the given index.
+GetFriendCount must be called prior to this command.
+### Parameters
+* integer: _index_ - The friend index.
+* integer: _friendFlags_ - [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags].  Must match what was used by the GetFriendCount call.
 ### API Reference
 * [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
 
 # GetFriendListJSON
 Returns an integer array as JSON that combines the GetFriendCount and GetFriendByIndex calls.
 ### Parameters
-* integer: _friendFlags__ - The flags to use for both API calls.
+* integer: _friendFlags_ - The [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags] to use for the call.
 ### Returns
 string: An integer array of steam ID handles as a JSON string.
+### API Reference
+* [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
 
 # GetFriendGamePlayedJSON
 Checks if the specified friend is in a game, and gets info about the game if they are.
 ### Parameters
-integer: _hUserSteamID_ - A steam ID handle
+* integer: _hUserSteamID_ - A steam ID handle
 ### Returns
 string: A string representation of the FriendGameInfo_t data as a type JSON.
 ```
 Type FriendGameInfo_t
 	InGame as integer // boolean
-	GameAppID as integer // CGameID handle
+	GameAppID as integer
 	GameIP as integer
 	GamePort as integer
 	QueryPort as integer
@@ -127,33 +135,57 @@ EndType
 
 # GetFriendPersonaName
 Gets the specified user's persona (display) name.
+### Parameters
+* integer: _hUserSteamID_ - A steam ID handle
+### Returns
+string: the user's name.
 ### API Reference
 * [ISteamFriends->GetFriendPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendPersonaName)
 
 # GetFriendPersonaState
 Gets the current status of the specified user.
+### Parameters
+* integer: _hUserSteamID_ - A steam ID handle
+### Returns
+integer: An [EPersonaState](https://partner.steamgames.com/doc/api/ISteamFriends#EPersonaState) value.
 ### API Reference
 * [ISteamFriends->GetFriendPersonaState](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendPersonaState)
 
 # GetFriendRelationship
 Gets a relationship to a specified user.
+### Parameters
+* integer: _hUserSteamID_ - A steam ID handle
+### Returns
+integer: An [EFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendRelationship) value.
 ### API Reference
 * [ISteamFriends->GetFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendRelationship)
 
 # GetFriendSteamLevel
 Gets the Steam level of the specified user.
 
-**Note: This will return 0 unless the level has been cached by the API.  Despite how it should behave, the Steam API does not seem to fire the PersonaStateChange_t callback when Steam levels cache.**
+**Note: This will return 0 unless the level has been cached by the API.  Despite how it appears that it should behave, the Steam API does not seem to fire the PersonaStateChange_t callback when Steam levels cache.**
+### Parameters
+* integer: _hUserSteamID_ - A steam ID handle
+### Returns
+integer: the user's Steam level or 0 if not loaded.
 ### API Reference
 * [ISteamFriends->GetFriendSteamLevel](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendSteamLevel)
 
 # GetPlayerNickname
 Gets the nickname that the current user has set for the specified user.
-
+### Parameters
+* integer: _hUserSteamID_ - A steam ID handle
+### Returns
+string: the player's nickname
 ### API Reference
 * [ISteamFriends->GetPlayerNickname](https://partner.steamgames.com/doc/api/ISteamFriends#GetPlayerNickname)
 
 # HasFriend
 Checks if the user meets the specified criteria.
+### Parameters
+* integer: _hUserSteamID_ - A steam ID handle
+* integer: _friendFlags_ - The [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags] to use for the call.
+### Returns
+integer: 1 when true, 0 when false.
 ### API Reference
 * [ISteamFriends->HasFriend](https://partner.steamgames.com/doc/api/ISteamFriends#HasFriend)
