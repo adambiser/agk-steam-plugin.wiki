@@ -43,6 +43,19 @@ int: The AppID or 0.
 
 **API Reference:**  [ISteamUtils->GetAppID](https://partner.steamgames.com/doc/api/ISteamUtils#GetAppID)
 
+# GetAppName
+_This method is part of a restricted interface that can only be used by approved apps._
+
+Returns the app name for the given appid.
+
+**Parameters**  
+int: _appid_ - The app id whose name to retrieve.
+
+**Returns**  
+string: The app name.
+
+**API Reference:**  [ISteamAppList->GetAppName](https://partner.steamgames.com/doc/api/ISteamAppList#GetAppName)
+
 # LoggedOn
 Checks to see whether the user is logged on to Steam.
 
@@ -50,41 +63,6 @@ Checks to see whether the user is logged on to Steam.
 int: 1 when the user is logged on; otherwise 0.
 
 **API Reference:**  [ISteamUser->BLoggedOn](https://partner.steamgames.com/doc/api/ISteamUser#BLoggedOn)
-
-# GetPersonaName
-Gets the current user's Steam ID.
-
-**Returns**  
-string: The current user's Steam ID.
-
-**API Reference:** [ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
-
-# GetAvatar
-Gets the current user's avatar.
-
-**Parameters**  
-int: _size_ - [An avatar size.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars#avatar-sizes)
-
-**Returns**  
-int: [0 when no avatar is set, -1 when the avatar needs to download via callback, or an image handle.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars)
-
-**API Reference:** [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar), [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar), [ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
-
-# LoadImageFromHandle
-Loads an image from an image handle into a new image ID.
-
-**Parameters**  
-int: _handle_ - an image handle
-
-**Returns**  
-int: an image ID
-
-# LoadImageFromHandle
-Loads an image from an image handle into the given image ID.
-
-**Parameters**  
-int: _imageID_ - an image ID  
-int: _handle_ - an image handle
 
 # RunCallbacks
 Allows asynchronous Steam API calls to handle any new results.
