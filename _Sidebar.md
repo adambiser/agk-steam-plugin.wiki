@@ -6,6 +6,7 @@
   * [[General Commands]]
   * [[Current User and Friends]]
   * [[Image Loading]]
+  * [[Overlay]]
   * User Stats Commands
     * [[Request and Store]]
     * [[Achievements]]
