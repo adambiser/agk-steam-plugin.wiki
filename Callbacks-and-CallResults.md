@@ -19,7 +19,7 @@ endwhile
 ```
 
 # CallResults
-CallResults are asynchronous calls that have a "CallbackState" method to report its current state and several "Get" methods to get the returned data.
+CallResults are asynchronous calls that have a "CallbackState" method to report its current state and several "Get" methods to get the returned data once it reaches its "DONE" state.
 ## States
 The constants below are the values reported by the state methods.
 ```
