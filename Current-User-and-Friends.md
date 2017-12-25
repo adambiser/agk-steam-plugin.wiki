@@ -78,7 +78,7 @@ Values for the size parameter:
 #constant AVATAR_LARGE	2 // 128x128
 ```
 **Returns:**<br>
-0 when no avatar is set, -1 when the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/General-Commands#loadimagefromhandle) to load the image from the handle.
+0 when no avatar is set, -1 when the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/Image-Loading#loadimagefromhandle) to load the image from the handle.
 <br>**API Reference:**<br>
 [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar)<br>
 [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar)<br>
