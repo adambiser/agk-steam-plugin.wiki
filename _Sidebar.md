@@ -1,7 +1,7 @@
 # Getting Started
 * [[Home]]
 * [[Installation and Usage]]
-* [[Callbacks and CallResults]]
+* [[Callbacks and Call Results]]
 * [[Known Issues]]
 # Command Reference
 * [[General Commands]]
