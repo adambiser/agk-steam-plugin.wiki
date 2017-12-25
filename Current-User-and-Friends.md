@@ -92,7 +92,7 @@ integer: 0 indicates that no avatar is set, -1 indicates that the image needs to
 # GetFriendCount
 Gets the number of users the client knows about who meet a specified criteria.
 ### Parameters
-* integer: _friendFlags_ - The [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags] to use for the call.
+* integer: _friendFlags_ - The [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags) to use for the call.
 ### API Reference
 * [ISteamFriends->GetFriendCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendCount)
 
@@ -101,14 +101,14 @@ Gets the Steam ID of the user at the given index.
 GetFriendCount must be called prior to this command.
 ### Parameters
 * integer: _index_ - The friend index.
-* integer: _friendFlags_ - [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags].  Must match what was used by the GetFriendCount call.
+* integer: _friendFlags_ - [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags).  Must match what was used by the GetFriendCount call.
 ### API Reference
 * [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
 
 # GetFriendListJSON
 Returns an integer array as JSON that combines the GetFriendCount and GetFriendByIndex calls.
 ### Parameters
-* integer: _friendFlags_ - The [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags] to use for the call.
+* integer: _friendFlags_ - The [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags) to use for the call.
 ### Returns
 string: An integer array of steam ID handles as a JSON string.
 ### API Reference
