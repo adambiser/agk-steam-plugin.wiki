@@ -1,11 +1,11 @@
-The Steam API uses a lot of asynchronous callbacks.  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow them some time to run.
+The Steam API uses a lot of asynchronous [callbacks](https://partner.steamgames.com/doc/sdk/api#callbacks) and [callresults](https://partner.steamgames.com/doc/sdk/api#callresults).  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow the callbacks and callresults some time to run.
 
-Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, each callback within the plugin has a method that reports its state and should be checked each frame.
+Understanding the difference between callbacks and callresults is not needed for using this plugin, but generally speaking, callbacks report when something global has happened for which the application receives notification, such as a friend coming online, and callresults report when information that the application requested has been loaded, such as requesting the leaderboard top 10.
 
-# Indirect Callbacks
-Some callbacks fire without being a result of a command call.  For example, there is a callback to report a friend changing their status.
+Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, so each callback handled by the plugin has a method that reports its state and should be checked each frame.
 
-For these callbacks, the plugin keeps an internal list that accumulates the data reported when the callback fires.  AGK apps interested in retrieving this data should use a while loop to check the status of the list and enumerate its data.
+# Callbacks
+To handle callbacks, the plugin keeps internal lists that accumulate the data reported when the callback fires.  To process these lists, there is a "Has" method and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
 
 ## Example
 ```
@@ -16,8 +16,8 @@ while Steam.HasAvatarImageLoaded() // Enumerate any accumulated callback data.
 endwhile
 ```
 
-# Direct Callbacks
-Direct callbacks are a result of a function call each one has a method that returns its current state.
+# CallResults
+CallResults are asynchronous calls that have a "CallbackState" method to report its current state and several "Get" methods to get the returned data.
 ## States
 The constants below are the values reported by the state methods.
 ```
