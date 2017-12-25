@@ -1,12 +1,12 @@
 # LoadImageFromHandle
 Loads an image from an image handle into a new image ID.
-### Parameters
+#### Parameters
 * integer: _handle_ - an image handle
-### Returns
+#### Returns
 integer: an image ID
 
 # LoadImageFromHandle
 Loads an image from an image handle into the given image ID.
-### Parameters
+#### Parameters
 * integer: _imageID_ - an image ID  
 * integer: _handle_ - an image handle
