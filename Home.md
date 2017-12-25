@@ -1,74 +1,17 @@
-# Installing the Plugin
-1. Add the Plugin to the AGK IDE. Copy [the SteamPlugin folder from inside the AGKPlugin folder of this project](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into the "Tier 1\Compiler\Plugins" folder where App Game Kit 2 is installed on your system.
-2. Copy [the steam_api.dll file from here](https://github.com/adambiser/agk-steam-plugin/tree/master/AGK) into your project folder.
-3. Create a steam_appid.txt file in your project folder.  This file should only contain the app id for your game that was assigned by Steamworks. 
-4. [Make the steam_api.dll and steam_appid files read only](https://www.wikihow.com/Make-a-File-Read-Only) because the IDE will try to delete them both when your game closes.  This step is only needed for running from the IDE.  Running the project straight from its EXE does not do this.
+# Welcome to the AGK Steam Plugin wiki!
 
-The AGK site has [a complete guide to creating, installing, and using AGK plugins](https://www.appgamekit.com/documentation/guides/14_plugins.htm) that you might find useful if you're new to them.
+If this is your first time using this plugin, the best thing to do is to [[read about how to install and use it.|Installation and Usage]]
 
-# Important!
-**Do not run the AGK IDE from the Steam client!**  
-Doing so will cause the Steam API to find and use the IDE's app id instead of your project's app id.
+# Command Reference
 
-# UTF-8
+Most of the commands in this plugin directly correspond to commands within the Steam API.  To make this wiki easier to maintain, these commands will simply link to the Steam API page for further information on how these are used.  This allows the command reference here to focus more on explaining how the plugin **differs** from using the Steam API directly.
 
-Tier 1 does not appear to support UTF-8 and this limitation extends to tier 1 plugins.  Characters falling outside of the normal ASCII range do not display correctly.  Methods for which the Steam API returns a UTF-8 string which might not display correctly:
-* GetAppName
-* GetPersonaName
-* GetFriendPersonaName
+## Booleans
 
-# Using the Plugin
+Since AGK does not have a boolean variable type, the plugin uses integers where 0 represents false and 1 represents true.
 
-The first thing that needs to be done is to import the plugin into the your project:
+## CSteamID
 
-`#import_plugin SteamPlugin As Steam`
+Since plugins cannot return class instances or have them as parameter values, the plugin maintains an internal array of the CSteamID objects and returns a 1-based index position that the AGK code can use instead.  These index positions are also called **handles** within the command reference.
 
-Once that is done, the Steam API needs to be initialized by calling `Init()`.  It's worth noting that `Init()` also calls `RequestStats()` internally which starts the process of getting the user stats from Steam.
-
-At the end of your program, you should call `Shutdown()` to shut down the Steam API.
-
-## Example
-Here's a bare minimum example for using the plugin.
-```
-#import_plugin SteamPlugin As Steam
-
-// RequestStats is already called within Init().
-Steam.Init()
-didStuff as integer
-do
-	Sync()
-	Steam.RunCallbacks()
-	if Steam.StatsInitialized()
-		if not didStuff
-			didStuff = 1
-			GiveWinAndAchievement()
-		endif
-	endif
-loop
-Steam.Shutdown()
-
-Function GiveWinAndAchievement()
-	// Give the user a win.
-	numGames as integer
-	numWins as integer
-	numGames = Steam.GetStatInt("NumGames")
-	numWins = Steam.GetStatInt("NumWins")
-	// GetStatInt will set the error flag if there's a problem.
-	if GetErrorOccurred()
-		Message("ERROR: " + GetLastError())
-	else
-		inc numGames
-		inc numWins
-		Steam.SetStatInt("NumGames", numGames)
-		Steam.SetStatInt("NumWins", numWins)
-		// Give the win one game achievement.
-		Steam.SetAchievement("ACH_WIN_ONE_GAME")
-		// Store all stats online.
-		// Will also notify user of achievement.
-		Steam.StoreStats()
-	endif
-EndFunction
-```
-
-# Debugging with the Plugin
-In order to debug while using this plugin, place a copy of the steam_api.dll and steam_appid.txt files into the "App Game Kit 2\Tier 1\Compiler\interpreters" folder.
+A CSteamID of 0 represents k_steamIDNil, which is a null and invalid steam ID and is useful for determining the success of some commands.
