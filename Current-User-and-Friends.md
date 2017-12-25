@@ -32,7 +32,7 @@ The SteamID handle of the user whose persona state changed
 <br>**API Reference:**<br>
 [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
-### GetPersonaStateChangedFlags
+### GetPersonaStateChangedFlags() as integer
 Returns m_nChangeFlags stored from the PersonaStateChange_t callback.
 HasPersonaStateChanged must be called prior to calling this function.
 <br>**Returns:**<br>
