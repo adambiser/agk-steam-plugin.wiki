@@ -1,12 +1,12 @@
-# Table of Contents
+# Getting Started
 * [[Home]]
 * [[Installation and Usage]]
 * [[Asynchronous Callbacks]]
-* [[Avatars]]
 * [[Known Issues]]
 # Command Reference
 * [[General Commands]]
 * [[Current User and Friends]]
+* [[Avatars]]
 * [[Image Loading]]
 * [[Overlay]]
 * User Stats Commands
