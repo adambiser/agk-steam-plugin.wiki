@@ -1,13 +1,13 @@
-The Steam API uses a lot of asynchronous [callbacks](https://partner.steamgames.com/doc/sdk/api#callbacks) and [callresults](https://partner.steamgames.com/doc/sdk/api#callresults).  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow the callbacks and callresults some time to run.
+The Steam API uses a lot of asynchronous [callbacks](https://partner.steamgames.com/doc/sdk/api#callbacks) and [call results](https://partner.steamgames.com/doc/sdk/api#callresults).  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow the callbacks and callresults some time to run.
 
-Understanding the difference between callbacks and callresults is not needed for using this plugin, but generally speaking, callbacks report when something global has happened for which the application receives notification, such as a friend coming online, and callresults report when information that the application requested has been loaded, such as requesting the top 10 entries on a leaderboard.
+Understanding the difference between callbacks and call results is not needed when using this plugin, but generally speaking, callbacks report when a global notification has happened, such as a friend coming online, and call results report when information that the application requested has been loaded asynchronously, such as requesting the top 10 entries on a leaderboard.  Both are essentially a way of notifying the application when events happen.
 
-Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, so each callback handled by the plugin has a method that reports its state and should be checked each frame.
+Since Tier 1 doesn't support events, each callback and call result handled by the plugin has a method that reports its state and should be checked each frame.
 
 # Callbacks
-Callbacks report when something global has happened for which the application receives notification, such as a friend coming online.
+Callbacks a global notifications that the application receives, such as a friend coming online.
 
-To handle callbacks, the plugin keeps internal lists that accumulate the data reported when callbacks fire.  To process these lists, each callback has a "Has" method to and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
+To handle callbacks, the plugin keeps internal lists that accumulate the data reported when callbacks fire.  To process these lists, each callback has a "Has" method and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
 
 ## Example
 ```
@@ -18,8 +18,8 @@ while Steam.HasAvatarImageLoaded() // Enumerate any accumulated callback data.
 endwhile
 ```
 
-# CallResults
-CallResults are asynchronous calls that have a "CallbackState" method to report its current state and several "Get" methods to get the returned data once it reaches its "DONE" state.
+# Call Results
+Call results are asynchronous calls that have a "CallbackState" method to report its current state and several "Get" methods to get the returned data once it reaches its "DONE" state.
 ## States
 The constants below are the values reported by the state methods.
 ```
