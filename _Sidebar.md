@@ -1,5 +1,6 @@
 # Table of Contents
 * [[Home]]
+* [[Installation and Usage]]
 * [[Asynchronous Callbacks]]
 * [[Avatars]]
 * Command Reference
