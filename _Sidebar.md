@@ -4,6 +4,8 @@
 * [[Avatars]]
 * Command Reference
   * [[General Commands]]
+  * [[Current User and Friends]]
+  * [[Image Loading]]
   * User Stats Commands
     * [[Request and Store]]
     * [[Achievements]]
