@@ -1,6 +1,5 @@
 # Getting Started
 * [[Home]]
-* [[Installation and Usage]]
 * [[Callbacks and Call Results]]
 * [[Known Issues]]
 # Command Reference
