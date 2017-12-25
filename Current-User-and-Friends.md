@@ -37,6 +37,8 @@ Returns m_nChangeFlags for the HasPersonaStateChanged callback.
 **API Reference:** [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
 # RequestUserInformation
+Requests the persona name and optionally the avatar of a specified user.
+
 **API Reference:** [ISteamFriends->RequestUserInformation](https://partner.steamgames.com/doc/api/ISteamFriends#RequestUserInformation)
 
 # HasAvatarImageLoaded
@@ -98,7 +100,25 @@ int: _friendFlags__ - The flags to use for both API calls.
 string: An integer array of steam ID handles as a JSON string.
 
 # GetFriendGamePlayedJSON
+Checks if the specified friend is in a game, and gets info about the game if they are.
 
+**Parameters**  
+int: _hUserSteamID_ - A steam ID handle
+
+**Returns**  
+string: A string representation of the FriendGameInfo_t data as a type JSON.
+```
+Type FriendGameInfo_t
+	InGame as integer // boolean
+	GameAppID as integer // CGameID handle
+	GameIP as integer
+	GamePort as integer
+	QueryPort as integer
+	SteamIDLobby as integer // CSteamID handle
+EndType
+```
+
+**API Reference:** [ISteamFriends->GetFriendGamePlayed](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendGamePlayed)
 
 # GetFriendPersonaName
 Gets the specified user's persona (display) name.
@@ -116,13 +136,18 @@ Gets a relationship to a specified user.
 **API Reference:** [ISteamFriends->GetFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendRelationship)
 
 # GetFriendSteamLevel
+Gets the Steam level of the specified user.
+
+**Note: This will return 0 unless the level has been cached by the API.  Despite how it should behave, the Steam API does not seem to fire the PersonaStateChange_t callback when Steam levels cache.**
 
 **API Reference:** [ISteamFriends->GetFriendSteamLevel](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendSteamLevel)
 
 # GetPlayerNickname
+Gets the nickname that the current user has set for the specified user.
 
 **API Reference:** [ISteamFriends->GetPlayerNickname](https://partner.steamgames.com/doc/api/ISteamFriends#GetPlayerNickname)
 
 # HasFriend
+Checks if the user meets the specified criteria.
 
 **API Reference:** [ISteamFriends->HasFriend](https://partner.steamgames.com/doc/api/ISteamFriends#HasFriend)
