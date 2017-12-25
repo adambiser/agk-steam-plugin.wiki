@@ -1,73 +1,57 @@
 **In order to use a leaderboard, its handle must first be retrieved from the server.**
 
-# UploadLeaderboardScore
-**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
+### UploadLeaderboardScore(handle as integer, score as integer) as integer
+_[This command is initiates a call result.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#call-results)_
 
 Uploads a score to a leaderboard.
+<br>**Returns:**<br>
+1 if the request to upload the score succeeds; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamUserStats->UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
 
-**Parameters**  
-int: _handle_ - The handle of the leaderboard.  
-int: _score_ - The score to upload.
-
-**Returns**  
-int: 1 if the request to upload the score succeeds; otherwise 0.
-
-**API Reference:** [ISteamUserStats->UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
-
-# UploadLeaderboardScoreForceUpdate
-**[This command is asynchronous.](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks)**
+### UploadLeaderboardScoreForceUpdate(handle as integer, score as integer) as integer
+_[This command is initiates a call result.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#call-results)_
 
 Uploads a score to a leaderboard.  Forces the server to accept the uploaded score.
+<br>**Returns:**<br>
+1 if the request to upload the score succeeds; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamUserStats->UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
 
-**Parameters**  
-int: _handle_ - The handle of the leaderboard.  
-int: _score_ - The score to upload.
-
-**Returns**  
-int: 1 if the request to upload the score succeeds; otherwise 0.
-
-**API Reference:** [ISteamUserStats->UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
-
-# GetFindLeaderboardCallbackState
+### GetUploadLeaderboardScoreCallbackState() as integer
 Returns the state of the UploadLeaderboardScore callback.
+<br>**Returns:**<br>
+[A callback state.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#states)
 
-**Returns**  
-int: [a callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#states)
-
-# LeaderboardScoreStored
+### LeaderboardScoreStored() as integer
 Gets whether the uploaded score was successfully received by the server leaderboard.
+<br>**Returns:**<br>
+1 when successfully received; otherwise 0.
 
-**Returns**  
-int: 1 when successfully received; otherwise 0.
-
-# LeaderboardScoreChanged
-**This command should only be called when LeaderboardScoreStored returns 1.**
+### LeaderboardScoreChanged() as integer
+_This command should only be called when LeaderboardScoreStored returns 1._
 
 Gets whether the uploaded score caused the user's leaderboard entry to change or not.
+<br>**Returns:**<br>
+1 if the score in the leaderboard changed.  0 if the existing score was better.
 
-**Returns**  
-int: 1 if the score in the leaderboard changed.  0 if the existing score was better.
-
-# GetLeaderboardUploadedScore
-**This command should only be called when LeaderboardScoreStored returns 1.**
+### GetLeaderboardUploadedScore() as integer
+_This command should only be called when LeaderboardScoreStored returns 1._
 
 Gets the uploaded score returned by the UploadLeaderboardScore callback.
+<br>**Returns:**<br>
+The uploaded score that was attempted to set.
 
-**Returns**  
-int: The uploaded score that was attempted to set.
-
-# GetLeaderboardGlobalRankNew
-**This command should only be called when LeaderboardScoreStored returns 1.**
+### GetLeaderboardGlobalRankNew() as integer
+_This command should only be called when LeaderboardScoreStored returns 1._
 
 Gets the new global rank of the user in this leaderboard returned by the UploadLeaderboardScore callback
+<br>**Returns:**<br>
+The new global rank of the user in this leaderboard.
 
-**Returns**  
-int: The new global rank of the user in this leaderboard.
-
-# GetLeaderboardGlobalRankPrevious
-**This command should only be called when LeaderboardScoreStored returns 1.**
+### GetLeaderboardGlobalRankPrevious() as integer
+_This command should only be called when LeaderboardScoreStored returns 1._
 
 Gets the previous global rank of the user in this leaderboard returned by the UploadLeaderboardScore callback
-
-**Returns**  
-int: The previous global rank of the user in this leaderboard; 0 if the user had no existing entry.
+<br>**Returns:**<br>
+The previous global rank of the user in this leaderboard; 0 if the user had no existing entry.
