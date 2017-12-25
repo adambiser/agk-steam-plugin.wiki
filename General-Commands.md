@@ -26,7 +26,7 @@ Tests to see if the game has been started through the Steam Client.
 Effectively serves as a basic DRM by forcing the game to be started by the Steam Client.
 
 **Parameters**  
-int: _unOwnAppID_ - This app's sppid.
+int: _unOwnAppID_ - This app's appid.
 
 **Returns**  
 int: 1 when a new instance of the game has been started by Steam Client and this instance should close as soon as possible; otherwise 0 when the game is already running from the Steam Client.  0 will also be reported if the steam_appid.txt file exists.
