@@ -25,7 +25,7 @@ Direct callbacks are a result of a function call each one has a method that retu
 #constant STATE_RUNNING		1
 #constant STATE_DONE		2
 ```
-
+## States
 | State | Meaning |
 |-------|---------|
 | STATE_SERVER_ERROR | The callback finished, but has reported an error. <br/> **Note:** The callback will report this state until an attempt to use it is made again. |
