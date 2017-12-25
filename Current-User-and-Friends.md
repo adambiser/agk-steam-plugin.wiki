@@ -1,24 +1,26 @@
 # GetPersonaName
-Gets the current user's name.
-
-**API Reference:** [ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
+Gets the current users persona (display) name.
+### Returns
+string: the name
+### API Reference
+[ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
 
 # GetSteamID
-Gets the current user's SteamID.
-
-**API Reference:** [ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
+Gets the Steam ID of the account currently logged into the Steam client.
+### Returns
+int: a SteamID handle
+### API Reference
+[ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
 
 # GetSteamID64
 Gets the current user's SteamID64 (profile number).
-
-**Parameters**  
-int: __hUserSteamID__ - a user SteamID handle
-
-**Returns**  
-string: String representation of the 64-bit SteamID64 in base 10 .
+### Parameters
+*int: __hUserSteamID__ - a user SteamID handle
+### Returns
+string: string representation of the 64-bit SteamID64 in base 10.
 
 # HasPersonaStateChanged
-Indicates that the PersonaStateChange_t callback has stored data.
+Indicates whether the PersonaStateChange_t callback has stored data.
 
 Should be checked using a while loop in order to process all stored data.
 
