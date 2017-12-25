@@ -8,35 +8,38 @@ string: the name
 # GetSteamID
 Gets the Steam ID of the account currently logged into the Steam client.
 ### Returns
-int: a SteamID handle
+integer: a SteamID handle
 ### API Reference
 [ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
 
 # GetSteamID64
 Gets the current user's SteamID64 (profile number).
 ### Parameters
-* int: __hUserSteamID__ - a user SteamID handle
+* integer: __hUserSteamID__ - a user SteamID handle
 ### Returns
 string: string representation of the 64-bit SteamID64 in base 10.
 
 # HasPersonaStateChanged
-Indicates whether the PersonaStateChange_t callback has stored data.
-
-Should be checked using a while loop in order to process all stored data.
-
-Needs to be called before checking GetPersonaStateChangedUser and GetPersonaStateChangedFlags.
-
-**API Reference:** [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
+An [[indirect callback|https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#indirect-callbacks]] indicating whether the PersonaStateChange_t callback has stored data.
+### Returns
+integer: 1 when there is data store; otherwise 0.
+### API Reference
+[ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
 # GetPersonaStateChangedUser
-Returns the m_ulSteamID handle for the HasPersonaStateChanged callback.
-
-**API Reference:** [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
+Returns the SteamID handle stored from the PersonaStateChange_t callback.
+HasPersonaStateChanged must be called prior to calling this function.
+### Returns
+integer: The SteamID handle of the user whose persona state changed
+### API Reference
+[ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
 # GetPersonaStateChangedFlags
-Returns m_nChangeFlags for the HasPersonaStateChanged callback.
+Returns change flags stored from the PersonaStateChange_t callback.
+HasPersonaStateChanged must be called prior to calling this function.
 
-**API Reference:** [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
+### API Reference
+[ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
 # RequestUserInformation
 Requests the persona name and optionally the avatar of a specified user.
