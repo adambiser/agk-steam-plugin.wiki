@@ -2,8 +2,22 @@ The Steam API uses a lot of asynchronous callbacks.  This means that just becaus
 
 Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, each callback within the plugin has a method that reports its state and should be checked each frame.
 
-# States
-Each callback in this plugin has a method that returns its current state.  The constants below are the values reported by the methods.
+# Indirect Callbacks
+Some callbacks fire without being a result of a command call.  For example, there is a callback to report a friend changing their status.
+
+For these callbacks, the plugin keeps an internal list that accumulates the data reported when the callback fires.  AGK apps interested in retrieving this data should use a while loop to check the status of the list and enumerate its data.
+
+## Example
+```
+while Steam.HasAvatarImageLoaded() // Enumerate any accumulated callback data.
+	hSteamID as integer
+	hSteamID = Steam.GetAvatarImageLoadedUser()
+	// Reload the user's avatar...
+endwhile
+```
+
+# Direct Callbacks
+Direct callbacks are a result of a function call each one has a method that returns its current state.  The constants below are the values reported by the methods.
 ```
 #constant STATE_SERVER_ERROR	-2
 #constant STATE_CLIENT_ERROR	-1
@@ -20,7 +34,7 @@ Each callback in this plugin has a method that returns its current state.  The c
 | STATE_RUNNING	| The callback has been started and is running, but has not finished.
 | STATE_DONE | The callback has finished and reports success. Treat this state as an event and do anything that needs to be done when the callback succeeds. <br/> **Note:** This state is only reported **one** time before the state returns to STATE_IDLE.
 
-# Example
+## Example
 ```
 errorReported as integer // Flag so the error is reported once and not each frame.
 needToStoreStats as integer // Flag so StoreStats is called only when needed.
