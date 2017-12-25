@@ -1,6 +1,6 @@
 The Steam API uses a lot of asynchronous callbacks.  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow them some time to run.
 
-Each method that uses an asynchronous callback has a method that reports its state.  These methods allow the AGK to fine-tune how it handles the callback process.
+Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, each callback within the plugin has a method that reports its state and should be checked each frame.
 
 # States
 Each callback in this plugin has a method that returns its current state.  The constants below are the values reported by the methods.
