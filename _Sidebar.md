@@ -1,7 +1,7 @@
 # Getting Started
 * [[Home]]
 * [[Installation and Usage]]
-* [[Asynchronous Callbacks]]
+* [[Callbacks and CallResults]]
 * [[Known Issues]]
 # Command Reference
 * [[General Commands]]
