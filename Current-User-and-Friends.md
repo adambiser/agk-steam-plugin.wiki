@@ -1,18 +1,8 @@
 # GetPersonaName
-Gets the current user's Steam name.
-
-**Returns**  
-string: The current user's Steam name.
-
 **API Reference:** [ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
 
-GetSteamID,I,0,GetSteamID,0,0,0,0,0
-Gets a handle to the current user's Steam ID.
-
-**Returns**  
-string: The current user's Steam ID.
-
-**API Reference:** [ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
+# GetSteamID
+**API Reference:** [ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
 
 GetSteamID64,S,I,GetSteamID64,0,0,0,0,0
 HasPersonaStateChanged,I,0,HasPersonaStateChanged,0,0,0,0,0
