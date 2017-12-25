@@ -184,7 +184,7 @@ string: the player's nickname
 Checks if the user meets the specified criteria.
 ### Parameters
 * integer: _hUserSteamID_ - A steam ID handle
-* integer: _friendFlags_ - The [EFriendFlags|https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags] to use for the call.
+* integer: _friendFlags_ - The [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags) to use for the call.
 ### Returns
 integer: 1 when true, 0 when false.
 ### API Reference
