@@ -3,6 +3,7 @@
 * [[Installation and Usage]]
 * [[Asynchronous Callbacks]]
 * [[Avatars]]
+* [[Known Issues]]
 * Command Reference
   * [[General Commands]]
   * [[Current User and Friends]]
