@@ -6,6 +6,7 @@
 # Command Reference
 * [[General Commands]]
 * [[Current User and Friends]]
+* [[Friends Groups]]
 * [[Image Loading]]
 * [[Overlay]]
 * User Stats Commands
