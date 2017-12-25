@@ -1,13 +1,13 @@
 The Steam API uses a lot of asynchronous [callbacks](https://partner.steamgames.com/doc/sdk/api#callbacks) and [callresults](https://partner.steamgames.com/doc/sdk/api#callresults).  This means that just because `RequestStats` (or `Init`) was called doesn't mean that the user stats have actually been initialized by the time the call finishes.  To properly handle callbacks, the `RunCallbacks` method should be called when `Sync`ing to allow the callbacks and callresults some time to run.
 
-Understanding the difference between callbacks and callresults is not needed for using this plugin, but generally speaking, callbacks report when something global has happened for which the application receives notification, such as a friend coming online, and callresults report when information that the application requested has been loaded, such as requesting the leaderboard top 10.
+Understanding the difference between callbacks and callresults is not needed for using this plugin, but generally speaking, callbacks report when something global has happened for which the application receives notification, such as a friend coming online, and callresults report when information that the application requested has been loaded, such as requesting the top 10 entries on a leaderboard.
 
 Since Tier 1 doesn't allow callbacks to report the same way as they can in C++, so each callback handled by the plugin has a method that reports its state and should be checked each frame.
 
 # Callbacks
 Callbacks report when something global has happened for which the application receives notification, such as a friend coming online.
 
-To handle callbacks, the plugin keeps internal lists that accumulate the data reported when the callback fires.  To process these lists, there is a "Has" method and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
+To handle callbacks, the plugin keeps internal lists that accumulate the data reported when callbacks fire.  To process these lists, each callback has a "Has" method to and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
 
 ## Example
 ```
