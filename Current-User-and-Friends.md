@@ -143,7 +143,7 @@ An [EFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#EF
 ### GetFriendSteamLevel(hUserSteamID as integer) as integer
 Gets the Steam level of the specified user.
 
-**Note: This will return 0 unless the level has been cached by the API.  Despite how it appears that it should behave, the Steam API does not seem to fire the PersonaStateChange_t callback when Steam levels cache.**
+_This will return 0 unless the level has been cached by the API.  Despite how it appears that it should behave, the Steam API does not seem to fire the PersonaStateChange_t callback when Steam levels cache._
 <br>**Returns:**<br>
 the user's Steam level or 0 if not loaded.
 <br>**API Reference:**<br>
