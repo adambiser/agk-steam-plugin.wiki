@@ -1,6 +1,7 @@
 **In order to use a leaderboard, its handle must first be retrieved from the server.**
 
 ### DownloadLeaderboardEntries(handle as integer, [eLeaderboardDataRequest as integer](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardDataRequest), nRangeStart as integer, nRangeEnd as integer) as integer
+
 _[This command is initiates a call result.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#call-results)_
 
 Downloads entries from a leaderboard.
