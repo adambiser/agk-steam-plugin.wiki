@@ -15,7 +15,7 @@ int: a SteamID handle
 # GetSteamID64
 Gets the current user's SteamID64 (profile number).
 ### Parameters
-*int: __hUserSteamID__ - a user SteamID handle
+* int: __hUserSteamID__ - a user SteamID handle
 ### Returns
 string: string representation of the 64-bit SteamID64 in base 10.
 
