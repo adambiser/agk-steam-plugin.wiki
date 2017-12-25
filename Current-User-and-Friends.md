@@ -1,125 +1,111 @@
-# GetPersonaName
+### GetPersonaName() as string
 Gets the current users persona (display) name.
-### Returns
-string: the name
-### API Reference
-* [ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
+<br>**Returns:**<br>
+the name
+<br>**API Reference:**<br>
+[ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
 
-# GetSteamID
-Gets the Steam ID of the account currently logged into the Steam client.
-### Returns
-integer: a SteamID handle
-### API Reference
-* [ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
+### GetSteamID() as integer
+Gets the Steam ID handle of the account currently logged into the Steam client.
+<br>**Returns:**<br>
+the SteamID handle
+<br>**API Reference:**<br>
+[ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
 
-# GetSteamID64
+### GetSteamID64(hUserSteamID as integer) as string
 Gets the current user's SteamID64 (profile number).
-### Parameters
-* integer: __hUserSteamID__ - a user SteamID handle
-### Returns
-string: string representation of the 64-bit SteamID64 in base 10.
+<br>**Returns:**<br>
+string representation of the 64-bit SteamID64 in base 10.
 
-# HasPersonaStateChanged
+### HasPersonaStateChanged() as integer
 Indicates whether the PersonaStateChange_t [[callback|https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#callbacks]] has stored data.
-### Returns
-integer: 1 when there is data stored; otherwise 0.
-### API Reference
-* [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
+<br>**Returns:**<br>
+1 when there is data stored; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
-# GetPersonaStateChangedUser
+### GetPersonaStateChangedUser() as integer
 Returns a handle for m_ulSteamID stored from the PersonaStateChange_t callback.
 HasPersonaStateChanged must be called prior to calling this function.
-### Returns
-integer: The SteamID handle of the user whose persona state changed
-### API Reference
-* [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
+<br>**Returns:**<br>
+The SteamID handle of the user whose persona state changed
+<br>**API Reference:**<br>
+[ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
-# GetPersonaStateChangedFlags
+### GetPersonaStateChangedFlags
 Returns m_nChangeFlags stored from the PersonaStateChange_t callback.
 HasPersonaStateChanged must be called prior to calling this function.
-### Returns
-integer: [EPersonaChange](https://partner.steamgames.com/doc/api/ISteamFriends#EPersonaChange) flag values.
-### API Reference
-* [ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
+<br>**Returns:**<br>
+[EPersonaChange](https://partner.steamgames.com/doc/api/ISteamFriends#EPersonaChange) flag values.
+<br>**API Reference:**<br>
+[ISteamFriends->PersonaStateChange_t](https://partner.steamgames.com/doc/api/ISteamFriends#PersonaStateChange_t)
 
-# RequestUserInformation
-Requests the persona name and optionally the avatar of a specified user.
-### Parameters
-* integer: _hUserSteamID_ - a user's SteamID handle
-* integer: _requireNameOnly_ - When 1 only the name is retrieved. When 0, both name and avatar are retrieved.
-### API Reference
-* [ISteamFriends->RequestUserInformation](https://partner.steamgames.com/doc/api/ISteamFriends#RequestUserInformation)
+### RequestUserInformation(hUserSteamID as integer, requireNameOnly as integer) as integer
+Requests the persona name and optionally the avatar of a specified user (when requireNameOnly is 0).
+<br>**Returns:**<br>
+1 when the user data needs to be loaded and will be reported by the PersonaStateChange_t callback.  0 when the user data is already loaded.
+<br>**API Reference:**<br>
+[ISteamFriends->RequestUserInformation](https://partner.steamgames.com/doc/api/ISteamFriends#RequestUserInformation)
 
-# HasAvatarImageLoaded
+### HasAvatarImageLoaded() as integer
 Indicates whether the AvatarImageLoaded_t [[callback|https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#callbacks]] has stored data.
-### Returns
-integer: 1 when there is data stored; otherwise 0.
-### API Reference
-* [ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
+<br>**Returns:**<br>
+1 when there is data stored; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
 
-# GetAvatarImageLoadedUser
+### GetAvatarImageLoadedUser() as integer
 Returns a handle for m_steamID stored from the AvatarImageLoaded_t callback.
 HasAvatarImageLoaded must be called prior to calling this function.
-
 Call GetFriendAvatar with the returned user handle to get the image handle
-### Returns
-integer: The SteamID handle of the user whose avatar loaded.
-### API Reference
-* [ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
+<br>**Returns:**<br>
+The SteamID handle of the user whose avatar loaded.
+<br>**API Reference:**<br>
+[ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
 
-# GetFriendAvatar
+### GetFriendAvatar(hUserSteamID as integer, size as integer) as integer)
 Gets the avatar image handle for the given steam id and avatar size.  Avatars come in three sizes.  The Steam API has a command for each size, but this plugin combines them into a single command for simplicity.
 
 If the avatar has not been cached, the returned image handle will be -1.  HasAvatarImageLoaded will report when a user's avatar has loaded and GetFriendAvatar can be called again to retrieve it.
 
 According to the Steamworks documentation:
 > This only works for users that the local user knows about. They will automatically know about their friends, people on leaderboards they've requested, or people in the same source as them (Steam group, chat room, lobby, or game server). If they don't know about them then you must call RequestUserInformation to cache the avatar locally.
-### Parameters
-* integer: _hUserSteamID_ - A steam id handle. Use the current user's handle to get their avatar.  
-* integer: _size_ - The avatar size requested.  See below.
+
+Values for the size parameter:
 ```
 #constant AVATAR_SMALL	0 // 32x32
 #constant AVATAR_MEDIUM	1 // 64x64
 #constant AVATAR_LARGE	2 // 128x128
 ```
-### Returns
-integer: 0 indicates that no avatar is set, -1 indicates that the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/General-Commands#loadimagefromhandle) to load the image from the handle.
-### API Reference:
-* [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar)
-* [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar)
-* [ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
+<br>**Returns:**<br>
+0 when no avatar is set, -1 when the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/General-Commands#loadimagefromhandle) to load the image from the handle.
+<br>**API Reference:**<br>
+[ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar)<br>
+[ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar)<br>
+[ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
 
-# GetFriendCount
+### GetFriendCount([friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
 Gets the number of users the client knows about who meet a specified criteria.
-### Parameters
-* integer: _friendFlags_ - The [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags) to use for the call.
-### API Reference
-* [ISteamFriends->GetFriendCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendCount)
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendCount)
 
-# GetFriendByIndex
-Gets the Steam ID of the user at the given index.
-GetFriendCount must be called prior to this command.
-### Parameters
-* integer: _index_ - The friend index.
-* integer: _friendFlags_ - [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags).  Must match what was used by the GetFriendCount call.
-### API Reference
+### GetFriendByIndex(index as integer, [friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
+Gets the Steam ID handle of the user at the given index.
+GetFriendCount must be called prior to this command and the friendFlags value must match.
+<br>**API Reference:**<br>
 * [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
 
-# GetFriendListJSON
+### GetFriendListJSON([friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as string
 Returns an integer array as JSON that combines the GetFriendCount and GetFriendByIndex calls.
-### Parameters
-* integer: _friendFlags_ - The [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags) to use for the call.
-### Returns
-string: An integer array of steam ID handles as a JSON string.
-### API Reference
-* [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
+<br>**Returns:**<br>
+An integer array of steam ID handles as a JSON string.
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
 
-# GetFriendGamePlayedJSON
+### GetFriendGamePlayedJSON(hUserSteamID as integer) as string
 Checks if the specified friend is in a game, and gets info about the game if they are.
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-### Returns
-string: A string representation of the FriendGameInfo_t data as a type JSON.
+<br>**Returns:**<br>
+A string representation of the FriendGameInfo_t data as a type JSON.
 ```
 Type FriendGameInfo_t
 	InGame as integer // boolean
@@ -130,62 +116,49 @@ Type FriendGameInfo_t
 	SteamIDLobby as integer // CSteamID handle
 EndType
 ```
-###API Reference
-* [ISteamFriends->GetFriendGamePlayed](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendGamePlayed)
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendGamePlayed](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendGamePlayed)
 
-# GetFriendPersonaName
+### GetFriendPersonaName(hUserSteamID as integer) as string
 Gets the specified user's persona (display) name.
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-### Returns
-string: the user's name.
-### API Reference
-* [ISteamFriends->GetFriendPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendPersonaName)
+<br>**Returns:**<br>
+the user's name.
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendPersonaName)
 
-# GetFriendPersonaState
+### GetFriendPersonaState(hUserSteamID as integer) as integer
 Gets the current status of the specified user.
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-### Returns
-integer: An [EPersonaState](https://partner.steamgames.com/doc/api/ISteamFriends#EPersonaState) value.
-### API Reference
-* [ISteamFriends->GetFriendPersonaState](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendPersonaState)
+<br>**Returns:**<br>
+An [EPersonaState](https://partner.steamgames.com/doc/api/ISteamFriends#EPersonaState) value.
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendPersonaState](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendPersonaState)
 
-# GetFriendRelationship
+### GetFriendRelationship(hUserSteamID as integer) as integer
 Gets a relationship to a specified user.
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-### Returns
-integer: An [EFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendRelationship) value.
-### API Reference
-* [ISteamFriends->GetFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendRelationship)
+<br>**Returns:**<br>
+An [EFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendRelationship) value.
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendRelationship](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendRelationship)
 
-# GetFriendSteamLevel
+### GetFriendSteamLevel(hUserSteamID as integer) as integer
 Gets the Steam level of the specified user.
 
 **Note: This will return 0 unless the level has been cached by the API.  Despite how it appears that it should behave, the Steam API does not seem to fire the PersonaStateChange_t callback when Steam levels cache.**
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-### Returns
-integer: the user's Steam level or 0 if not loaded.
-### API Reference
-* [ISteamFriends->GetFriendSteamLevel](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendSteamLevel)
+<br>**Returns:**<br>
+the user's Steam level or 0 if not loaded.
+<br>**API Reference:**<br>
+[ISteamFriends->GetFriendSteamLevel](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendSteamLevel)
 
-# GetPlayerNickname
+### GetPlayerNickname(hUserSteamID as integer) as string
 Gets the nickname that the current user has set for the specified user.
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-### Returns
-string: the player's nickname
-### API Reference
-* [ISteamFriends->GetPlayerNickname](https://partner.steamgames.com/doc/api/ISteamFriends#GetPlayerNickname)
+<br>**Returns:**<br>
+the player's nickname
+<br>**API Reference:**<br>
+[ISteamFriends->GetPlayerNickname](https://partner.steamgames.com/doc/api/ISteamFriends#GetPlayerNickname)
 
-# HasFriend
+### HasFriend(hUserSteamID as integer, [friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
 Checks if the user meets the specified criteria.
-### Parameters
-* integer: _hUserSteamID_ - A steam ID handle
-* integer: _friendFlags_ - The [EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags) to use for the call.
-### Returns
-integer: 1 when true, 0 when false.
-### API Reference
-* [ISteamFriends->HasFriend](https://partner.steamgames.com/doc/api/ISteamFriends#HasFriend)
+<br>**Returns:**<br>
+1 when true, 0 when false.
+<br>**API Reference:**<br>
+[ISteamFriends->HasFriend](https://partner.steamgames.com/doc/api/ISteamFriends#HasFriend)
