@@ -20,7 +20,7 @@ Gets the current user's SteamID64 (profile number).
 string: string representation of the 64-bit SteamID64 in base 10.
 
 # HasPersonaStateChanged
-An [[indirect callback|https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#indirect-callbacks]] indicating whether the PersonaStateChange_t callback has stored data.
+Indicates whether the PersonaStateChange_t [[callback|https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#callbacks]] has stored data.
 ### Returns
 integer: 1 when there is data stored; otherwise 0.
 ### API Reference
@@ -51,7 +51,7 @@ Requests the persona name and optionally the avatar of a specified user.
 * [ISteamFriends->RequestUserInformation](https://partner.steamgames.com/doc/api/ISteamFriends#RequestUserInformation)
 
 # HasAvatarImageLoaded
-An [[indirect callback|https://github.com/adambiser/agk-steam-plugin/wiki/Asynchronous-Callbacks#indirect-callbacks]] indicating that the AvatarImageLoaded_t callback has stored data.
+Indicates whether the AvatarImageLoaded_t [[callback|https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#callbacks]] has stored data.
 ### Returns
 integer: 1 when there is data stored; otherwise 0.
 ### API Reference
@@ -70,7 +70,7 @@ integer: The SteamID handle of the user whose avatar loaded.
 # GetFriendAvatar
 Gets the avatar image handle for the given steam id and avatar size.  Avatars come in three sizes.  The Steam API has a command for each size, but this plugin combines them into a single command for simplicity.
 
-When requesting the large avatar, a callback might be started in which case the returned image handle will be -1 and calling code can continue to request the avatar until the command returns something other than -1.
+If the avatar has not been cached, the returned image handle will be -1.  HasAvatarImageLoaded will report when a user's avatar has loaded and GetFriendAvatar can be called again to retrieve it.
 
 According to the Steamworks documentation:
 > This only works for users that the local user knows about. They will automatically know about their friends, people on leaderboards they've requested, or people in the same source as them (Steam group, chat room, lobby, or game server). If they don't know about them then you must call RequestUserInformation to cache the avatar locally.
@@ -83,7 +83,7 @@ According to the Steamworks documentation:
 #constant AVATAR_LARGE	2 // 128x128
 ```
 ### Returns
-integer: 0 indicates that no avatar is set and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/General-Commands#loadimagefromhandle) to load the image from the handle.
+integer: 0 indicates that no avatar is set, -1 indicates that the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/General-Commands#loadimagefromhandle) to load the image from the handle.
 ### API Reference:
 * [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar)
 * [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar)
