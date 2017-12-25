@@ -19,7 +19,7 @@ The number of friends in a friends group.
 <br>**API Reference:**<br>
 [ISteamFriends->GetFriendsGroupMembersCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendsGroupMembersCount)
 
-### GetFriendsGroupMembersListJSON() as string
+### GetFriendsGroupMembersListJSON(friendsGroupID as integer) as string
 Gets a JSON integer array of SteamID handles of the list of friends in a group.
 <br>**Returns:**<br>
 An integer array of SteamID handles as a JSON string.
