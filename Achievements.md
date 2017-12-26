@@ -1,6 +1,9 @@
 **User stats must first be requested and finish initializing before these commands can be used.**
 
-### GetNumAchievements() as integer
+# GetNumAchievements
+**Syntax:**<br>
+GetNumAchievements() as integer
+<br>**Description:**<br>
 _This method is generally just for testing purposes since the app should already know what the achievements are._
 
 Gets the number of achievements for the app.
@@ -9,56 +12,82 @@ The number of achievements.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetNumAchievements](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumAchievements)
 
-### GetAchievementID(index as integer) as string
+# GetAchievementID
+**Syntax:**<br>
+GetAchievementID(index as integer) as string
+<br>**Description:**<br>
 _This method is generally just for testing purposes since the app should already know the achievement IDs._
+
+Gets the achievement ID for the achievement index.
 <br>**Returns:**<br>
 The achievement ID.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievementName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementName)
 
-### GetAchievementDisplayName(id as string) as string
+# GetAchievementDisplayName
+**Syntax:**<br>
+GetAchievementDisplayName(id as string) as string
+<br>**Description:**<br>
 Gets the localized achievement name.
 <br>**Returns:**<br>
 The localized achievement name.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
 
-### GetAchievementDisplayDesc(id as string) as string
+# GetAchievementDisplayDesc
+**Syntax:**<br>
+GetAchievementDisplayDesc(id as string) as string
+<br>**Description:**<br>
 Gets the localized achievement description.
 <br>**Returns:**<br>
 The localized achievement description.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
 
-### GetAchievementDisplayHidden(id as string) as integer
+# GetAchievementDisplayHidden
+**Syntax:**<br>
+GetAchievementDisplayHidden(id as string) as integer
+<br>**Description:**<br>
 Gets whether an achievement is hidden.
 <br>**Returns:**<br>
 1 when the achievement is hidden, 0 when it is not hidden.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
 
-### GetAchievementIcon(id as string) as integer
+# GetAchievementIcon
+**Syntax:**<br>
+GetAchievementIcon(id as string) as integer
+<br>**Description:**<br>
 Gets the achievement icon for the current user's current achievement state.
 <br>**Returns:**<br>
 0 when no icon is set, -1 when the icon needs to download via callback, or an image handle. [Similar to how avatars work.](https://github.com/adambiser/agk-steam-plugin/wiki/Avatars)
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievementIcon](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementIcon)
 
-### GetAchievement(id as string) as integer
+# GetAchievement
+**Syntax:**<br>
+GetAchievement(id as string) as integer
+<br>**Description:**<br>
 Gets whether the user has achieved this achievement.
 <br>**Returns:**<br>
 1 when the user has achieved this achievement; otherwise 0.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievement)
 
-### GetAchievementUnlockTime(id as string) as integer
+# GetAchievementUnlockTime
+**Syntax:**<br>
+GetAchievementUnlockTime(id as string) as integer
+<br>**Description:**<br>
 Gets the time at which an achievement was unlocked, if ever.
 <br>**Returns:**<br>
 The unload time in Unix time.
 <br>**API Reference:**<br>
 [ISteamUserStats->GetAchievementAndUnlockTime](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementAndUnlockTime)
 
-### SetAchievement(id as string) as integer
+# SetAchievement
+**Syntax:**<br>
+SetAchievement(id as string) as integer
+<br>**Description:**<br>
 Gives an achievement to the user.
 
 Call StoreStats afterward to notify the user of the achievement.  Otherwise, they will be notified after the game exits.
@@ -67,7 +96,10 @@ Call StoreStats afterward to notify the user of the achievement.  Otherwise, the
 <br>**API Reference:**<br>
 [ISteamUserStats->SetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#SetAchievement)
 
-### IndicateAchievementProgress(id as string, curProgress as integer, maxProgress as integer) as integer
+# IndicateAchievementProgress
+**Syntax:**<br>
+IndicateAchievementProgress(id as string, curProgress as integer, maxProgress as integer) as integer
+<br>**Description:**<br>
 Raises a notification about achievemnt progress for progress stat achievements.
 The notification only shows when current progress is less than the max.
 
@@ -80,7 +112,10 @@ ie: Every 25 wins out of 100.
 <br>**API Reference:**<br>
 [ISteamUserStats->IndicateAchievementProgress](https://partner.steamgames.com/doc/api/ISteamUserStats#IndicateAchievementProgress)
 
-### ClearAchievement(id as string) as integer
+# ClearAchievement
+**Syntax:**<br>
+ClearAchievement(id as string) as integer
+<br>**Description:**<br>
 _This method is generally just for testing purposes._
 
 Removes an achievement from the user.
