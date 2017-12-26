@@ -1,4 +1,4 @@
-### Init
+# Init
 **Syntax:**<br>
 Init() as integer
 <br>**Description:**<br>
@@ -9,7 +9,7 @@ This also calls RequestStats() internally so calling code does not need to do so
 <br>**API Reference:**<br>
 [SteamAPI_Init](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_Init)
 
-### Shutdown
+# Shutdown
 **Syntax:**<br>
 Shutdown()
 <br>**Description:**<br>
@@ -17,7 +17,7 @@ Shuts down the plugin and frees memory.
 <br>**API Reference:**<br>
 [SteamAPI_Shutdown](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_Shutdown)
 
-### SteamInitialized
+# SteamInitialized
 **Syntax:**<br>
 SteamInitialized() as integer
 <br>**Description:**<br>
@@ -25,7 +25,7 @@ Gets whether the Steam API is currently initialized.
 <br>**Returns:**<br>
 1 when the Steam API is initialized; otherwise 0.
 
-### RestartAppIfNecessary
+# RestartAppIfNecessary
 **Syntax:**<br>
 RestartAppIfNecessary(ownAppID as integer) as integer
 <br>**Description:**<br>
@@ -37,7 +37,7 @@ Tests to see if the game has been started through the Steam Client.  Effectively
 <br>**API Reference:**<br>
 [SteamAPI_RestartAppIfNecessary](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_RestartAppIfNecessary)
 
-### GetAppID
+# GetAppID
 **Syntax:**<br>
 GetAppID() as integer
 <br>**Description:**<br>
@@ -49,7 +49,7 @@ The AppID or 0.
 <br>**API Reference:**<br>
 [ISteamUtils->GetAppID](https://partner.steamgames.com/doc/api/ISteamUtils#GetAppID)
 
-### GetAppName
+# GetAppName
 **Syntax:**<br>
 GetAppName(appid as integer) as string
 <br>**Description:**<br>
@@ -61,7 +61,7 @@ The app name or an empty string if the app has not been approved for this functi
 <br>**API Reference:**<br>
 [ISteamAppList->GetAppName](https://partner.steamgames.com/doc/api/ISteamAppList#GetAppName)
 
-### LoggedOn
+# LoggedOn
 **Syntax:**<br>
 LoggedOn() as integer
 <br>**Description:**<br>
@@ -71,7 +71,7 @@ Checks to see whether the user is logged on to Steam.
 <br>**API Reference:**<br>
 [ISteamUser->BLoggedOn](https://partner.steamgames.com/doc/api/ISteamUser#BLoggedOn)
 
-### RunCallbacks
+# RunCallbacks
 **Syntax:**<br>
 RunCallbacks()
 <br>**Description:**<br>
