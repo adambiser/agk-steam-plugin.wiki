@@ -1,24 +1,3 @@
-# GetPersonaName
-**Syntax:**<br>
-GetPersonaName() as string
-<br>**Description:**<br>
-Gets the current users persona (display) name.
-<br>**Returns:**<br>
-the name
-<br>**API Reference:**<br>
-[ISteamFriends->GetPersonaName](https://partner.steamgames.com/doc/api/ISteamFriends#GetPersonaName)
-
-# GetSteamID
-**Syntax:**<br>
-GetSteamID() as integer
-<br>**Description:**<br>
-Gets the Steam ID handle of the account currently logged into the Steam client.
-<br>**Returns:**<br>
-the SteamID handle
-<br>**API Reference:**<br>
-[ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
-
-# GetSteamID64
 **Syntax:**<br>
 GetSteamID64(hUserSteamID as integer) as string
 <br>**Description:**<br>
