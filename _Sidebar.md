@@ -8,7 +8,7 @@
 * [[Image Loading]]
 * User and Friend Commands
   * [[Current User]]
-  * [[Current User and Friends]]
+  * [[Friends]]
   * [[Friends Groups]]
 * User Stats Commands
   * [[Request and Store]]
