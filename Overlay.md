@@ -1,3 +1,11 @@
+# IsGameOverlayActive
+**Syntax:**<br>
+IsGameOverlayActive() as integer
+<br>**Description:**<br>
+Gets whether the Steam Overlay has been activated or deactivated.
+<br>**Returns:**<br>
+1 when the Steam overlay is active and 0 when it is not.
+
 # ActivateGameOverlay
 **Syntax:**<br>
 ActivateGameOverlay(pchDialog as string)
