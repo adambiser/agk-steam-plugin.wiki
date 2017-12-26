@@ -1,4 +1,7 @@
-### RequestStats() as integer
+# RequestStats
+**Syntax:**<br>
+RequestStats() as integer
+<br>**Description:**<br>
 _[This command is initiates a call result.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#call-results)_
 
 Sends a request for user stats to Steam.
@@ -9,17 +12,26 @@ _This command is called within Init so AGK code will likely never need to call t
 <br>**API Reference:**<br>
 [ISteamUserStats->RequestUserStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestUserStats)
 
-### GetRequestStatsCallbackState() as integer
+# GetRequestStatsCallbackState
+**Syntax:**<br>
+GetRequestStatsCallbackState() as integer
+<br>**Description:**<br>
 Returns the state of the RequestStats callback.
 <br>**Returns:**<br>
 [A callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#states)
 
-### StatsInitialized() as integer
+# StatsInitialized
+**Syntax:**<br>
+StatsInitialized() as integer
+<br>**Description:**<br>
 Checks to see whether user stats have been initialized after a RequestStats call.
 <br>**Returns:**<br>
 integer: 1 when users stats are initialized; otherwise 0.
 
-### StoreStats() as integer
+# StoreStats
+**Syntax:**<br>
+StoreStats() as integer
+<br>**Description:**<br>
 _[This command is initiates a call result.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#call-results)_
 
 Stores user stats online.
@@ -28,7 +40,10 @@ Stores user stats online.
 <br>**API Reference:**<br>
 [ISteamUserStats->StoreStats](https://partner.steamgames.com/doc/api/ISteamUserStats#StoreStats)
 
-### ResetAllStats(bAchievementsToo as integer) as integer
+# ResetAllStats
+**Syntax:**<br>
+ResetAllStats(bAchievementsToo as integer) as integer
+<br>**Description:**<br>
 _[This command is initiates a call result.](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#call-results)_
 
 Resets user stats and optionally all achievements (when bAchievementsToo is 1).  This command also triggers the StoreStats callback.
@@ -37,17 +52,26 @@ Resets user stats and optionally all achievements (when bAchievementsToo is 1). 
 <br>**API Reference:**<br>
 [ISteamUserStats->ResetAllStats](https://partner.steamgames.com/doc/api/ISteamUserStats#ResetAllStats)
 
-### GetStoreStatsCallbackState() as integer
+# GetStoreStatsCallbackState
+**Syntax:**<br>
+GetStoreStatsCallbackState() as integer
+<br>**Description:**<br>
 Returns the state of the StoreStats callback.
 <br>**Returns:**<br>
 [A callback state](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#states)
 
-### StatsStored() as integer
+# StatsStored
+**Syntax:**<br>
+StatsStored() as integer
+<br>**Description:**<br>
 Checks to see whether user stats have been stored online.
 <br>**Returns:**<br>
 1 when users stats have been stored online; otherwise 0.
 
-### AchievementStored() as integer
+# AchievementStored
+**Syntax:**<br>
+AchievementStored() as integer
+<br>**Description:**<br>
 Checks to see whether achievements have been stored online.
 StatsStored will also indicate success when this happens.
 <br>**Returns:**<br>
