@@ -61,16 +61,6 @@ The app name or an empty string if the app has not been approved for this functi
 <br>**API Reference:**<br>
 [ISteamAppList->GetAppName](https://partner.steamgames.com/doc/api/ISteamAppList#GetAppName)
 
-# LoggedOn
-**Syntax:**<br>
-LoggedOn() as integer
-<br>**Description:**<br>
-Checks to see whether the user is logged on to Steam.
-<br>**Returns:**<br>
-1 when the user is logged on; otherwise 0.
-<br>**API Reference:**<br>
-[ISteamUser->BLoggedOn](https://partner.steamgames.com/doc/api/ISteamUser#BLoggedOn)
-
 # RunCallbacks
 **Syntax:**<br>
 RunCallbacks()
