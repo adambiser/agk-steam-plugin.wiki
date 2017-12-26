@@ -4,10 +4,11 @@
 * [[Known Issues]]
 # Command Reference
 * [[General Commands]]
-* [[Current User and Friends]]
-* [[Friends Groups]]
-* [[Image Loading]]
 * [[Overlay]]
+* [[Image Loading]]
+* User and Friend Commands
+  * [[Current User and Friends]]
+  * [[Friends Groups]]
 * User Stats Commands
   * [[Request and Store]]
   * [[Achievements]]
