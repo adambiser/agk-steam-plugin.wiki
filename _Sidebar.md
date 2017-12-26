@@ -8,7 +8,9 @@
 * [[Image Loading]]
 * User and Friend Commands
   * [[Current User]]
-  * [[Friends]]
+  * [[Friend Information]]
+  * [[Avatars]]
+  * [[Friend List]]
   * [[Friends Groups]]
 * User Stats Commands
   * [[Request and Store]]
