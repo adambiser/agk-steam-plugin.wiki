@@ -7,6 +7,7 @@
 * [[Overlay]]
 * [[Image Loading]]
 * User and Friend Commands
+  * [[Current User]]
   * [[Current User and Friends]]
   * [[Friends Groups]]
 * User Stats Commands
