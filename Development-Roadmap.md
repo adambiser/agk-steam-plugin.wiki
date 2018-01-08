@@ -1,4 +1,4 @@
-This page outlines the sections of the Steam API which aren't or won't be added to this plugin.
+This page outlines the interfaces of the Steam API which will or won't be added to this plugin.
 
 # To be researched and implemented if possible
 ## ISteamApps
