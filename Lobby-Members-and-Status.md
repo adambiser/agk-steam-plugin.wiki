@@ -2,7 +2,9 @@
 **Syntax:**<br>
 GetLobbyOwner(hLobbySteamID as integer) as integer
 <br>**Description:**<br>
+Returns the current lobby owner.
 <br>**Returns:**<br>
+A steam ID handle or 0.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->GetLobbyOwner](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyOwner)
 
@@ -10,7 +12,9 @@ GetLobbyOwner(hLobbySteamID as integer) as integer
 **Syntax:**<br>
 GetLobbyMemberLimit(hLobbySteamID as integer) as integer
 <br>**Description:**<br>
+The current limit on the number of users who can join the lobby.
 <br>**Returns:**<br>
+A positive integer or 0 if no limit.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->GetLobbyMemberLimit](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyMemberLimit)
 
@@ -18,7 +22,9 @@ GetLobbyMemberLimit(hLobbySteamID as integer) as integer
 **Syntax:**<br>
 GetNumLobbyMembers(hLobbySteamID as integer) as integer
 <br>**Description:**<br>
+Gets the number of users in a lobby.
 <br>**Returns:**<br>
+An integer.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->GetNumLobbyMembers](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetNumLobbyMembers)
 
@@ -26,7 +32,9 @@ GetNumLobbyMembers(hLobbySteamID as integer) as integer
 **Syntax:**<br>
 GetLobbyMemberByIndex(hLobbySteamID as integer, index as integer) as integer
 <br>**Description:**<br>
+Gets the Steam ID handle of the lobby member at the given index.
 <br>**Returns:**<br>
+A Steam ID handle.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->GetLobbyMemberByIndex](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyMemberByIndex)
 
@@ -34,22 +42,34 @@ GetLobbyMemberByIndex(hLobbySteamID as integer, index as integer) as integer
 **Syntax:**<br>
 HasLobbyChatUpdate() as integer
 <br>**Description:**<br>
+Indicates whether the LobbyChatUpdate_t callback has stored data.
+A lobby chat room state has changed, this is usually sent when a user has joined or left the lobby.
 <br>**Returns:**<br>
+1 when there is data stored; otherwise 0.
 
 # GetLobbyChatUpdateUserChanged
 **Syntax:**<br>
 GetLobbyChatUpdateUserChanged() as integer
 <br>**Description:**<br>
+The user whose status in the lobby has changed.
+Reported by LobbyChatUpdate_t.
 <br>**Returns:**<br>
+A Steam ID handle.
 
 # GetLobbyChatUpdateUserState
 **Syntax:**<br>
 GetLobbyChatUpdateUserState() as integer
 <br>**Description:**<br>
+The new user state for the user whose status changed.
+Reported by LobbyChatUpdate_t.
 <br>**Returns:**<br>
+[EChatMemberStateChange bit data](https://partner.steamgames.com/doc/api/ISteamMatchmaking#EChatMemberStateChange)
 
 # GetLobbyChatUpdateUserMakingChange
 **Syntax:**<br>
 GetLobbyChatUpdateUserMakingChange() as integer
 <br>**Description:**<br>
+Chat member who made the change.
+Reported by LobbyChatUpdate_t.
 <br>**Returns:**<br>
+A Steam ID handle.
