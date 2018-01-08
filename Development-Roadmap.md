@@ -1,4 +1,13 @@
-This page outlines the interfaces of the Steam API which will or won't be added to this plugin.
+This page outlines the interfaces of the Steam API which will and won't be added to this plugin and reasons why.
+
+Future additions can be categorized as follows (in order of easiest to most difficult to research and add):
+* Some more general Steam functions
+* Basic music control
+* Controller functions
+* Cloud support
+* Game Server support
+
+Development will roughly follow this progression.
 
 # To be researched and implemented if possible
 ## ISteamApps
