@@ -21,3 +21,10 @@
   * [[Leaderboard Information]]
   * [[Uploading Scores]]
   * [[Downloading Entries]]
+* Lobbies
+  * [[Lobby List]]
+  * [[Lobby Data]]
+  * [[Creating, Joining, and Leaving|Creating, Joining, and Leaving Lobbies]]
+  * [[Members and Status|Lobby Members and Status]]
+  * [[Chat Messages|Lobby Chat Messages]]
+  * [[Favorite Games]]
