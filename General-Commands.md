@@ -61,6 +61,22 @@ The app name or an empty string if the app has not been approved for this functi
 <br>**API Reference:**<br>
 [ISteamAppList->GetAppName](https://partner.steamgames.com/doc/api/ISteamAppList#GetAppName)
 
+# IsSteamIDValid
+**Syntax:**<br>
+IsSteamIDValid(hSteamID as integer) as integer
+<br>**Description:**<br>
+Checks to see if a Steam ID is valid.
+<br>**Returns:**<br>
+1 when the Steam ID is valid; otherwise 0.
+
+# GetHandleFromSteamID64
+**Syntax:**<br>
+GetHandleFromSteamID64(steamID64 as string) as integer
+<br>**Description:**<br>
+Returns the handle for the given SteamID64 string.
+<br>**Returns:**<br>
+A Steam ID handle or 0.
+
 # RunCallbacks
 **Syntax:**<br>
 RunCallbacks()
@@ -69,3 +85,13 @@ Allows asynchronous Steam API calls to handle any new results.
 Should be called each frame sync.
 <br>**API Reference:**<br>
 [SteamAPI_RunCallbacks](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_RunCallbacks)
+
+# GetCommandLineArgsJSON
+**Syntax:**<br>
+GetCommandLineArgsJSON() as string
+<br>**Description:**<br>
+Returns the command line arguments.
+
+_Note: This command is not part of the Steam API, but is included as a convenience._
+<br>**Returns:**<br>
+The command line arguments as a JSON string of an array of strings.
