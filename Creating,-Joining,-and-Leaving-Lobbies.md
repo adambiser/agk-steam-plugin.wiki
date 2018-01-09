@@ -104,6 +104,16 @@ Gets the response returned by the LobbyEnter_t call result.
 <br>**Returns:**<br>
 A result code as outlined at [LobbyEnter_t](https://partner.steamgames.com/doc/api/ISteamMatchmaking#LobbyEnter_t).
 
+# InviteUserToLobby
+**Syntax:**<br>
+InviteUserToLobby(hLobbySteamID as integer, int hInviteeSteamID as integer) as integer
+<br>**Description:**<br>
+Invite another user to the lobby.
+<br>**Returns:**<br>
+1 when the invitation was sent successfully; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamMatchmaking->InviteUserToLobby](https://partner.steamgames.com/doc/api/ISteamMatchmaking#InviteUserToLobby)
+
 # LeaveLobby
 **Syntax:**<br>
 LeaveLobby(hLobbySteamID) as integer
