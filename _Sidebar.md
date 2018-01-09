@@ -26,6 +26,7 @@
 * Lobbies
   * [[Lobby List]]
   * [[Creating, Joining, and Leaving|Creating, Joining, and Leaving Lobbies]]
+  * [[Lobby Game Server]]
   * [[Lobby Data]]
   * [[Members and Status|Lobby Members and Status]]
   * [[Chat Messages|Lobby Chat Messages]]
