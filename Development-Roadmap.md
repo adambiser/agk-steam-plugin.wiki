@@ -2,7 +2,7 @@ This page outlines the interfaces of the Steam API which will and won't be added
 
 Future additions can be categorized as follows (in order of easiest to most difficult to research and add):
 * Some more general Steam functions
-* Basic music control
+* ~~Basic music control~~ DONE in v1.3.1
 * Controller functions
 * Cloud support
 * Game Server support
@@ -17,7 +17,7 @@ Development will roughly follow this progression.
 | ISteamGameServer | Would be nice to the ability to have a single game server within the plugin. |
 | ISteamGameServerStats | Would be the next step after ISteamGameServer. |
 | ISteamMatchmakingServers | Follows in the same line as ISteamGameServer. |
-| ISteamMusic | Not very useful, but it looks easy to implement. |
+| ~~ISteamMusic~~ | ~~Not very useful, but it looks easy to implement.~~ DONE in 1.3.1 |
 | ISteamRemoteStorage | There are a lot of commands in this, but many are also deprecated.  See what can easily be added to the plugin. |
 | ISteamUtils | Many of these functions are only useful inside the plugin, but see if any can be exported. |
 | steam_gameserver.h | Also part of adding ISteamGameServer functionality. |
