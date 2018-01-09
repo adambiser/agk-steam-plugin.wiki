@@ -47,7 +47,8 @@ A JSON string of key/value pairs for all data for a lobby.
 SetLobbyData(hLobbySteamID as integer, key as string, value as string)
 <br>**Description:**<br>
 Sets a key/value pair in the lobby metadata.
-This can only be set by the owner of the lobby.
+
+_This can only be set by the owner of the lobby._
 <br>**API Reference:**<br>
 [ISteamMatchmaking->SetLobbyData](https://partner.steamgames.com/doc/api/ISteamMatchmaking#SetLobbyData)
 
@@ -56,7 +57,8 @@ This can only be set by the owner of the lobby.
 DeleteLobbyData(hLobbySteamID as integer, key as string) as integer
 <br>**Description:**<br>
 Removes a metadata key from the lobby.
-This can only be set by the owner of the lobby.
+
+_This can only be set by the owner of the lobby._
 <br>**Returns:**<br>
 1 when the request succeeds; otherwise 0.
 <br>**API Reference:**<br>
