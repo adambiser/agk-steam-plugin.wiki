@@ -114,6 +114,22 @@ Invite another user to the lobby.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->InviteUserToLobby](https://partner.steamgames.com/doc/api/ISteamMatchmaking#InviteUserToLobby)
 
+# HasGameLobbyJoinRequest
+**Syntax:**<br>
+HasGameLobbyJoinRequest() as integer
+<br>**Description:**<br>
+Gets whether the user has accepted a request to join a game lobby.
+<br>**Returns:**<br>
+1 when the user has accepted a request to join a game lobby; otherwise 0.
+
+# GetGameLobbyJoinRequestedLobby
+**Syntax:**<br>
+GetGameLobbyJoinRequestedLobby() as integer
+<br>**Description:**<br>
+Gets the lobby Steam ID handle to which the user was invited.
+<br>**Returns:**<br>
+A lobby Steam ID handle or 0.
+
 # LeaveLobby
 **Syntax:**<br>
 LeaveLobby(hLobbySteamID) as integer
