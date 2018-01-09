@@ -8,6 +8,19 @@ A steam ID handle or 0.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->GetLobbyOwner](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyOwner)
 
+# SetLobbyOwner
+**Syntax:**<br>
+SetLobbyOwner(hLobbySteamID as integer, hNewOwnerSteamID as integer) as integer
+<br>**Description:**<br>
+Changes who the lobby owner is.
+Triggers HasLobbyChatUpdate for all lobby members.
+
+_This can only be set by the owner of the lobby._
+<br>**Returns:**<br>
+1 if the owner is successfully changed; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamMatchmaking->SetLobbyOwner](https://partner.steamgames.com/doc/api/ISteamMatchmaking#SetLobbyOwner)
+
 # GetLobbyMemberLimit
 **Syntax:**<br>
 GetLobbyMemberLimit(hLobbySteamID as integer) as integer
@@ -17,6 +30,18 @@ The current limit on the number of users who can join the lobby.
 A positive integer or 0 if no limit.
 <br>**API Reference:**<br>
 [ISteamMatchmaking->GetLobbyMemberLimit](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyMemberLimit)
+
+# SetLobbyMemberLimit
+**Syntax:**<br>
+SetLobbyMemberLimit(hLobbySteamID as integer, maxMembers as integer) as integer
+<br>**Description:**<br>
+Set the maximum number of players that can join the lobby. The maximum cannot be more than 250.
+
+_This can only be set by the owner of the lobby._
+<br>**Returns:**<br>
+1 if the limit was successfully set; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamMatchmaking->SetLobbyMemberLimit](https://partner.steamgames.com/doc/api/ISteamMatchmaking#SetLobbyMemberLimit)
 
 # GetNumLobbyMembers
 **Syntax:**<br>
