@@ -7,6 +7,7 @@
 * [[General Commands]]
 * [[Overlay]]
 * [[Image Loading]]
+* [[Music]]
 * User and Friend Commands
   * [[Current User]]
   * [[Friend Information]]
@@ -29,4 +30,3 @@
   * [[Members and Status|Lobby Members and Status]]
   * [[Chat Messages|Lobby Chat Messages]]
   * [[Favorite Games]]
-* [[Music]]
