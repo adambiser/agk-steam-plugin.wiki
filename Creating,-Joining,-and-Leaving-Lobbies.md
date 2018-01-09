@@ -36,6 +36,30 @@ Gets the result of the CreateLobby operation.
 <br>**Returns:**<br>
 A result code as outlined at [LobbyCreated_t](https://partner.steamgames.com/doc/api/ISteamMatchmaking#LobbyCreated_t).
 
+# SetLobbyJoinable
+**Syntax:**<br>
+SetLobbyJoinable(hLobbySteamID as integer, lobbyJoinable as integer) as integer
+<br>**Description:**<br>
+Sets whether or not a lobby is joinable by other players. This always defaults to enabled for a new lobby.
+
+_This can only be set by the owner of the lobby._
+<br>**Returns:**<br>
+1 when the call succeeds; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamMatchmaking->SetLobbyJoinable](https://partner.steamgames.com/doc/api/ISteamMatchmaking#SetLobbyJoinable)
+
+# SetLobbyType
+**Syntax:**<br>
+SetLobbyType(hLobbySteamID as integer, [eLobbyType as integer](https://partner.steamgames.com/doc/api/ISteamMatchmaking#ELobbyType)) as integer
+<br>**Description:**<br>
+Updates what type of lobby this is.
+
+_This can only be set by the owner of the lobby._
+<br>**Returns:**<br>
+1 when the call succeeds; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamMatchmaking->SetLobbyType](https://partner.steamgames.com/doc/api/ISteamMatchmaking#SetLobbyType)
+
 # JoinLobby
 **Syntax:**<br>
 JoinLobby(hLobbySteamID as integer) as integer
