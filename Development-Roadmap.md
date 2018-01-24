@@ -36,7 +36,7 @@ Development will roughly follow this progression.
 | [ISteamInventory](https://partner.steamgames.com/doc/api/ISteamInventory) | This is a pretty specialized and involved interface. Will look into it only if requested. |
 | [ISteamMusicRemote](https://partner.steamgames.com/doc/api/ISteamMusicRemote) | This is a pretty specialized more involved than ISteamMusic. Will look into it only if requested. |
 | [ISteamScreenshots](https://partner.steamgames.com/doc/api/ISteamScreenshots) | Not really needed. Will look into it only if requested. |
-| [ISteamUGC](https://partner.steamgames.com/doc/api/ISteamUGC) | This is a pretty specialized and involved interface. Will look into it only if requested. |
+| [ISteamUGC](https://partner.steamgames.com/doc/api/ISteamUGC) | Steam Workshop.  This is a pretty specialized and involved interface. Will look into it only if requested. |
 | [ISteamUnifiedMessages](https://partner.steamgames.com/doc/api/ISteamUnifiedMessages) | Deprecated. |
 | [ISteamVideo](https://partner.steamgames.com/doc/api/ISteamVideo) | This is a pretty specialized and involved interface. Will look into it only if requested. |
 | [SteamEncryptedAppTicket](https://partner.steamgames.com/doc/api/SteamEncryptedAppTicket) | This is too specialized and involved. |
