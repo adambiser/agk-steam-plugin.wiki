@@ -12,7 +12,7 @@ Development will roughly follow this progression.
 # To be researched and implemented if possible
 | Interface | Notes |
 |-----------|-------|
-| [ISteamApps](https://partner.steamgames.com/doc/api/ISteamApps) | Most of these will be added to the plugin.  The DLC-related functions could be useful. |
+| ~~[ISteamApps](https://partner.steamgames.com/doc/api/ISteamApps) | Most of these will be added to the plugin.  The DLC-related functions could be useful.~~DONE in 1.4 |
 | [ISteamController](https://partner.steamgames.com/doc/api/ISteamController) | The specialized controller functions like LED color and vibration would be nice to have, but if AGK ever implements this, it wouldn't be needed. |
 | [ISteamGameServer](https://partner.steamgames.com/doc/api/ISteamGameServer) | Would be nice to the ability to have a single game server within the plugin. |
 | [ISteamGameServerStats](https://partner.steamgames.com/doc/api/ISteamGameServerStats) | Would be the next step after ISteamGameServer. |
