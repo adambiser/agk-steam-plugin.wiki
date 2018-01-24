@@ -1,7 +1,7 @@
 This page outlines the interfaces of the Steam API which will and won't be added to this plugin and reasons why.
 
 Future additions can be categorized as follows (in order of easiest to most difficult to research and add):
-* Some more general Steam functions
+* ~~Some more general Steam functions~~ DONE in v1.4
 * ~~Basic music control~~ DONE in v1.3.1
 * Controller functions
 * Cloud support
@@ -12,12 +12,12 @@ Development will roughly follow this progression.
 # To be researched and implemented if possible
 | Interface | Notes |
 |-----------|-------|
-| ~~[ISteamApps](https://partner.steamgames.com/doc/api/ISteamApps)~~ | ~~Most of these will be added to the plugin.  The DLC-related functions could be useful.~~DONE in 1.4 |
+| ~~[ISteamApps](https://partner.steamgames.com/doc/api/ISteamApps)~~ | ~~Most of these will be added to the plugin.  The DLC-related functions could be useful.~~ DONE in v1.4 |
 | [ISteamController](https://partner.steamgames.com/doc/api/ISteamController) | The specialized controller functions like LED color and vibration would be nice to have, but if AGK ever implements this, it wouldn't be needed. |
 | [ISteamGameServer](https://partner.steamgames.com/doc/api/ISteamGameServer) | Would be nice to the ability to have a single game server within the plugin. |
 | [ISteamGameServerStats](https://partner.steamgames.com/doc/api/ISteamGameServerStats) | Would be the next step after ISteamGameServer. |
 | [ISteamMatchmakingServers](https://partner.steamgames.com/doc/api/ISteamMatchmakingServers) | Follows in the same line as ISteamGameServer. |
-| ~~[ISteamMusic](https://partner.steamgames.com/doc/api/ISteamMusic)~~ | ~~Not very useful, but it looks easy to implement.~~ DONE in 1.3.1 |
+| ~~[ISteamMusic](https://partner.steamgames.com/doc/api/ISteamMusic)~~ | ~~Not very useful, but it looks easy to implement.~~ DONE in v1.3.1 |
 | [ISteamRemoteStorage](https://partner.steamgames.com/doc/api/ISteamRemoteStorage) | There are a lot of commands in this, but many are also deprecated.  See what can easily be added to the plugin. |
 | [ISteamUtils](https://partner.steamgames.com/doc/api/ISteamUtils) | Many of these functions are only useful inside the plugin, but see if any can be exported. |
 | [steam_gameserver.h](https://partner.steamgames.com/doc/api/steam_gameserver) | Also part of adding ISteamGameServer functionality. |
