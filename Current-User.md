@@ -27,3 +27,13 @@ Gets the Steam ID handle of the account currently logged into the Steam client.
 the SteamID handle
 <br>**API Reference:**<br>
 [ISteamUser->GetSteamID](https://partner.steamgames.com/doc/api/ISteamUser#GetSteamID)
+
+# IsVACBanned
+**Syntax:**<br>
+IsVACBanned() as integer
+<br>**Description:**<br>
+Checks if the user has a VAC ban on their account.
+<br>**Returns:**<br>
+1 when the user is has a VAC ban; otherwise 0.
+<br>**API Reference:**<br>
+[ISteamApps->BIsVACBanned](https://partner.steamgames.com/doc/api/ISteamApps#BIsVACBanned)
