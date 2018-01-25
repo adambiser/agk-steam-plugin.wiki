@@ -5,6 +5,8 @@
 * [[Roadmap|Development Roadmap]]
 # Command Reference
 * [[General Commands]]
+* [[App Information]]
+* [[DLC Information]]
 * [[Overlay]]
 * [[Image Loading]]
 * [[Music]]
