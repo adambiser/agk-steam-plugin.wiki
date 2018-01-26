@@ -1,7 +1,7 @@
 This page outlines the interfaces of the Steam API which will and won't be added to this plugin and reasons why.
 
 Future additions can be categorized as follows (in order of easiest to most difficult to research and add):
-* ~~Some more general Steam functions~~ DONE in v1.4
+* ~~Some more general Steam functions~~ DONE in v1.4 and 1.4.1
 * ~~Basic music control~~ DONE in v1.3.1
 * Controller functions
 * Cloud support
@@ -20,7 +20,7 @@ Development will roughly follow this progression.
 | ~~[ISteamMusic](https://partner.steamgames.com/doc/api/ISteamMusic)~~ | ~~Not very useful, but it looks easy to implement.~~ DONE in v1.3.1 |
 | [ISteamNetworking](https://partner.steamgames.com/doc/api/ISteamNetworking) | Needed for P2P multiplayer. |
 | [ISteamRemoteStorage](https://partner.steamgames.com/doc/api/ISteamRemoteStorage) | There are a lot of commands in this, but many are also deprecated.  See what can easily be added to the plugin. |
-| [ISteamUtils](https://partner.steamgames.com/doc/api/ISteamUtils) | Many of these functions are only useful inside the plugin, but see if any can be exported. |
+| ~~[ISteamUtils](https://partner.steamgames.com/doc/api/ISteamUtils)~~ | ~~Many of these functions are only useful inside the plugin, but see if any can be exported.~~ DONE in v1.4.1 |
 | [steam_gameserver.h](https://partner.steamgames.com/doc/api/steam_gameserver) | Also part of adding ISteamGameServer functionality. |
 
 # Will not be implemented
