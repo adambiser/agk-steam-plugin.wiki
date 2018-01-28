@@ -23,6 +23,8 @@ This method returns 1 once per warning.  It is not reported as an on going effec
 **Syntax:**<br>
 GetMinutesBatteryLeft() as integer
 <br>**Description:**<br>
+HasLowBatteryWarning should be checked before calling this method.
+
 Reports the estimate battery life in minutes when a low battery warning occurs.
 <br>**Returns:**<br>
 Battery life in minutes.
