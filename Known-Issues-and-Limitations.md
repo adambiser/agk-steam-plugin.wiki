@@ -4,3 +4,11 @@ Tier 1 does not appear to support UTF-8 and this limitation extends to tier 1 pl
 * GetAppName
 * GetPersonaName
 * GetFriendPersonaName
+
+# DownloadLeaderboardEntries
+
+The plugin currently limits downloaded leaderboard entries to 10 entries per download request.
+
+# ShowGamepadTextInput
+
+The plugin currently limits the maximum text length (charMax parameter) to 512 characters.
