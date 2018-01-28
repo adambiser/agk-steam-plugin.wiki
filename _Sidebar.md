@@ -1,7 +1,7 @@
 # Getting Started
 * [[Home]]
 * [[Callbacks and Call Results]]
-* [[Known Issues]]
+* [[Known Issues and Limitations]]
 * [[Roadmap|Development Roadmap]]
 # Command Reference
 * [[General Commands]]
