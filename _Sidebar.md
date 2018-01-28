@@ -34,3 +34,5 @@
   * [[Chat Messages|Lobby Chat Messages]]
   * [[Favorite Games]]
 * [[Utility Methods]]
+* [[Big Picture Mode]]
+* [[VR]]
