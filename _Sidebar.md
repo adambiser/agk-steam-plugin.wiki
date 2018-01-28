@@ -33,3 +33,4 @@
   * [[Members and Status|Lobby Members and Status]]
   * [[Chat Messages|Lobby Chat Messages]]
   * [[Favorite Games]]
+* [[Utility Methods]]
