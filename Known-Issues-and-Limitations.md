@@ -4,6 +4,7 @@ Tier 1 does not appear to support UTF-8 and this limitation extends to tier 1 pl
 * GetAppName
 * GetPersonaName
 * GetFriendPersonaName
+* GetEnteredGamepadTextInput
 
 # DownloadLeaderboardEntries
 
