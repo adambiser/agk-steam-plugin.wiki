@@ -10,9 +10,11 @@ Checks if Steam & the Steam Overlay are running in Big Picture mode.
 
 # ShowGamepadTextInput
 **Syntax:**<br>
-ShowGamepadTextInput(eInputMode as integer, eLineInputMode as integer, description as string, charMax as integer, existingText as string) as integer
+ShowGamepadTextInput([eInputMode as integer](https://partner.steamgames.com/doc/api/ISteamUtils#EGamepadTextInputMode), [eLineInputMode as integer](https://partner.steamgames.com/doc/api/ISteamUtils#EGamepadTextInputLineMode), description as string, charMax as integer, existingText as string) as integer
 <br>**Description:**<br>
 Activates the Big Picture text input dialog which only supports gamepad input.
+
+Note: charMax is limited to 512 characters.
 <br>**Returns:**<br>
 1 if the input overlay opens; otherwise 0.
 <br>**API Reference:**<br>
