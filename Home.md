@@ -14,6 +14,8 @@ The first thing that needs to be done is to import the plugin into the your proj
 
 Once that is done, the Steam API needs to be initialized by calling `Init()`.  It's worth noting that `Init()` also calls `RequestStats()` internally which starts the process of getting the user stats from Steam.
 
+The Steam API relies upon [asynchronous callbacks](https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results), so they must be given some time to process in the background of your application.  To do so, be sure to call `RunCallbacks()` each time you call `Sync()`.  Not doing so will cause some call results to never finish processing.
+
 At the end of your program, you should call `Shutdown()` to shut down the Steam API.
 
 ## Important!
