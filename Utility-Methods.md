@@ -103,34 +103,6 @@ A string.
 <br>**API Reference:**<br>
 [ISteamUtils->GetSteamUILanguage](https://partner.steamgames.com/doc/api/ISteamUtils#GetSteamUILanguage)
 
-# IsOverlayEnabled
-**Syntax:**<br>
-IsOverlayEnabled() as integer
-<br>**Description:**<br>
-Checks if the Steam Overlay is running & the user can access it.
-
-The overlay process could take a few seconds to start & hook the game process, so this function will initially return false while the overlay is loading.
-<br>**Returns:**<br>
-1 when the overlay is enabled; otherwise 0.
-<br>**API Reference:**<br>
-[ISteamUtils->IsOverlayEnabled](https://partner.steamgames.com/doc/api/ISteamUtils#IsOverlayEnabled)
-
-# SetOverlayNotificationInset
-**Syntax:**<br>
-SetOverlayNotificationInset(horizontalInset as integer, verticalInset as integer)
-<br>**Description:**<br>
-Sets the inset of the overlay notification from the corner specified by SetOverlayNotificationPosition.
-<br>**API Reference:**<br>
-[ISteamUtils->SetOverlayNotificationInset](https://partner.steamgames.com/doc/api/ISteamUtils#SetOverlayNotificationInset)
-
-# SetOverlayNotificationPosition
-**Syntax:**<br>
-SetOverlayNotificationPosition([eNotificationPosition as integer](https://partner.steamgames.com/doc/api/steam_api#ENotificationPosition))
-<br>**Description:**<br>
-Sets which corner the Steam overlay notification popup should display itself in.
-<br>**API Reference:**<br>
-[ISteamUtils->SetOverlayNotificationPosition](https://partner.steamgames.com/doc/api/ISteamUtils#SetOverlayNotificationPosition)
-
 # IsSteamShuttingDown
 **Syntax:**<br>
 IsSteamShuttingDown() as integer
