@@ -4,7 +4,7 @@ Understanding the difference between callbacks and call results is not needed wh
 
 Since Tier 1 doesn't support events, each callback and call result handled by the plugin has a method that reports its state and should be checked each frame.
 
-# Callbacks
+# [Callbacks](#callbacks)
 Callbacks are global notifications received by the application, such as a friend coming online.
 
 To handle callbacks, the plugin keeps internal lists that accumulate the data reported when callbacks fire.  To process these lists, each callback has a "Has" method and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
