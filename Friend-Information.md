@@ -10,7 +10,7 @@ string representation of the 64-bit SteamID64 in base 10.
 **Syntax:**<br>
 HasPersonaStateChanged() as integer
 <br>**Description:**<br>
-Indicates whether the PersonaStateChange_t [[callback|https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#callbacks]] has stored data.
+Indicates whether the PersonaStateChange_t [[callback|Callbacks-and-Call-Results#callbacks]] has stored data.
 <br>**Returns:**<br>
 1 when there is data stored; otherwise 0.
 <br>**API Reference:**<br>
