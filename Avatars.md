@@ -1,7 +1,8 @@
-# GetFriendAvatar
-**Syntax:**<br>
-GetFriendAvatar(hUserSteamID as integer, size as integer) as integer
-<br>**Description:**<br>
+## GetFriendAvatar
+> GetFriendAvatar(hUserSteamID as integer, size as integer) as integer
+> * _hUserSteamID_ - A user Steam ID handle.  
+> * _size_ - The size of the avatar to load.  
+
 Gets the avatar image handle for the given steam id and avatar size.  Avatars come in three sizes.  The Steam API has a command for each size, but this plugin combines them into a single command for simplicity.
 
 If the avatar has not been cached, the returned image handle will be -1.  HasAvatarImageLoaded will report when a user's avatar has loaded and GetFriendAvatar can be called again to retrieve it.
@@ -15,31 +16,28 @@ Values for the size parameter:
 #constant AVATAR_MEDIUM	1 // 64x64
 #constant AVATAR_LARGE	2 // 128x128
 ```
-<br>**Returns:**<br>
-0 when no avatar is set, -1 when the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](https://github.com/adambiser/agk-steam-plugin/wiki/Image-Loading#loadimagefromhandle) to load the image from the handle.
-<br>**API Reference:**<br>
-[ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar)<br>
-[ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar)<br>
-[ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
 
-# HasAvatarImageLoaded
-**Syntax:**<br>
-HasAvatarImageLoaded() as integer
-<br>**Description:**<br>
-Indicates whether the AvatarImageLoaded_t [[callback|https://github.com/adambiser/agk-steam-plugin/wiki/Callbacks-and-Call-Results#callbacks]] has stored data.
-<br>**Returns:**<br>
-1 when there is data stored; otherwise 0.
-<br>**API Reference:**<br>
-[ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
+**Returns:** 0 when no avatar is set, -1 when the image needs to be loaded, and a positive number is an image handle.  Use [LoadImageFromHandle](Image-Loading#loadimagefromhandle) to load the image from the handle.
 
-# GetAvatarImageLoadedUser
-**Syntax:**<br>
-GetAvatarImageLoadedUser() as integer
-<br>**Description:**<br>
+**API Reference:**: [ISteamFriends->GetSmallFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetSmallFriendAvatar), [ISteamFriends->GetMediumFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetMediumFriendAvatar), [ISteamFriends->GetLargeFriendAvatar](https://partner.steamgames.com/doc/api/ISteamFriends#GetLargeFriendAvatar)
+
+## HasAvatarImageLoaded
+> HasAvatarImageLoaded() as integer
+
+Indicates whether the AvatarImageLoaded_t [callback](Callbacks-and-Call-Results#callbacks) has stored data.
+
+**Returns:** 1 when there is data stored; otherwise 0.
+
+**API Reference:**: [ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
+
+## GetAvatarImageLoadedUser
+> GetAvatarImageLoadedUser() as integer
+
 Returns a handle for m_steamID stored from the AvatarImageLoaded_t callback.
 HasAvatarImageLoaded must be called prior to calling this function.
 Call GetFriendAvatar with the returned user handle to get the image handle
-<br>**Returns:**<br>
-The SteamID handle of the user whose avatar loaded.
-<br>**API Reference:**<br>
-[ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
+
+**Returns:** The SteamID handle of the user whose avatar loaded.
+
+**API Reference:**: [ISteamFriends->AvatarImageLoaded_t](https://partner.steamgames.com/doc/api/ISteamFriends#AvatarImageLoaded_t)
+

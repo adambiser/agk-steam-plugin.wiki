@@ -1,26 +1,32 @@
-# GetFriendCount
-**Syntax:**<br>
-GetFriendCount([friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
-<br>**Description:**<br>
-Gets the number of users the client knows about who meet a specified criteria.
-<br>**API Reference:**<br>
-[ISteamFriends->GetFriendCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendCount)
+## GetFriendCount
+> GetFriendCount([friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
+> * _friendFlags_ - A combined union (binary "or") of one or more EFriendFlags.  
 
-# GetFriendByIndex
-**Syntax:**<br>
-GetFriendByIndex(index as integer, [friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
-<br>**Description:**<br>
+Gets the number of users the client knows about who meet a specified criteria.
+
+**Returns:** The number of users that meet the specified criteria.
+
+**API Reference:**: [ISteamFriends->GetFriendCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendCount), [ISteamFriends->EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)
+
+## GetFriendByIndex
+> GetFriendByIndex(index as integer, [friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
+> * _index_ - An index between 0 and GetFriendCount.  
+> * _friendFlags_ - A combined union (binary "or") of EFriendFlags. This must be the same value as used in the previous call to GetFriendCount.  
+
 Gets the Steam ID handle of the user at the given index.
 GetFriendCount must be called prior to this command and the friendFlags value must match.
-<br>**API Reference:**<br>
-* [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
 
-# GetFriendListJSON
-**Syntax:**<br>
-GetFriendListJSON([friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as string
-<br>**Description:**<br>
+**Returns:** A Steam ID handle.
+
+**API Reference:**: [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex), [ISteamFriends->EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)
+
+## GetFriendListJSON
+> GetFriendListJSON([friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as string
+> * _friendFlags_ - A combined union (binary "or") of EFriendFlags. This must be the same value as used in the previous call to GetFriendCount.  
+
 Returns an integer array as JSON that combines the GetFriendCount and GetFriendByIndex calls.
-<br>**Returns:**<br>
-An integer array of steam ID handles as a JSON string.
-<br>**API Reference:**<br>
-[ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex)
+
+**Returns:** An integer array of Steam ID handles as a JSON string.
+
+**API Reference:**: [ISteamFriends->GetFriendByIndex](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendByIndex), [ISteamFriends->EFriendFlags](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)
+
