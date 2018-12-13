@@ -33,6 +33,10 @@
   * [[Members and Status|Lobby Members and Status]]
   * [[Chat Messages|Lobby Chat Messages]]
   * [[Favorite Games]]
+* Cloud
+  * [[Information|Cloud Information]]
+  * [[File List|Cloud File List]]
+  * [[File Methods|Cloud File Methods]]
 * [[Utility Methods]]
 * [[Big Picture Mode]]
 * [[VR]]
