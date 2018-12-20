@@ -3,7 +3,7 @@ This page outlines the interfaces of the Steam API which will and won't be added
 Future additions can be categorized as follows (in order of easiest to most difficult to research and add):
 * ~~Some more general Steam functions~~ DONE in v1.4 and 1.4.1
 * ~~Basic music control~~ DONE in v1.3.1
-* Controller functions
+* ~~Controller functions~~ DONE in v1.6
 * ~~Cloud support~~ DONE in v1.5
 * Game Server support
 
@@ -13,7 +13,7 @@ Development will roughly follow this progression.
 | Interface | Notes |
 |-----------|-------|
 | ~~[ISteamApps](https://partner.steamgames.com/doc/api/ISteamApps)~~ | ~~Most of these will be added to the plugin.  The DLC-related functions could be useful.~~ DONE in v1.4 |
-| [ISteamController](https://partner.steamgames.com/doc/api/ISteamController) | The specialized controller functions like LED color and vibration would be nice to have, but if AGK ever implements this, it wouldn't be needed. |
+| ~~[ISteamController](https://partner.steamgames.com/doc/api/ISteamController)~~ | ~~The specialized controller functions like LED color and vibration would be nice to have, but if AGK ever implements this, it wouldn't be needed.~~ DONE in v1.6 |
 | [ISteamGameServer](https://partner.steamgames.com/doc/api/ISteamGameServer) | Would be nice to the ability to have a single game server within the plugin. |
 | [ISteamGameServerStats](https://partner.steamgames.com/doc/api/ISteamGameServerStats) | Would be the next step after ISteamGameServer. |
 | [ISteamMatchmakingServers](https://partner.steamgames.com/doc/api/ISteamMatchmakingServers) | Follows in the same line as ISteamGameServer. |
