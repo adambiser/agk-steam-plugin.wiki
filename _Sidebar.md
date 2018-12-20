@@ -37,6 +37,12 @@
   * [[Information|Cloud Information]]
   * [[File List|Cloud File List]]
   * [[File Methods|Cloud File Methods]]
+* Controller
+  * [[Information|Controller Information]]
+  * [[Action Sets and Layers|Controller Action Sets and Layers]]
+  * [[Actions and Motion|Controller Actions and Motion]]
+  * [[Action Origins|Controller Action Origins]]
+  * [[Effects|Controller Effects]]
 * [[Utility Methods]]
 * [[Big Picture Mode]]
 * [[VR]]
