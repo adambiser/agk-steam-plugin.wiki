@@ -103,3 +103,12 @@ _Note: This command is not part of the Steam API, but is included as a convenien
 
 **Returns:** The Steam path.
 
+## IsSteamEmulated
+> IsSteamEmulated() as integer
+
+Attempts to detect when Steam is being emulated.  Emulation is sometimes used with pirated games, but it can also be used for valid reasons.
+
+_Note: This command is not part of the Steam API, but is included as a convenience._
+
+**Returns:** 1 when Steam emulation is detected, otherwise 0.
+
