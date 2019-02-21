@@ -20,6 +20,7 @@ Development will roughly follow this progression.
 | ~~[ISteamMusic](https://partner.steamgames.com/doc/api/ISteamMusic)~~ | ~~Not very useful, but it looks easy to implement.~~ DONE in v1.3.1 |
 | [ISteamNetworking](https://partner.steamgames.com/doc/api/ISteamNetworking) | Needed for P2P multiplayer. |
 | ~~[ISteamRemoteStorage](https://partner.steamgames.com/doc/api/ISteamRemoteStorage)~~ | ~~There are a lot of commands in this, but many are also deprecated.  See what can easily be added to the plugin.~~ DONE in v1.5 |
+| [ISteamUGC](https://partner.steamgames.com/doc/api/ISteamUGC) | Steam Workshop.  This is a pretty specialized and involved interface. |
 | ~~[ISteamUtils](https://partner.steamgames.com/doc/api/ISteamUtils)~~ | ~~Many of these functions are only useful inside the plugin, but see if any can be exported.~~ DONE in v1.4.1 |
 | [steam_gameserver.h](https://partner.steamgames.com/doc/api/steam_gameserver) | Also part of adding ISteamGameServer functionality. |
 
@@ -36,7 +37,6 @@ Development will roughly follow this progression.
 | [ISteamInventory](https://partner.steamgames.com/doc/api/ISteamInventory) | This is a pretty specialized and involved interface. Will look into it only if requested. |
 | [ISteamMusicRemote](https://partner.steamgames.com/doc/api/ISteamMusicRemote) | This is a pretty specialized more involved than ISteamMusic. Will look into it only if requested. |
 | [ISteamScreenshots](https://partner.steamgames.com/doc/api/ISteamScreenshots) | Not really needed. Will look into it only if requested. |
-| [ISteamUGC](https://partner.steamgames.com/doc/api/ISteamUGC) | Steam Workshop.  This is a pretty specialized and involved interface. Will look into it only if requested. |
 | [ISteamUnifiedMessages](https://partner.steamgames.com/doc/api/ISteamUnifiedMessages) | Deprecated. |
 | [ISteamVideo](https://partner.steamgames.com/doc/api/ISteamVideo) | This is a pretty specialized and involved interface. Will look into it only if requested. |
 | [SteamEncryptedAppTicket](https://partner.steamgames.com/doc/api/SteamEncryptedAppTicket) | This is too specialized and involved. |
