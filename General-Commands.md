@@ -112,3 +112,14 @@ _Note: This command is not part of the Steam API, but is included as a convenien
 
 **Returns:** 1 when Steam emulation is detected, otherwise 0.
 
+## SetFileAttributes
+> SetFileAttributes(filename as string, attributes as integer) as integer
+> * _filename_ - The name of the file whose attributes are to be set.  
+> * _attributes_ - The file attributes to set for the file.  
+
+Sets the attributes of a file.
+This is only included to help with development because the AppGameKit IDE deletes Steam files 
+in the project folder when the interpreter exits.
+
+**Returns:** 1 if successful; otherwise, 0.
+
