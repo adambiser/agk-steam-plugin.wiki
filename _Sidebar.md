@@ -37,7 +37,7 @@
   * [[Information|Cloud Information]]
   * [[File List|Cloud File List]]
   * [[File Methods|Cloud File Methods]]
-* Controller
+* Input (Controller)
   * [[Information|Controller Information]]
   * [[Action Sets and Layers|Controller Action Sets and Layers]]
   * [[Actions and Motion|Controller Actions and Motion]]
