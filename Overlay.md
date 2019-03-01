@@ -60,6 +60,15 @@ Activates Steam Overlay web browser directly to the specified URL.
 
 **API Reference:**: [ISteamFriends->ActivateGameOverlayToWebPage](https://partner.steamgames.com/doc/api/ISteamFriends#ActivateGameOverlayToWebPage)
 
+## ActivateGameOverlayToWebPageModal
+> ActivateGameOverlayToWebPageModal(url as string)
+> * _url_ - The webpage to open. (A fully qualified address with the protocol is required.)  
+
+Activates Steam Overlay web browser directly to the specified URL.
+The browser will be opened in a special overlay configuration which hides all other windows that the user has open in the overlay.
+
+**API Reference:**: [ISteamFriends->ActivateGameOverlayToWebPage](https://partner.steamgames.com/doc/api/ISteamFriends#ActivateGameOverlayToWebPage)
+
 ## SetOverlayNotificationInset
 > SetOverlayNotificationInset(horizontalInset as integer, verticalInset as integer)
 > * _horizontalInset_ - The horizontal (left-right) distance in pixels from the corner.  

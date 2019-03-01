@@ -104,6 +104,15 @@ Once a post has been reported, this method returns 0 until another post arrives.
 
 **API Reference:**: [ISteamApps->NewLaunchQueryParameters_t](https://partner.steamgames.com/doc/api/ISteamApps#NewLaunchQueryParameters_t)
 
+## GetLaunchCommandLine
+> GetLaunchCommandLine() as string
+
+Gets the command line if game was launched via Steam URL, e.g. steam://run/<appid>//<command line>/.
+
+**Returns:** The command line if launched via Steam URL.
+
+**API Reference:**: [ISteamApps->GetLaunchCommandLine](https://partner.steamgames.com/doc/api/ISteamApps#GetLaunchCommandLine)
+
 ## IsCybercafe
 > IsCybercafe() as integer
 
@@ -141,6 +150,15 @@ Only use this if you need to check ownership of another game related to yours, a
 **Returns:** 1 if the active user is subscribed to the specified App ID; otherwise 0.
 
 **API Reference:**: [ISteamApps->BIsSubscribedApp](https://partner.steamgames.com/doc/api/ISteamApps#BIsSubscribedApp)
+
+## IsSubscribedFromFamilySharing
+> IsSubscribedFromFamilySharing() as integer
+
+Check if user borrowed this game via Family Sharing, If true, call GetAppOwner() to get the lender SteamID
+
+**Returns:** 1 if the active user borrowed this game via Family Sharing; otherwise 0.
+
+**API Reference:**: [ISteamApps->BIsSubscribedFromFamilySharing](https://partner.steamgames.com/doc/api/ISteamApps#BIsSubscribedFromFamilySharing)
 
 ## IsSubscribedFromFreeWeekend
 > IsSubscribedFromFreeWeekend() as integer
