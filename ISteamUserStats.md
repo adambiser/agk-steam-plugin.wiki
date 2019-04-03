@@ -12,11 +12,11 @@ Use GetCallResultCode to determine whether this call was successful.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetAttachLeaderboardUGCLeaderboard_
+> * [GetAttachLeaderboardUGCLeaderboard](ISteamUserStats#GetAttachLeaderboardUGCLeaderboard)
 
 **Reference:**  
-[AttachLeaderboardUGC](https://partner.steamgames.com/doc/api/ISteamUserStats#AttachLeaderboardUGC)  
-[LeaderboardUGCSet_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardUGCSet_t)
+[ISteamUserStats#AttachLeaderboardUGC](https://partner.steamgames.com/doc/api/ISteamUserStats#AttachLeaderboardUGC)  
+[ISteamUserStats#LeaderboardUGCSet_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardUGCSet_t)
 
 ## GetAttachLeaderboardUGCLeaderboard
 > GetAttachLeaderboardUGCLeaderboard(hCallResult as integer) as integer
@@ -24,7 +24,7 @@ Use GetCallResultCode to determine whether this call was successful.
 
 Returns the leaderboard handle for the AttachLeaderboardUGC call result.
 
-_This method should only be used when the call result returned by AttachLeaderboardUGC has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [AttachLeaderboardUGC](ISteamUserStats#AttachLeaderboardUGC) has reported a GetCallResultCode of 1._
 
 **Returns:** A leaderboard handle.
 
@@ -40,7 +40,7 @@ _This method is generally just for testing purposes._
 **Returns:** int: 1 when the call succeeds; otherwise 0.
 
 **Reference:**  
-[ClearAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#ClearAchievement)
+[ISteamUserStats#ClearAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#ClearAchievement)
 
 ## DownloadLeaderboardEntries
 > DownloadLeaderboardEntries(hLeaderboard as integer, [eLeaderboardDataRequest as integer](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardDataRequest), rangeStart as integer, rangeEnd as integer) as integer
@@ -54,17 +54,17 @@ Downloads entries from a leaderboard.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetDownloadLeaderboardHandle_  
-> * _GetDownloadLeaderboardEntryCount_  
-> * _GetDownloadLeaderboardEntryUser_  
-> * _GetDownloadLeaderboardEntryGlobalRank_  
-> * _GetDownloadLeaderboardEntryScore_  
-> * _GetDownloadLeaderboardEntryDetails_  
-> * _GetDownloadLeaderboardEntryUGC_
+> * [GetDownloadLeaderboardHandle](ISteamUserStats#GetDownloadLeaderboardHandle)  
+> * [GetDownloadLeaderboardEntryCount](ISteamUserStats#GetDownloadLeaderboardEntryCount)  
+> * [GetDownloadLeaderboardEntryUser](ISteamUserStats#GetDownloadLeaderboardEntryUser)  
+> * [GetDownloadLeaderboardEntryGlobalRank](ISteamUserStats#GetDownloadLeaderboardEntryGlobalRank)  
+> * [GetDownloadLeaderboardEntryScore](ISteamUserStats#GetDownloadLeaderboardEntryScore)  
+> * [GetDownloadLeaderboardEntryDetails](ISteamUserStats#GetDownloadLeaderboardEntryDetails)  
+> * [GetDownloadLeaderboardEntryUGC](ISteamUserStats#GetDownloadLeaderboardEntryUGC)
 
 **Reference:**  
-[DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
-[LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)
 
 ## AddDownloadLeaderboardEntriesUser
 > AddDownloadLeaderboardEntriesUser(hSteamIDUser as integer)
@@ -73,7 +73,7 @@ Downloads entries from a leaderboard.
 Adds a user to be retrieved in the next DownloadLeaderboardEntriesForUsers call.
 
 **Reference:**  
-[DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
 
 ## DownloadLeaderboardEntriesForUsers
 > DownloadLeaderboardEntriesForUsers(hLeaderboard as integer) as integer
@@ -84,17 +84,17 @@ Fetches leaderboard entries for an arbitrary set of users on a specified leaderb
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetDownloadLeaderboardHandle_  
-> * _GetDownloadLeaderboardEntryCount_  
-> * _GetDownloadLeaderboardEntryUser_  
-> * _GetDownloadLeaderboardEntryGlobalRank_  
-> * _GetDownloadLeaderboardEntryScore_  
-> * _GetDownloadLeaderboardEntryDetails_  
-> * _GetDownloadLeaderboardEntryUGC_
+> * [GetDownloadLeaderboardHandle](ISteamUserStats#GetDownloadLeaderboardHandle)  
+> * [GetDownloadLeaderboardEntryCount](ISteamUserStats#GetDownloadLeaderboardEntryCount)  
+> * [GetDownloadLeaderboardEntryUser](ISteamUserStats#GetDownloadLeaderboardEntryUser)  
+> * [GetDownloadLeaderboardEntryGlobalRank](ISteamUserStats#GetDownloadLeaderboardEntryGlobalRank)  
+> * [GetDownloadLeaderboardEntryScore](ISteamUserStats#GetDownloadLeaderboardEntryScore)  
+> * [GetDownloadLeaderboardEntryDetails](ISteamUserStats#GetDownloadLeaderboardEntryDetails)  
+> * [GetDownloadLeaderboardEntryUGC](ISteamUserStats#GetDownloadLeaderboardEntryUGC)
 
 **Reference:**  
-[DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)  
-[LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)
 
 ## GetDownloadLeaderboardHandle
 > GetDownloadLeaderboardHandle(hCallResult as integer) as integer
@@ -102,7 +102,7 @@ Fetches leaderboard entries for an arbitrary set of users on a specified leaderb
 
 Returns the handle to the leaderboard for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A Steam ID handle.
 
@@ -112,7 +112,7 @@ _This method should only be used when the call result returned by DownloadLeader
 
 Returns the entry count for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** The number of entries.
 
@@ -123,7 +123,7 @@ _This method should only be used when the call result returned by DownloadLeader
 
 Returns the handle of the user of an entry for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A Steam ID handle.
 
@@ -134,7 +134,7 @@ _This method should only be used when the call result returned by DownloadLeader
 
 Returns the global rank of an entry for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A Steam ID handle.
 
@@ -145,7 +145,7 @@ _This method should only be used when the call result returned by DownloadLeader
 
 Returns the score of an entry for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** An integer
 
@@ -156,7 +156,7 @@ _This method should only be used when the call result returned by DownloadLeader
 
 Returns a JSON array of integers for the details of an entry for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A JSON array of integers.
 
@@ -167,7 +167,7 @@ _This method should only be used when the call result returned by DownloadLeader
 
 Returns the UGC handle for the details of an entry for the DownloadLeaderboardEntries call.
 
-_This method should only be used when the call result returned by DownloadLeaderboardEntries or DownloadLeaderboardEntriesForUsers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A UGC handle or 0.
 
@@ -180,11 +180,11 @@ Sends a request to find the handle for a leaderboard.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetFindLeaderboardFound_  
-> * _GetFindLeaderboardHandle_
+> * [GetFindLeaderboardFound](ISteamUserStats#GetFindLeaderboardFound)  
+> * [GetFindLeaderboardHandle](ISteamUserStats#GetFindLeaderboardHandle)
 
 **Reference:**  
-[FindLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindLeaderboard)
+[ISteamUserStats#FindLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindLeaderboard)
 
 ## FindOrCreateLeaderboard
 > FindOrCreateLeaderboard(leaderboardName as string, [eLeaderboardSortMethod as integer](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardSortMethod), [eLeaderboardDisplayType as integer](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardDisplayType)) as integer
@@ -201,11 +201,11 @@ _Note: If either eLeaderboardSortMethod OR eLeaderboardDisplayType are 0 (none),
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetFindLeaderboardFound_  
-> * _GetFindLeaderboardHandle_
+> * [GetFindLeaderboardFound](ISteamUserStats#GetFindLeaderboardFound)  
+> * [GetFindLeaderboardHandle](ISteamUserStats#GetFindLeaderboardHandle)
 
 **Reference:**  
-[FindOrCreateLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindOrCreateLeaderboard)
+[ISteamUserStats#FindOrCreateLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindOrCreateLeaderboard)
 
 ## GetFindLeaderboardFound
 > GetFindLeaderboardFound(hCallResult as integer) as integer
@@ -213,12 +213,12 @@ _Note: If either eLeaderboardSortMethod OR eLeaderboardDisplayType are 0 (none),
 
 Returns whether the leaderboard was found for the FindLeaderboard call.
 
-_This method should only be used when the call result returned by FindLeaderboard or FindOrCreateLeaderboard has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [FindLeaderboard](ISteamUserStats#FindLeaderboard) or [FindOrCreateLeaderboard](ISteamUserStats#FindOrCreateLeaderboard) has reported a GetCallResultCode of 1._
 
 **Returns:** 1 if found; otherwise 0.
 
 **Reference:**  
-[LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)
+[ISteamUserStats#LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)
 
 ## GetFindLeaderboardHandle
 > GetFindLeaderboardHandle(hCallResult as integer) as integer
@@ -226,12 +226,12 @@ _This method should only be used when the call result returned by FindLeaderboar
 
 Returns the found leaderboard for the FindLeaderboard call.
 
-_This method should only be used when the call result returned by FindLeaderboard or FindOrCreateLeaderboard has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [FindLeaderboard](ISteamUserStats#FindLeaderboard) or [FindOrCreateLeaderboard](ISteamUserStats#FindOrCreateLeaderboard) has reported a GetCallResultCode of 1._
 
 **Returns:** A Steam ID handle.
 
 **Reference:**  
-[LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)
+[ISteamUserStats#LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)
 
 ## GetAchievement
 > GetAchievement(name as string) as integer
@@ -242,7 +242,7 @@ Gets whether the user has achieved this achievement.
 **Returns:** 1 when the user has achieved this achievement; otherwise 0.
 
 **Reference:**  
-[GetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievement)
+[ISteamUserStats#GetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievement)
 
 ## GetAchievementAchievedPercent
 > GetAchievementAchievedPercent(name as string) as float
@@ -257,7 +257,7 @@ _If RequestGlobalAchievementPercentages has not been called or if the specified 
 **Returns:** The percentage of people that have unlocked this achievement from 0 to 100 or -1 if there is an error.
 
 **Reference:**  
-[GetAchievementAchievedPercent](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementAchievedPercent)
+[ISteamUserStats#GetAchievementAchievedPercent](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementAchievedPercent)
 
 ## GetAchievementUnlockTime
 > GetAchievementUnlockTime(name as string) as integer
@@ -268,7 +268,7 @@ Gets the time at which an achievement was unlocked, if ever.
 **Returns:** The unload time in Unix time.
 
 **Reference:**  
-[GetAchievementAndUnlockTime](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementAndUnlockTime)
+[ISteamUserStats#GetAchievementAndUnlockTime](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementAndUnlockTime)
 
 ## GetAchievementDisplayName
 > GetAchievementDisplayName(name as string) as string
@@ -279,7 +279,7 @@ Gets the localized achievement name.
 **Returns:** The localized achievement name.
 
 **Reference:**  
-[GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
+[ISteamUserStats#GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
 
 ## GetAchievementDisplayDesc
 > GetAchievementDisplayDesc(name as string) as string
@@ -290,7 +290,7 @@ Gets the localized achievement description.
 **Returns:** The localized achievement description.
 
 **Reference:**  
-[GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
+[ISteamUserStats#GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
 
 ## GetAchievementDisplayHidden
 > GetAchievementDisplayHidden(name as string) as integer
@@ -301,7 +301,7 @@ Gets whether an achievement is hidden.
 **Returns:** 1 when the achievement is hidden, 0 when it is not hidden.
 
 **Reference:**  
-[GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
+[ISteamUserStats#GetAchievementDisplayAttribute](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementDisplayAttribute)
 
 ## GetAchievementIcon
 > GetAchievementIcon(name as string) as integer
@@ -312,7 +312,7 @@ Gets the achievement icon for the current user's current achievement state.
 **Returns:** 0 when no icon is set, -1 when the icon needs to download via callback, or an image handle. [Similar to how avatars work.](Avatars)
 
 **Reference:**  
-[GetAchievementIcon](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementIcon)
+[ISteamUserStats#GetAchievementIcon](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementIcon)
 
 ## GetAchievementAPIName
 > GetAchievementAPIName(index as integer) as string
@@ -325,7 +325,7 @@ _This method is generally just for testing purposes since the app should already
 **Returns:** Gets the 'API name' for an achievement index between 0 and GetNumAchievements.
 
 **Reference:**  
-[GetAchievementName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementName)
+[ISteamUserStats#GetAchievementName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievementName)
 
 ## GetGlobalStatInt64AsString
 > GetGlobalStatInt64AsString(name as string) as string
@@ -342,7 +342,7 @@ _If there is a problem getting the value, an error is raised._
 **Returns:** The lifetime totals for a stat.
 
 **Reference:**  
-[GetGlobalStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStat)
+[ISteamUserStats#GetGlobalStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStat)
 
 ## GetGlobalStatDoubleAsString
 > GetGlobalStatDoubleAsString(name as string, precision as integer) as string
@@ -360,7 +360,7 @@ _If there is a problem getting the value, an error is raised._
 **Returns:** The lifetime totals for a stat.
 
 **Reference:**  
-[GetGlobalStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStat)
+[ISteamUserStats#GetGlobalStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStat)
 
 ## GetGlobalStatHistoryInt64JSON
 > GetGlobalStatHistoryInt64JSON(name as string) as string
@@ -373,7 +373,7 @@ Returned as a JSON array of strings, starting with today's value.
 **Returns:** A JSON array of int64 values as strings.
 
 **Reference:**  
-[GetGlobalStatHistory](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStatHistory)
+[ISteamUserStats#GetGlobalStatHistory](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStatHistory)
 
 ## GetGlobalStatHistoryDoubleJSON
 > GetGlobalStatHistoryDoubleJSON(name as string, precision as integer) as string
@@ -387,7 +387,7 @@ Returned as a JSON array of strings, starting with today's value.
 **Returns:** A JSON array of double values as strings.
 
 **Reference:**  
-[GetGlobalStatHistory](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStatHistory)
+[ISteamUserStats#GetGlobalStatHistory](https://partner.steamgames.com/doc/api/ISteamUserStats#GetGlobalStatHistory)
 
 ## GetLeaderboardDisplayType
 > GetLeaderboardDisplayType(hLeaderboard as integer) as integer
@@ -398,8 +398,8 @@ Returns the display type of a leaderboard.
 **Returns:** An ELeaderboardDisplayType value.
 
 **Reference:**  
-[GetLeaderboardDisplayType](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardDisplayType)  
-[ELeaderboardDisplayType](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardDisplayType)
+[ISteamUserStats#GetLeaderboardDisplayType](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardDisplayType)  
+[ISteamUserStats#ELeaderboardDisplayType](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardDisplayType)
 
 ## GetLeaderboardEntryCount
 > GetLeaderboardEntryCount(hLeaderboard as integer) as integer
@@ -410,7 +410,7 @@ Returns the total number of entries in a leaderboard.
 **Returns:** The number of entries in the leaderboard.
 
 **Reference:**  
-[GetLeaderboardEntryCount](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardEntryCount)
+[ISteamUserStats#GetLeaderboardEntryCount](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardEntryCount)
 
 ## GetLeaderboardName
 > GetLeaderboardName(hLeaderboard as integer) as string
@@ -421,7 +421,7 @@ Returns the leaderboard name.
 **Returns:** The leaderboard name.
 
 **Reference:**  
-[GetLeaderboardName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardName)
+[ISteamUserStats#GetLeaderboardName](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardName)
 
 ## GetLeaderboardSortMethod
 > GetLeaderboardSortMethod(hLeaderboard as integer) as integer
@@ -432,8 +432,8 @@ Returns the sort order of a leaderboard.
 **Returns:** ELeaderboardSortMethod value.
 
 **Reference:**  
-[GetLeaderboardSortMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardSortMethod)  
-[ELeaderboardSortMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardSortMethod)
+[ISteamUserStats#GetLeaderboardSortMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#GetLeaderboardSortMethod)  
+[ISteamUserStats#ELeaderboardSortMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardSortMethod)
 
 ## GetMostAchievedAchievementInfo
 > GetMostAchievedAchievementInfo() as integer
@@ -448,16 +448,16 @@ _Note: The plugin keeps track of the iterator mentioned in the Steamworks docume
 Usage:
 ```
 if Steam.GetMostAchievedAchievementInfo()
-repeat
-Log("Name: " + Steam.GetMostAchievedAchievementInfoName() + ", percent: " + str(Steam.GetMostAchievedAchievementInfoPercent()) + ", unlocked: " + str(Steam.GetMostAchievedAchievementInfoUnlocked()))
-until not Steam.GetNextMostAchievedAchievementInfo()
+    repeat
+        Log("Name: " + Steam.GetMostAchievedAchievementInfoName() + ", percent: " + str(Steam.GetMostAchievedAchievementInfoPercent()) + ", unlocked: " + str(Steam.GetMostAchievedAchievementInfoUnlocked()))
+    until not Steam.GetNextMostAchievedAchievementInfo()
 endif
 ```
 
 **Returns:** 1 If achievement info was loaded; otherwise 0.
 
 **Reference:**  
-[GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)
+[ISteamUserStats#GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)
 
 ## GetNextMostAchievedAchievementInfo
 > GetNextMostAchievedAchievementInfo() as integer
@@ -472,16 +472,16 @@ _Note: The plugin keeps track of the iterator mentioned in the Steamworks docume
 Usage:
 ```
 if Steam.GetMostAchievedAchievementInfo()
-repeat
-Log("Name: " + Steam.GetMostAchievedAchievementInfoName() + ", percent: " + str(Steam.GetMostAchievedAchievementInfoPercent()) + ", unlocked: " + str(Steam.GetMostAchievedAchievementInfoUnlocked()))
-until not Steam.GetNextMostAchievedAchievementInfo()
+    repeat
+        Log("Name: " + Steam.GetMostAchievedAchievementInfoName() + ", percent: " + str(Steam.GetMostAchievedAchievementInfoPercent()) + ", unlocked: " + str(Steam.GetMostAchievedAchievementInfoUnlocked()))
+    until not Steam.GetNextMostAchievedAchievementInfo()
 endif
 ```
 
 **Returns:** 1 If achievement info was loaded; otherwise 0.
 
 **Reference:**  
-[GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
+[ISteamUserStats#GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
 
 ## GetMostAchievedAchievementInfoName
 > GetMostAchievedAchievementInfoName() as string
@@ -491,8 +491,8 @@ Returns the 'API Name' of the achievement as loaded by GetMostAchievedAchievemen
 **Returns:** 'API Name' of an achievement or an empty string.
 
 **Reference:**  
-[GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)  
-[GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
+[ISteamUserStats#GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)  
+[ISteamUserStats#GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
 
 ## GetMostAchievedAchievementInfoPercent
 > GetMostAchievedAchievementInfoPercent() as float
@@ -502,8 +502,8 @@ Returns the percentage of people that have unlocked this achievement from 0 to 1
 **Returns:** A float.
 
 **Reference:**  
-[GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)  
-[GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
+[ISteamUserStats#GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)  
+[ISteamUserStats#GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
 
 ## GetMostAchievedAchievementInfoUnlocked
 > GetMostAchievedAchievementInfoUnlocked() as integer
@@ -513,8 +513,8 @@ Returns an integer indicating whether the current user has unlocked this achieve
 **Returns:** 1 if the current user has unlocked this achievement; otherwise 0;
 
 **Reference:**  
-[GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)  
-[GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
+[ISteamUserStats#GetMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetMostAchievedAchievementInfo)  
+[ISteamUserStats#GetNextMostAchievedAchievementInfo](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNextMostAchievedAchievementInfo)
 
 ## GetNumAchievements
 > GetNumAchievements() as integer
@@ -526,7 +526,7 @@ _This method is generally just for testing purposes since the app should already
 **Returns:** The number of achievements.
 
 **Reference:**  
-[GetNumAchievements](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumAchievements)
+[ISteamUserStats#GetNumAchievements](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumAchievements)
 
 ## GetNumberOfCurrentPlayers
 > GetNumberOfCurrentPlayers() as integer
@@ -536,11 +536,11 @@ Asynchronously retrieves the total number of players currently playing the curre
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetNumberOfCurrentPlayersResult_
+> * [GetNumberOfCurrentPlayersResult](ISteamUserStats#GetNumberOfCurrentPlayersResult)
 
 **Reference:**  
-[GetNumberOfCurrentPlayers](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumberOfCurrentPlayers)  
-[NumberOfCurrentPlayers_t](https://partner.steamgames.com/doc/api/ISteamUserStats#NumberOfCurrentPlayers_t)
+[ISteamUserStats#GetNumberOfCurrentPlayers](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumberOfCurrentPlayers)  
+[ISteamUserStats#NumberOfCurrentPlayers_t](https://partner.steamgames.com/doc/api/ISteamUserStats#NumberOfCurrentPlayers_t)
 
 ## GetNumberOfCurrentPlayersResult
 > GetNumberOfCurrentPlayersResult(hCallResult as integer) as integer
@@ -548,13 +548,13 @@ Asynchronously retrieves the total number of players currently playing the curre
 
 Returns the number of current players returned by the GetNumberOfCurrentPlayers call.
 
-_This method should only be used when the call result returned by GetNumberOfCurrentPlayers has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [GetNumberOfCurrentPlayers](ISteamUserStats#GetNumberOfCurrentPlayers) has reported a GetCallResultCode of 1._
 
 **Returns:** An integer.
 
 **Reference:**  
-[GetNumberOfCurrentPlayers](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumberOfCurrentPlayers)  
-[NumberOfCurrentPlayers_t](https://partner.steamgames.com/doc/api/ISteamUserStats#NumberOfCurrentPlayers_t)
+[ISteamUserStats#GetNumberOfCurrentPlayers](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumberOfCurrentPlayers)  
+[ISteamUserStats#NumberOfCurrentPlayers_t](https://partner.steamgames.com/doc/api/ISteamUserStats#NumberOfCurrentPlayers_t)
 
 ## GetStatInt
 > GetStatInt(name as string) as integer
@@ -566,7 +566,7 @@ If the stat is not defined as an integer, an error will be raised.
 **Returns:** The value of the stat.
 
 **Reference:**  
-[GetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetStat)
+[ISteamUserStats#GetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetStat)
 
 ## GetStatFloat
 > GetStatFloat(name as string) as float
@@ -578,7 +578,7 @@ If the stat is not defined as a float, an error will be raised.
 **Returns:** The value of the stat.
 
 **Reference:**  
-[GetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetStat)
+[ISteamUserStats#GetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetStat)
 
 ## GetUserAchievement
 > GetUserAchievement(hSteamID as integer, name as string) as integer
@@ -590,7 +590,7 @@ Gets whether the specified user has achieved this achievement.
 **Returns:** 1 when the user has achieved this achievement; otherwise 0.
 
 **Reference:**  
-[GetUserAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserAchievement)
+[ISteamUserStats#GetUserAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserAchievement)
 
 ## GetUserAchievementUnlockTime
 > GetUserAchievementUnlockTime(hSteamID as integer, name as string) as integer
@@ -602,7 +602,7 @@ Gets the time at which an achievement was unlocked, if ever.
 **Returns:** The unload time in Unix time.
 
 **Reference:**  
-[GetUserAchievementAndUnlockTime](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserAchievementAndUnlockTime)
+[ISteamUserStats#GetUserAchievementAndUnlockTime](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserAchievementAndUnlockTime)
 
 ## GetUserStatInt
 > GetUserStatInt(hSteamID as integer, name as string) as integer
@@ -615,7 +615,7 @@ If the stat is not defined as an integer, an error will be raised.
 **Returns:** The value of the stat.
 
 **Reference:**  
-[GetUserStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserStat)
+[ISteamUserStats#GetUserStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserStat)
 
 ## GetUserStatFloat
 > GetUserStatFloat(hSteamID as integer, name as string) as float
@@ -628,7 +628,7 @@ If the stat is not defined as a float, an error will be raised.
 **Returns:** The value of the stat.
 
 **Reference:**  
-[GetUserStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserStat)
+[ISteamUserStats#GetUserStat](https://partner.steamgames.com/doc/api/ISteamUserStats#GetUserStat)
 
 ## IndicateAchievementProgress
 > IndicateAchievementProgress(name as string, curProgress as integer, maxProgress as integer) as integer
@@ -647,7 +647,7 @@ ie: Every 25 wins out of 100.
 **Returns:** 1 when the call succeeds; otherwise 0.
 
 **Reference:**  
-[IndicateAchievementProgress](https://partner.steamgames.com/doc/api/ISteamUserStats#IndicateAchievementProgress)
+[ISteamUserStats#IndicateAchievementProgress](https://partner.steamgames.com/doc/api/ISteamUserStats#IndicateAchievementProgress)
 
 ## RequestCurrentStats
 > RequestCurrentStats() as integer
@@ -661,7 +661,7 @@ _This command is called within Init so AppGameKit code will likely never need to
 **Returns:** 1 when sending the request succeeds; otherwise 0.  This is not an indication of whether user stats are initialized.  See StatsInitialized.
 
 **Reference:**  
-[RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
+[ISteamUserStats#RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
 
 ## RequestGlobalAchievementPercentages
 > RequestGlobalAchievementPercentages() as integer
@@ -673,8 +673,8 @@ Use GetCallResultCode to determine when the call result finishes and its result.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Reference:**  
-[RequestGlobalAchievementPercentages](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestGlobalAchievementPercentages)  
-[GlobalAchievementPercentagesReady_t](https://partner.steamgames.com/doc/api/ISteamUserStats#GlobalAchievementPercentagesReady_t)
+[ISteamUserStats#RequestGlobalAchievementPercentages](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestGlobalAchievementPercentages)  
+[ISteamUserStats#GlobalAchievementPercentagesReady_t](https://partner.steamgames.com/doc/api/ISteamUserStats#GlobalAchievementPercentagesReady_t)
 
 ## RequestGlobalStats
 > RequestGlobalStats(historyDays as integer) as integer
@@ -687,8 +687,8 @@ Use GetCallResultCode to determine when the call result finishes and its result.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Reference:**  
-[RequestGlobalStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestGlobalStats)  
-[GlobalStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#GlobalStatsReceived_t)
+[ISteamUserStats#RequestGlobalStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestGlobalStats)  
+[ISteamUserStats#GlobalStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#GlobalStatsReceived_t)
 
 ## RequestUserStats
 > RequestUserStats(hSteamID as integer) as integer
@@ -701,7 +701,7 @@ Sends a request for another user's stats to Steam.
 **Returns:** 1 when sending the request succeeds; otherwise 0.  This is not an indication of whether user stats are initialized.  See StatsInitialized.
 
 **Reference:**  
-[RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
+[ISteamUserStats#RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
 
 ## ResetAllStats
 > ResetAllStats(achievementsToo as integer) as integer
@@ -714,7 +714,7 @@ Resets user stats and optionally all achievements (when bAchievementsToo is 1). 
 **Returns:** 1 when sending the request to clear user stats succeeds; otherwise 0.
 
 **Reference:**  
-[ResetAllStats](https://partner.steamgames.com/doc/api/ISteamUserStats#ResetAllStats)
+[ISteamUserStats#ResetAllStats](https://partner.steamgames.com/doc/api/ISteamUserStats#ResetAllStats)
 
 ## SetAchievement
 > SetAchievement(name as string) as integer
@@ -727,7 +727,7 @@ Call StoreStats afterward to notify the user of the achievement.  Otherwise, the
 **Returns:** 1 when the call succeeds; otherwise 0.
 
 **Reference:**  
-[SetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#SetAchievement)
+[ISteamUserStats#SetAchievement](https://partner.steamgames.com/doc/api/ISteamUserStats#SetAchievement)
 
 ## SetStatInt
 > SetStatInt(name as string, value as integer) as integer
@@ -739,7 +739,7 @@ Sets the value of an integer stat for the current user.
 **Returns:** 1 if setting the value succeeds; otherwise 0.
 
 **Reference:**  
-[SetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#SetStat)
+[ISteamUserStats#SetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#SetStat)
 
 ## SetStatFloat
 > SetStatFloat(name as string, value as float) as integer
@@ -751,7 +751,7 @@ Sets the value of a float stat for the current user.
 **Returns:** 1 if setting the value succeeds; otherwise 0.
 
 **Reference:**  
-[SetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#SetStat)
+[ISteamUserStats#SetStat](https://partner.steamgames.com/doc/api/ISteamUserStats#SetStat)
 
 ## StoreStats
 > StoreStats() as integer
@@ -761,7 +761,7 @@ Stores user stats online.
 **Returns:** 1 when sending the request to store user stats succeeds; otherwise 0.
 
 **Reference:**  
-[StoreStats](https://partner.steamgames.com/doc/api/ISteamUserStats#StoreStats)
+[ISteamUserStats#StoreStats](https://partner.steamgames.com/doc/api/ISteamUserStats#StoreStats)
 
 ## IsStoringStats
 > IsStoringStats() as integer
@@ -771,7 +771,7 @@ Returns whether stats are currently being stored.
 **Returns:** 1 while stats are being stored; otherwise 0.
 
 **Reference:**  
-[StoreStats](https://partner.steamgames.com/doc/api/ISteamUserStats#StoreStats)
+[ISteamUserStats#StoreStats](https://partner.steamgames.com/doc/api/ISteamUserStats#StoreStats)
 
 ## UpdateAvgRateStat
 > UpdateAvgRateStat(name as string, countThisSession as float, sessionLength as float) as integer
@@ -784,7 +784,7 @@ Updates an AVGRATE stat with new values.  The value of these fields can be read 
 **Returns:** 1 if setting the stat succeeds; otherwise 0.
 
 **Reference:**  
-[UpdateAvgRateStat](https://partner.steamgames.com/doc/api/ISteamUserStats#UpdateAvgRateStat)
+[ISteamUserStats#UpdateAvgRateStat](https://partner.steamgames.com/doc/api/ISteamUserStats#UpdateAvgRateStat)
 
 ## AddUploadLeaderboardScoreDetail
 > AddUploadLeaderboardScoreDetail(detail as integer) as integer
@@ -796,7 +796,7 @@ Details are optional.
 **Returns:** 1 if the detail was successfully added; otherwise 0 meaning that the maximum number of details has been reached.
 
 **Reference:**  
-[UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)
 
 ## UploadLeaderboardScore
 > UploadLeaderboardScore(hLeaderboard as integer, score as integer) as integer
@@ -808,16 +808,16 @@ Uploads a score to a leaderboard.  The leaderboard will keep the user's best sco
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetUploadLeaderboardScoreSuccess_  
-> * _GetUploadLeaderboardScoreHandle_  
-> * _GetUploadLeaderboardScoreValue_  
-> * _GetUploadLeaderboardScoreChanged_  
-> * _GetUploadLeaderboardScoreRankNew_  
-> * _GetUploadLeaderboardScoreRankPrevious_
+> * [GetUploadLeaderboardScoreSuccess](ISteamUserStats#GetUploadLeaderboardScoreSuccess)  
+> * [GetUploadLeaderboardScoreHandle](ISteamUserStats#GetUploadLeaderboardScoreHandle)  
+> * [GetUploadLeaderboardScoreValue](ISteamUserStats#GetUploadLeaderboardScoreValue)  
+> * [GetUploadLeaderboardScoreChanged](ISteamUserStats#GetUploadLeaderboardScoreChanged)  
+> * [GetUploadLeaderboardScoreRankNew](ISteamUserStats#GetUploadLeaderboardScoreRankNew)  
+> * [GetUploadLeaderboardScoreRankPrevious](ISteamUserStats#GetUploadLeaderboardScoreRankPrevious)
 
 **Reference:**  
-[UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
-[ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## UploadLeaderboardScoreForceUpdate
 > UploadLeaderboardScoreForceUpdate(hLeaderboard as integer, score as integer) as integer
@@ -829,16 +829,16 @@ Uploads a score to a leaderboard.  Forces the server to accept the uploaded scor
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * _GetUploadLeaderboardScoreSuccess_  
-> * _GetUploadLeaderboardScoreHandle_  
-> * _GetUploadLeaderboardScoreValue_  
-> * _GetUploadLeaderboardScoreChanged_  
-> * _GetUploadLeaderboardScoreRankNew_  
-> * _GetUploadLeaderboardScoreRankPrevious_
+> * [GetUploadLeaderboardScoreSuccess](ISteamUserStats#GetUploadLeaderboardScoreSuccess)  
+> * [GetUploadLeaderboardScoreHandle](ISteamUserStats#GetUploadLeaderboardScoreHandle)  
+> * [GetUploadLeaderboardScoreValue](ISteamUserStats#GetUploadLeaderboardScoreValue)  
+> * [GetUploadLeaderboardScoreChanged](ISteamUserStats#GetUploadLeaderboardScoreChanged)  
+> * [GetUploadLeaderboardScoreRankNew](ISteamUserStats#GetUploadLeaderboardScoreRankNew)  
+> * [GetUploadLeaderboardScoreRankPrevious](ISteamUserStats#GetUploadLeaderboardScoreRankPrevious)
 
 **Reference:**  
-[UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
-[ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## GetUploadLeaderboardScoreSuccess
 > GetUploadLeaderboardScoreSuccess(hCallResult as integer) as integer
@@ -846,12 +846,12 @@ Uploads a score to a leaderboard.  Forces the server to accept the uploaded scor
 
 Returns the success of the UploadLeaderboardScore call.
 
-_This method should only be used when the call result returned by UploadLeaderboardScore or UploadLeaderboardScoreForceUpdate has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [UploadLeaderboardScore](ISteamUserStats#UploadLeaderboardScore) or [UploadLeaderboardScoreForceUpdate](ISteamUserStats#UploadLeaderboardScoreForceUpdate) has reported a GetCallResultCode of 1._
 
 **Returns:** 1 on success; otherwise 0.
 
 **Reference:**  
-[LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
 
 ## GetUploadLeaderboardScoreHandle
 > GetUploadLeaderboardScoreHandle(hCallResult as integer) as integer
@@ -859,12 +859,12 @@ _This method should only be used when the call result returned by UploadLeaderbo
 
 Returns the leaderboard handle of the UploadLeaderboardScore call.
 
-_This method should only be used when the call result returned by UploadLeaderboardScore or UploadLeaderboardScoreForceUpdate has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [UploadLeaderboardScore](ISteamUserStats#UploadLeaderboardScore) or [UploadLeaderboardScoreForceUpdate](ISteamUserStats#UploadLeaderboardScoreForceUpdate) has reported a GetCallResultCode of 1._
 
 **Returns:** A Steam ID handle.
 
 **Reference:**  
-[LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
 
 ## GetUploadLeaderboardScoreValue
 > GetUploadLeaderboardScoreValue(hCallResult as integer) as integer
@@ -872,12 +872,12 @@ _This method should only be used when the call result returned by UploadLeaderbo
 
 Returns the score of the UploadLeaderboardScore call.
 
-_This method should only be used when the call result returned by UploadLeaderboardScore or UploadLeaderboardScoreForceUpdate has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [UploadLeaderboardScore](ISteamUserStats#UploadLeaderboardScore) or [UploadLeaderboardScoreForceUpdate](ISteamUserStats#UploadLeaderboardScoreForceUpdate) has reported a GetCallResultCode of 1._
 
 **Returns:** An integer.
 
 **Reference:**  
-[LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
 
 ## GetUploadLeaderboardScoreChanged
 > GetUploadLeaderboardScoreChanged(hCallResult as integer) as integer
@@ -885,12 +885,12 @@ _This method should only be used when the call result returned by UploadLeaderbo
 
 Returns whether the score on the leaderboard changed for the UploadLeaderboardScore call.
 
-_This method should only be used when the call result returned by UploadLeaderboardScore or UploadLeaderboardScoreForceUpdate has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [UploadLeaderboardScore](ISteamUserStats#UploadLeaderboardScore) or [UploadLeaderboardScoreForceUpdate](ISteamUserStats#UploadLeaderboardScoreForceUpdate) has reported a GetCallResultCode of 1._
 
 **Returns:** 1 if the score on the leaderboard changed; otherwise 0.
 
 **Reference:**  
-[LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
 
 ## GetUploadLeaderboardScoreRankNew
 > GetUploadLeaderboardScoreRankNew(hCallResult as integer) as integer
@@ -898,12 +898,12 @@ _This method should only be used when the call result returned by UploadLeaderbo
 
 Returns the new rank of the user on the leaderboard for the UploadLeaderboardScore call.
 
-_This method should only be used when the call result returned by UploadLeaderboardScore or UploadLeaderboardScoreForceUpdate has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [UploadLeaderboardScore](ISteamUserStats#UploadLeaderboardScore) or [UploadLeaderboardScoreForceUpdate](ISteamUserStats#UploadLeaderboardScoreForceUpdate) has reported a GetCallResultCode of 1._
 
 **Returns:** The user's new rank.
 
 **Reference:**  
-[LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
 
 ## GetUploadLeaderboardScoreRankPrevious
 > GetUploadLeaderboardScoreRankPrevious(hCallResult as integer) as integer
@@ -911,12 +911,12 @@ _This method should only be used when the call result returned by UploadLeaderbo
 
 Returns the previous rank of the user on the leaderboard of the UploadLeaderboardScore call.
 
-_This method should only be used when the call result returned by UploadLeaderboardScore or UploadLeaderboardScoreForceUpdate has reported a GetCallResultCode of 1._
+_This method should only be used when the call result returned by [UploadLeaderboardScore](ISteamUserStats#UploadLeaderboardScore) or [UploadLeaderboardScoreForceUpdate](ISteamUserStats#UploadLeaderboardScoreForceUpdate) has reported a GetCallResultCode of 1._
 
 **Returns:** The user's previous rank or 0 if the user had no previous rank.
 
 **Reference:**  
-[LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
 
 ## HasUserAchievementStoredResponse
 > HasUserAchievementStoredResponse() as integer
@@ -926,48 +926,48 @@ Triggered by request to store the achievements on the server, or an "indicate pr
 **Returns:** 1 when achievements have been stored online; otherwise 0.
 
 **Associated Methods:**  
-> * _GetUserAchievementStoredName_  
-> * _GetUserAchievementStoredCurrentProgress_  
-> * _GetUserAchievementStoredMaxProgress_
+> * [GetUserAchievementStoredName](ISteamUserStats#GetUserAchievementStoredName)  
+> * [GetUserAchievementStoredCurrentProgress](ISteamUserStats#GetUserAchievementStoredCurrentProgress)  
+> * [GetUserAchievementStoredMaxProgress](ISteamUserStats#GetUserAchievementStoredMaxProgress)
 
 **Reference:**  
-[UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
+[ISteamUserStats#UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
 
 ## GetUserAchievementStoredName
 > GetUserAchievementStoredName() as string
 
 Returns the name of the achievement for the current UserAchievementStored_t callback response.
 
-_This method should only be used when ['HasUserAchievementStoredResponse'] has returned 1._
+_This method should only be used when HasUserAchievementStoredResponse has returned 1._
 
 **Returns:** The achievement name.
 
 **Reference:**  
-[UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
+[ISteamUserStats#UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
 
 ## GetUserAchievementStoredCurrentProgress
 > GetUserAchievementStoredCurrentProgress() as integer
 
 Returns the current progress of the achievement for the current UserAchievementStored_t callback response.
 
-_This method should only be used when ['HasUserAchievementStoredResponse'] has returned 1._
+_This method should only be used when HasUserAchievementStoredResponse has returned 1._
 
 **Returns:** An integer.
 
 **Reference:**  
-[UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
+[ISteamUserStats#UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
 
 ## GetUserAchievementStoredMaxProgress
 > GetUserAchievementStoredMaxProgress() as integer
 
 Returns the maximum progress of the achievement for the current UserAchievementStored_t callback response.
 
-_This method should only be used when ['HasUserAchievementStoredResponse'] has returned 1._
+_This method should only be used when HasUserAchievementStoredResponse has returned 1._
 
 **Returns:** An integer.
 
 **Reference:**  
-[UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
+[ISteamUserStats#UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
 
 ## HasUserStatsReceivedResponse
 > HasUserStatsReceivedResponse() as integer
@@ -977,35 +977,35 @@ Triggered when the latest stats and achievements for a specific user (including 
 **Returns:** 1 when the callback has more responses to process; otherwise 0.
 
 **Associated Methods:**  
-> * _GetUserStatsReceivedResult_  
-> * _GetUserStatsReceivedUser_
+> * [GetUserStatsReceivedResult](ISteamUserStats#GetUserStatsReceivedResult)  
+> * [GetUserStatsReceivedUser](ISteamUserStats#GetUserStatsReceivedUser)
 
 **Reference:**  
-[UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
+[ISteamUserStats#UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
 
 ## GetUserStatsReceivedResult
 > GetUserStatsReceivedResult() as integer
 
 Returns whether the call was successful for the current UserStatsReceived_t callback response.
 
-_This method should only be used when ['HasUserStatsReceivedResponse'] has returned 1._
+_This method should only be used when HasUserStatsReceivedResponse has returned 1._
 
 **Returns:** 1 when the call is successful; otherwise 0.
 
 **Reference:**  
-[UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
+[ISteamUserStats#UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
 
 ## GetUserStatsReceivedUser
 > GetUserStatsReceivedUser() as integer
 
 Returns the user whose stats were retrieved for the current UserStatsReceived_t callback response.
 
-_This method should only be used when ['HasUserStatsReceivedResponse'] has returned 1._
+_This method should only be used when HasUserStatsReceivedResponse has returned 1._
 
 **Returns:** A Steam ID handle.
 
 **Reference:**  
-[UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
+[ISteamUserStats#UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
 
 ## StatsInitialized
 > StatsInitialized() as integer
@@ -1030,22 +1030,22 @@ Triggered when the stats and achievements for a user have been unloaded.
 **Returns:** 1 when the callback has more responses to process; otherwise 0.
 
 **Associated Methods:**  
-> * _GetUserStatsUnloadedUser_
+> * [GetUserStatsUnloadedUser](ISteamUserStats#GetUserStatsUnloadedUser)
 
 **Reference:**  
-[UserStatsUnloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsUnloaded_t)
+[ISteamUserStats#UserStatsUnloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsUnloaded_t)
 
 ## GetUserStatsUnloadedUser
 > GetUserStatsUnloadedUser() as integer
 
 Returns the user whose stats were unloaded for the current UserStatsUnloaded_t callback response.
 
-_This method should only be used when ['HasUserStatsUnloadedResponse'] has returned 1._
+_This method should only be used when HasUserStatsUnloadedResponse has returned 1._
 
 **Returns:** A Steam ID handle.
 
 **Reference:**  
-[UserStatsUnloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsUnloaded_t)
+[ISteamUserStats#UserStatsUnloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsUnloaded_t)
 
 ## HasUserStatsStoredResponse
 > HasUserStatsStoredResponse() as integer
@@ -1055,20 +1055,20 @@ Triggered by a request to store the user stats.
 **Returns:** 1 when users stats have been stored online; otherwise 0.
 
 **Associated Methods:**  
-> * _GetUserStatsStoredResult_
+> * [GetUserStatsStoredResult](ISteamUserStats#GetUserStatsStoredResult)
 
 **Reference:**  
-[UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
+[ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
 
 ## GetUserStatsStoredResult
 > GetUserStatsStoredResult() as integer
 
 Returns whether the call was successful for the current UserStatsStored_t callback response.
 
-_This method should only be used when ['HasUserStatsStoredResponse'] has returned 1._
+_This method should only be used when HasUserStatsStoredResponse has returned 1._
 
 **Returns:** 1 when the call is successful; otherwise 0.
 
 **Reference:**  
-[UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
+[ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
 
