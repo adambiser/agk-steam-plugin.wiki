@@ -28,6 +28,10 @@ _This method should only be used when the call result returned by [AttachLeaderb
 
 **Returns:** A leaderboard handle.
 
+**Reference:**  
+[ISteamUserStats#AttachLeaderboardUGC](https://partner.steamgames.com/doc/api/ISteamUserStats#AttachLeaderboardUGC)  
+[ISteamUserStats#LeaderboardUGCSet_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardUGCSet_t)
+
 ## ClearAchievement
 > ClearAchievement(name as string) as integer
 > * _name_ - The 'API Name' of the achievement.  
@@ -106,6 +110,11 @@ _This method should only be used when the call result returned by [DownloadLeade
 
 **Returns:** A Steam ID handle.
 
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
+
 ## GetDownloadLeaderboardEntryCount
 > GetDownloadLeaderboardEntryCount(hCallResult as integer) as integer
 > * _hCallResult_ - A DownloadLeaderboardEntries call result handle.  
@@ -115,6 +124,11 @@ Returns the entry count for the DownloadLeaderboardEntries call.
 _This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** The number of entries.
+
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
 
 ## GetDownloadLeaderboardEntryUser
 > GetDownloadLeaderboardEntryUser(hCallResult as integer, index as integer) as integer
@@ -127,6 +141,11 @@ _This method should only be used when the call result returned by [DownloadLeade
 
 **Returns:** A Steam ID handle.
 
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
+
 ## GetDownloadLeaderboardEntryGlobalRank
 > GetDownloadLeaderboardEntryGlobalRank(hCallResult as integer, index as integer) as integer
 > * _hCallResult_ - A DownloadLeaderboardEntries call result handle.  
@@ -137,6 +156,11 @@ Returns the global rank of an entry for the DownloadLeaderboardEntries call.
 _This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A Steam ID handle.
+
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
 
 ## GetDownloadLeaderboardEntryScore
 > GetDownloadLeaderboardEntryScore(hCallResult as integer, index as integer) as integer
@@ -149,6 +173,11 @@ _This method should only be used when the call result returned by [DownloadLeade
 
 **Returns:** An integer
 
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
+
 ## GetDownloadLeaderboardEntryDetails
 > GetDownloadLeaderboardEntryDetails(hCallResult as integer, index as integer) as string
 > * _hCallResult_ - A DownloadLeaderboardEntries call result handle.  
@@ -160,6 +189,11 @@ _This method should only be used when the call result returned by [DownloadLeade
 
 **Returns:** A JSON array of integers.
 
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
+
 ## GetDownloadLeaderboardEntryUGC
 > GetDownloadLeaderboardEntryUGC(hCallResult as integer, index as integer) as integer
 > * _hCallResult_ - A DownloadLeaderboardEntries call result handle.  
@@ -170,6 +204,11 @@ Returns the UGC handle for the details of an entry for the DownloadLeaderboardEn
 _This method should only be used when the call result returned by [DownloadLeaderboardEntries](ISteamUserStats#DownloadLeaderboardEntries) or [DownloadLeaderboardEntriesForUsers](ISteamUserStats#DownloadLeaderboardEntriesForUsers) has reported a GetCallResultCode of 1._
 
 **Returns:** A UGC handle or 0.
+
+**Reference:**  
+[ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
+[ISteamUserStats#LeaderboardScoresDownloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoresDownloaded_t)  
+[ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)
 
 ## FindLeaderboard
 > FindLeaderboard(leaderboardName as string) as integer
@@ -218,7 +257,9 @@ _This method should only be used when the call result returned by [FindLeaderboa
 **Returns:** 1 if found; otherwise 0.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)
+[ISteamUserStats#LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)  
+[ISteamUserStats#FindLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindLeaderboard)  
+[ISteamUserStats#FindOrCreateLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindOrCreateLeaderboard)
 
 ## GetFindLeaderboardHandle
 > GetFindLeaderboardHandle(hCallResult as integer) as integer
@@ -231,7 +272,9 @@ _This method should only be used when the call result returned by [FindLeaderboa
 **Returns:** A Steam ID handle.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)
+[ISteamUserStats#LeaderboardFindResult_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardFindResult_t)  
+[ISteamUserStats#FindLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindLeaderboard)  
+[ISteamUserStats#FindOrCreateLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindOrCreateLeaderboard)
 
 ## GetAchievement
 > GetAchievement(name as string) as integer
@@ -851,7 +894,9 @@ _This method should only be used when the call result returned by [UploadLeaderb
 **Returns:** 1 on success; otherwise 0.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)  
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## GetUploadLeaderboardScoreHandle
 > GetUploadLeaderboardScoreHandle(hCallResult as integer) as integer
@@ -864,7 +909,9 @@ _This method should only be used when the call result returned by [UploadLeaderb
 **Returns:** A Steam ID handle.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)  
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## GetUploadLeaderboardScoreValue
 > GetUploadLeaderboardScoreValue(hCallResult as integer) as integer
@@ -877,7 +924,9 @@ _This method should only be used when the call result returned by [UploadLeaderb
 **Returns:** An integer.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)  
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## GetUploadLeaderboardScoreChanged
 > GetUploadLeaderboardScoreChanged(hCallResult as integer) as integer
@@ -890,7 +939,9 @@ _This method should only be used when the call result returned by [UploadLeaderb
 **Returns:** 1 if the score on the leaderboard changed; otherwise 0.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)  
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## GetUploadLeaderboardScoreRankNew
 > GetUploadLeaderboardScoreRankNew(hCallResult as integer) as integer
@@ -903,7 +954,9 @@ _This method should only be used when the call result returned by [UploadLeaderb
 **Returns:** The user's new rank.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)  
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## GetUploadLeaderboardScoreRankPrevious
 > GetUploadLeaderboardScoreRankPrevious(hCallResult as integer) as integer
@@ -916,7 +969,9 @@ _This method should only be used when the call result returned by [UploadLeaderb
 **Returns:** The user's previous rank or 0 if the user had no previous rank.
 
 **Reference:**  
-[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)
+[ISteamUserStats#LeaderboardScoreUploaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#LeaderboardScoreUploaded_t)  
+[ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
+[ISteamUserStats#ELeaderboardUploadScoreMethod](https://partner.steamgames.com/doc/api/ISteamUserStats#ELeaderboardUploadScoreMethod)
 
 ## HasUserAchievementStoredResponse
 > HasUserAchievementStoredResponse() as integer
