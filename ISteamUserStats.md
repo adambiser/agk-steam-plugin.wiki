@@ -12,7 +12,7 @@ Use GetCallResultCode to determine whether this call was successful.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetAttachLeaderboardUGCLeaderboard](ISteamUserStats#GetAttachLeaderboardUGCLeaderboard)
+[GetAttachLeaderboardUGCLeaderboard](ISteamUserStats#GetAttachLeaderboardUGCLeaderboard)
 
 **Reference:**  
 [ISteamUserStats#AttachLeaderboardUGC](https://partner.steamgames.com/doc/api/ISteamUserStats#AttachLeaderboardUGC)  
@@ -54,13 +54,13 @@ Downloads entries from a leaderboard.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetDownloadLeaderboardHandle](ISteamUserStats#GetDownloadLeaderboardHandle)  
-> * [GetDownloadLeaderboardEntryCount](ISteamUserStats#GetDownloadLeaderboardEntryCount)  
-> * [GetDownloadLeaderboardEntryUser](ISteamUserStats#GetDownloadLeaderboardEntryUser)  
-> * [GetDownloadLeaderboardEntryGlobalRank](ISteamUserStats#GetDownloadLeaderboardEntryGlobalRank)  
-> * [GetDownloadLeaderboardEntryScore](ISteamUserStats#GetDownloadLeaderboardEntryScore)  
-> * [GetDownloadLeaderboardEntryDetails](ISteamUserStats#GetDownloadLeaderboardEntryDetails)  
-> * [GetDownloadLeaderboardEntryUGC](ISteamUserStats#GetDownloadLeaderboardEntryUGC)
+[GetDownloadLeaderboardHandle](ISteamUserStats#GetDownloadLeaderboardHandle)  
+[GetDownloadLeaderboardEntryCount](ISteamUserStats#GetDownloadLeaderboardEntryCount)  
+[GetDownloadLeaderboardEntryUser](ISteamUserStats#GetDownloadLeaderboardEntryUser)  
+[GetDownloadLeaderboardEntryGlobalRank](ISteamUserStats#GetDownloadLeaderboardEntryGlobalRank)  
+[GetDownloadLeaderboardEntryScore](ISteamUserStats#GetDownloadLeaderboardEntryScore)  
+[GetDownloadLeaderboardEntryDetails](ISteamUserStats#GetDownloadLeaderboardEntryDetails)  
+[GetDownloadLeaderboardEntryUGC](ISteamUserStats#GetDownloadLeaderboardEntryUGC)
 
 **Reference:**  
 [ISteamUserStats#DownloadLeaderboardEntries](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntries)  
@@ -84,13 +84,13 @@ Fetches leaderboard entries for an arbitrary set of users on a specified leaderb
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetDownloadLeaderboardHandle](ISteamUserStats#GetDownloadLeaderboardHandle)  
-> * [GetDownloadLeaderboardEntryCount](ISteamUserStats#GetDownloadLeaderboardEntryCount)  
-> * [GetDownloadLeaderboardEntryUser](ISteamUserStats#GetDownloadLeaderboardEntryUser)  
-> * [GetDownloadLeaderboardEntryGlobalRank](ISteamUserStats#GetDownloadLeaderboardEntryGlobalRank)  
-> * [GetDownloadLeaderboardEntryScore](ISteamUserStats#GetDownloadLeaderboardEntryScore)  
-> * [GetDownloadLeaderboardEntryDetails](ISteamUserStats#GetDownloadLeaderboardEntryDetails)  
-> * [GetDownloadLeaderboardEntryUGC](ISteamUserStats#GetDownloadLeaderboardEntryUGC)
+[GetDownloadLeaderboardHandle](ISteamUserStats#GetDownloadLeaderboardHandle)  
+[GetDownloadLeaderboardEntryCount](ISteamUserStats#GetDownloadLeaderboardEntryCount)  
+[GetDownloadLeaderboardEntryUser](ISteamUserStats#GetDownloadLeaderboardEntryUser)  
+[GetDownloadLeaderboardEntryGlobalRank](ISteamUserStats#GetDownloadLeaderboardEntryGlobalRank)  
+[GetDownloadLeaderboardEntryScore](ISteamUserStats#GetDownloadLeaderboardEntryScore)  
+[GetDownloadLeaderboardEntryDetails](ISteamUserStats#GetDownloadLeaderboardEntryDetails)  
+[GetDownloadLeaderboardEntryUGC](ISteamUserStats#GetDownloadLeaderboardEntryUGC)
 
 **Reference:**  
 [ISteamUserStats#DownloadLeaderboardEntriesForUsers](https://partner.steamgames.com/doc/api/ISteamUserStats#DownloadLeaderboardEntriesForUsers)  
@@ -180,8 +180,8 @@ Sends a request to find the handle for a leaderboard.
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetFindLeaderboardFound](ISteamUserStats#GetFindLeaderboardFound)  
-> * [GetFindLeaderboardHandle](ISteamUserStats#GetFindLeaderboardHandle)
+[GetFindLeaderboardFound](ISteamUserStats#GetFindLeaderboardFound)  
+[GetFindLeaderboardHandle](ISteamUserStats#GetFindLeaderboardHandle)
 
 **Reference:**  
 [ISteamUserStats#FindLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindLeaderboard)
@@ -201,8 +201,8 @@ _Note: If either eLeaderboardSortMethod OR eLeaderboardDisplayType are 0 (none),
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetFindLeaderboardFound](ISteamUserStats#GetFindLeaderboardFound)  
-> * [GetFindLeaderboardHandle](ISteamUserStats#GetFindLeaderboardHandle)
+[GetFindLeaderboardFound](ISteamUserStats#GetFindLeaderboardFound)  
+[GetFindLeaderboardHandle](ISteamUserStats#GetFindLeaderboardHandle)
 
 **Reference:**  
 [ISteamUserStats#FindOrCreateLeaderboard](https://partner.steamgames.com/doc/api/ISteamUserStats#FindOrCreateLeaderboard)
@@ -536,7 +536,7 @@ Asynchronously retrieves the total number of players currently playing the curre
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetNumberOfCurrentPlayersResult](ISteamUserStats#GetNumberOfCurrentPlayersResult)
+[GetNumberOfCurrentPlayersResult](ISteamUserStats#GetNumberOfCurrentPlayersResult)
 
 **Reference:**  
 [ISteamUserStats#GetNumberOfCurrentPlayers](https://partner.steamgames.com/doc/api/ISteamUserStats#GetNumberOfCurrentPlayers)  
@@ -808,12 +808,12 @@ Uploads a score to a leaderboard.  The leaderboard will keep the user's best sco
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetUploadLeaderboardScoreSuccess](ISteamUserStats#GetUploadLeaderboardScoreSuccess)  
-> * [GetUploadLeaderboardScoreHandle](ISteamUserStats#GetUploadLeaderboardScoreHandle)  
-> * [GetUploadLeaderboardScoreValue](ISteamUserStats#GetUploadLeaderboardScoreValue)  
-> * [GetUploadLeaderboardScoreChanged](ISteamUserStats#GetUploadLeaderboardScoreChanged)  
-> * [GetUploadLeaderboardScoreRankNew](ISteamUserStats#GetUploadLeaderboardScoreRankNew)  
-> * [GetUploadLeaderboardScoreRankPrevious](ISteamUserStats#GetUploadLeaderboardScoreRankPrevious)
+[GetUploadLeaderboardScoreSuccess](ISteamUserStats#GetUploadLeaderboardScoreSuccess)  
+[GetUploadLeaderboardScoreHandle](ISteamUserStats#GetUploadLeaderboardScoreHandle)  
+[GetUploadLeaderboardScoreValue](ISteamUserStats#GetUploadLeaderboardScoreValue)  
+[GetUploadLeaderboardScoreChanged](ISteamUserStats#GetUploadLeaderboardScoreChanged)  
+[GetUploadLeaderboardScoreRankNew](ISteamUserStats#GetUploadLeaderboardScoreRankNew)  
+[GetUploadLeaderboardScoreRankPrevious](ISteamUserStats#GetUploadLeaderboardScoreRankPrevious)
 
 **Reference:**  
 [ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
@@ -829,12 +829,12 @@ Uploads a score to a leaderboard.  Forces the server to accept the uploaded scor
 **Returns:** A [call result handle](Callbacks-and-Call-Results#call-results) on success; otherwise 0.
 
 **Associated Methods:**  
-> * [GetUploadLeaderboardScoreSuccess](ISteamUserStats#GetUploadLeaderboardScoreSuccess)  
-> * [GetUploadLeaderboardScoreHandle](ISteamUserStats#GetUploadLeaderboardScoreHandle)  
-> * [GetUploadLeaderboardScoreValue](ISteamUserStats#GetUploadLeaderboardScoreValue)  
-> * [GetUploadLeaderboardScoreChanged](ISteamUserStats#GetUploadLeaderboardScoreChanged)  
-> * [GetUploadLeaderboardScoreRankNew](ISteamUserStats#GetUploadLeaderboardScoreRankNew)  
-> * [GetUploadLeaderboardScoreRankPrevious](ISteamUserStats#GetUploadLeaderboardScoreRankPrevious)
+[GetUploadLeaderboardScoreSuccess](ISteamUserStats#GetUploadLeaderboardScoreSuccess)  
+[GetUploadLeaderboardScoreHandle](ISteamUserStats#GetUploadLeaderboardScoreHandle)  
+[GetUploadLeaderboardScoreValue](ISteamUserStats#GetUploadLeaderboardScoreValue)  
+[GetUploadLeaderboardScoreChanged](ISteamUserStats#GetUploadLeaderboardScoreChanged)  
+[GetUploadLeaderboardScoreRankNew](ISteamUserStats#GetUploadLeaderboardScoreRankNew)  
+[GetUploadLeaderboardScoreRankPrevious](ISteamUserStats#GetUploadLeaderboardScoreRankPrevious)
 
 **Reference:**  
 [ISteamUserStats#UploadLeaderboardScore](https://partner.steamgames.com/doc/api/ISteamUserStats#UploadLeaderboardScore)  
@@ -926,9 +926,9 @@ Triggered by request to store the achievements on the server, or an "indicate pr
 **Returns:** 1 when achievements have been stored online; otherwise 0.
 
 **Associated Methods:**  
-> * [GetUserAchievementStoredName](ISteamUserStats#GetUserAchievementStoredName)  
-> * [GetUserAchievementStoredCurrentProgress](ISteamUserStats#GetUserAchievementStoredCurrentProgress)  
-> * [GetUserAchievementStoredMaxProgress](ISteamUserStats#GetUserAchievementStoredMaxProgress)
+[GetUserAchievementStoredName](ISteamUserStats#GetUserAchievementStoredName)  
+[GetUserAchievementStoredCurrentProgress](ISteamUserStats#GetUserAchievementStoredCurrentProgress)  
+[GetUserAchievementStoredMaxProgress](ISteamUserStats#GetUserAchievementStoredMaxProgress)
 
 **Reference:**  
 [ISteamUserStats#UserAchievementStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserAchievementStored_t)
@@ -977,8 +977,8 @@ Triggered when the latest stats and achievements for a specific user (including 
 **Returns:** 1 when the callback has more responses to process; otherwise 0.
 
 **Associated Methods:**  
-> * [GetUserStatsReceivedResult](ISteamUserStats#GetUserStatsReceivedResult)  
-> * [GetUserStatsReceivedUser](ISteamUserStats#GetUserStatsReceivedUser)
+[GetUserStatsReceivedResult](ISteamUserStats#GetUserStatsReceivedResult)  
+[GetUserStatsReceivedUser](ISteamUserStats#GetUserStatsReceivedUser)
 
 **Reference:**  
 [ISteamUserStats#UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
@@ -1030,7 +1030,7 @@ Triggered when the stats and achievements for a user have been unloaded.
 **Returns:** 1 when the callback has more responses to process; otherwise 0.
 
 **Associated Methods:**  
-> * [GetUserStatsUnloadedUser](ISteamUserStats#GetUserStatsUnloadedUser)
+[GetUserStatsUnloadedUser](ISteamUserStats#GetUserStatsUnloadedUser)
 
 **Reference:**  
 [ISteamUserStats#UserStatsUnloaded_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsUnloaded_t)
@@ -1055,7 +1055,7 @@ Triggered by a request to store the user stats.
 **Returns:** 1 when users stats have been stored online; otherwise 0.
 
 **Associated Methods:**  
-> * [GetUserStatsStoredResult](ISteamUserStats#GetUserStatsStoredResult)
+[GetUserStatsStoredResult](ISteamUserStats#GetUserStatsStoredResult)
 
 **Reference:**  
 [ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
