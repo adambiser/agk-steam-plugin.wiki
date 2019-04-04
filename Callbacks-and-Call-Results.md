@@ -5,13 +5,13 @@ Understanding the difference between callbacks and call results is not needed wh
 Since Tier 1 doesn't support events, each callback and call result handled by the plugin has a method that reports its state and should be checked each frame.
 
 # Callbacks
-Callbacks are global notifications received by the application, such as a friend coming online.
+[Callbacks](https://partner.steamgames.com/doc/sdk/api#callbacks) are global notifications received by the application, such as a friend coming online or a laptop's low power warning.
 
-To handle callbacks, the plugin keeps internal lists that accumulate the data reported when callbacks fire.  To process these lists, each callback has a "Has" method and one or more "Get" methods.  The "Has" method cycles through the stored list and must be called prior to using any of the "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to check the status of the list and enumerate its data.
+To handle callbacks, the plugin keeps internal lists that accumulate the data reported when callbacks fire.  To process these lists, each callback has a "Has...Response" method and one or more "Get" methods.  The "Has...Response" method loads the data from the oldest callback response so that it can be retrieved using the callback's "Get" methods.  It is possible for a callback to fire multiple times per frame, so a while loop is the best way to process a callback's data.
 
 ## Example
 ```
-while Steam.HasAvatarImageLoaded() // Enumerate any accumulated callback data.
+while Steam.HasAvatarImageLoadedResponse() // Enumerate any accumulated callback data.
 	hSteamID as integer
 	hSteamID = Steam.GetAvatarImageLoadedUser()
 	// Reload the user's avatar...
@@ -19,57 +19,41 @@ endwhile
 ```
 
 # Call Results
-Call results are asynchronous calls that have a "CallbackState" method to report its current state and several "Get" methods to get the returned data once it reaches its "DONE" state.
-## States
-The constants below are the values reported by the state methods.
-```
-#constant STATE_SERVER_ERROR	-2
-#constant STATE_CLIENT_ERROR	-1
-#constant STATE_IDLE		0
-#constant STATE_RUNNING		1
-#constant STATE_DONE		2
-```
-| State | Meaning |
-|-------|---------|
-| STATE_SERVER_ERROR | The callback finished, but has reported an error. <br/> **Note:** The callback will report this state until an attempt to use it is made again. |
-| STATE_CLIENT_ERROR | The callback did not start because of an error in the call. <br/> **Note:** The callback will report this state until an attempt to use it is made again. |
-| STATE_IDLE | The callback is not currently doing anything.  This is the initial state.  Start callback processes when they are idle.<br/> **Note:** Be sure to have a flag of some sort indicating whether something needs to be done and what needs to be done with the callback.|
-| STATE_RUNNING	| The callback has been started and is running, but has not finished.
-| STATE_DONE | The callback has finished and reports success. Treat this state as an event and do anything that needs to be done when the callback succeeds. <br/> **Note:** This state is only reported **one** time before the state returns to STATE_IDLE.
+[Call results](https://partner.steamgames.com/doc/sdk/api#callresults) are also asynchronous calls, but they are more specialized.  A call result method returns a handle that you use to check the status of the call result using GetCallResultCode and retrieve its data using the "Get" methods.  When the call result's response has been processed by your game, you should DeleteCallResult the handle.
+
+If GetCallResultCode returns 0, the call result is still working.  Any non-zero value means that it has completed.  A value of 1 (EResultOK) means the call was successful.   All other values indicate failure.
+
+[Here is the complete list of result codes.](https://partner.steamgames.com/doc/api/steam_api#EResult)
 
 ## Example
 ```
-errorReported as integer // Flag so the error is reported once and not each frame.
-needToStoreStats as integer // Flag so StoreStats is called only when needed.
+#constant EResultOK 1
+// Assume hLeaderboard has already been found.
+callResult as integer
+needToUploadScore as integer = 1
 do
 	// Game logic...
 	Sync()
 	Steam.RunCallbacks()
 	// Nothing else can be done until user stats are loaded.
 	if Steam.StatsInitialized()
-		// Process StoreStats.
-		select Steam.GetStoreStatsCallbackState()
-			case STATE_IDLE // Only StoreStats when in this state.
-				if needToStoreStats // Flag set by game logic.
-					Steam.StoreStats()
+		if needToUploadScore
+			needToUploadScore = 0
+			callResult = Steam.UploadLeaderboardScore(hLeaderboard, 9000)
+		endif
+		if callResult
+			result as integer
+			result = Steam.GetCallResultCode(callResult)
+			if result
+				if result = EResultOK
+					Message("Success!")
+				else
+					Message("Error code: " + str(result))
 				endif
-			endcase
-			case STATE_RUNNING
-				// Don't need to do anything with this state.
-			endcase
-			case STATE_DONE
-				needToStoreStats = 0 // Clear the flag.
-				Message("StatsStored: " + str(Steam.StatsStored()))
-			endcase
-			case STATE_SERVER_ERROR, STATE_CLIENT_ERROR
-				// Report the error.
-				// Maybe add code to try storing again...
-				if not errorReported
-					errorReported = 1
-					Message("Error storing user stats.")
-				endif
-			endcase
-		endselect
+				Steam.DeleteCallResult(callResult)
+				callResult = 0
+			endif
+		endif
 	endif
 loop
 ```
