@@ -4,7 +4,7 @@
 * [[Known Issues and Limitations]]
 * [[Roadmap|Development Roadmap]]
 # Command Reference
-* [[CallResult Methods]]
+* [[Call Result Methods]]
 * [[ISteamApps]]
 * [[ISteamAppsList]]
 * [[ISteamFriends]]
