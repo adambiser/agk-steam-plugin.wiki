@@ -261,8 +261,8 @@ If the target file already exists, it is not overwritten until FileWriteStreamCl
 **Reference:**  
 [ISteamRemoteStorage#FileWriteStreamOpen](https://partner.steamgames.com/doc/api/ISteamRemoteStorage#FileWriteStreamOpen)
 
-## CloudFileWriteStreamWriteChunkEx
-> CloudFileWriteStreamWriteChunkEx(writeHandle as integer, memblockID as integer, offset as integer, length as integer) as integer
+## CloudFileWriteStreamWriteChunk
+> CloudFileWriteStreamWriteChunk(writeHandle as integer, memblockID as integer, offset as integer, length as integer) as integer
 > * _writeHandle_ - The file write stream to write to.  
 > * _memblockID_ - A memblock containing the data to write.  
 > * _offset_ - The offset within the memblock of the data to write.  
@@ -336,8 +336,8 @@ Gets the file name at the given index
 [ISteamRemoteStorage#GetFileNameAndSize](https://partner.steamgames.com/doc/api/ISteamRemoteStorage#GetFileNameAndSize)  
 [ISteamRemoteStorage#GetFileCount](https://partner.steamgames.com/doc/api/ISteamRemoteStorage#GetFileCount)
 
-## GetCloudFileSizeByIndex
-> GetCloudFileSizeByIndex(index as integer) as integer
+## GetCloudFileSize
+> GetCloudFileSize(index as integer) as integer
 > * _index_ - The index of the file, this should be between 0 and GetFileCount.  
 
 Gets the file size at the given index
@@ -658,8 +658,8 @@ _This method should only be used when the call result returned by [CloudUGCDownl
 [ISteamRemoteStorage#UGCDownload](https://partner.steamgames.com/doc/api/ISteamRemoteStorage#UGCDownload)  
 [ISteamRemoteStorage#RemoteStorageDownloadUGCResult_t](https://partner.steamgames.com/doc/api/ISteamRemoteStorage#RemoteStorageDownloadUGCResult_t)
 
-## CloudUGCReadEx
-> CloudUGCReadEx(hUGC as integer, memblockID as integer, dstOffset as integer, length as integer, srcOffset as integer) as integer
+## CloudUGCRead
+> CloudUGCRead(hUGC as integer, memblockID as integer, dstOffset as integer, length as integer, srcOffset as integer) as integer
 > * _hUGC_ - A UGC handle.  
 > * _memblockID_ - A memblock ID.  
 > * _dstOffset_ - The offset to write to within the memblock.  

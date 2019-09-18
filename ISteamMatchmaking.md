@@ -484,8 +484,8 @@ _This method should only be used when the call result returned by [RequestLobbyL
 [ISteamMatchmaking#LobbyMatchList_t](https://partner.steamgames.com/doc/api/ISteamMatchmaking#LobbyMatchList_t)  
 [ISteamMatchmaking#RequestLobbyList](https://partner.steamgames.com/doc/api/ISteamMatchmaking#RequestLobbyList)
 
-## SendLobbyChatMessageMemblock
-> SendLobbyChatMessageMemblock(hLobbySteamID as integer, memblockID as integer) as integer
+## SendLobbyChatMessage
+> SendLobbyChatMessage(hLobbySteamID as integer, memblockID as integer) as integer
 > * _hLobbySteamID_ - The Steam ID handle of the lobby to send the chat message to.  
 > * _memblockID_ - A memblock containing the message to send.  
 

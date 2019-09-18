@@ -124,8 +124,8 @@ _This method should only be used when the call result returned by [GetDurationCo
 [ISteamUser#GetDurationControl](https://partner.steamgames.com/doc/api/ISteamUser#GetDurationControl)  
 [ISteamUser#MarketEligibilityResponse_t](https://partner.steamgames.com/doc/api/ISteamUser#MarketEligibilityResponse_t)
 
-## GetDurationControlCallResultAppID
-> GetDurationControlCallResultAppID(hCallResult as integer) as integer
+## GetDurationControlAppID
+> GetDurationControlAppID(hCallResult as integer) as integer
 > * _hCallResult_ - An GetDurationControl call result handle.  
 
 Returns the appid generating playtime for the given call result.
@@ -149,8 +149,8 @@ _This method should only be used when the call result returned by [GetDurationCo
 [ISteamUser#GetDurationControl](https://partner.steamgames.com/doc/api/ISteamUser#GetDurationControl)  
 [ISteamUser#MarketEligibilityResponse_t](https://partner.steamgames.com/doc/api/ISteamUser#MarketEligibilityResponse_t)
 
-## GetDurationControlCallResultApplicable
-> GetDurationControlCallResultApplicable(hCallResult as integer) as integer
+## GetDurationControlApplicable
+> GetDurationControlApplicable(hCallResult as integer) as integer
 > * _hCallResult_ - An GetDurationControl call result handle.  
 
 Returns whether the duration control is applicable to user + game combination for the given call result.
@@ -174,8 +174,8 @@ _This method should only be used when the call result returned by [GetDurationCo
 [ISteamUser#GetDurationControl](https://partner.steamgames.com/doc/api/ISteamUser#GetDurationControl)  
 [ISteamUser#MarketEligibilityResponse_t](https://partner.steamgames.com/doc/api/ISteamUser#MarketEligibilityResponse_t)
 
-## GetDurationControlCallResultSecondsInLastFiveHours
-> GetDurationControlCallResultSecondsInLastFiveHours(hCallResult as integer) as integer
+## GetDurationControlSecondsInLastFiveHours
+> GetDurationControlSecondsInLastFiveHours(hCallResult as integer) as integer
 > * _hCallResult_ - An GetDurationControl call result handle.  
 
 Returns playtime in trailing 5 hour window plus current session, in seconds, for the given call result.
@@ -200,8 +200,8 @@ _This method should only be used when the call result returned by [GetDurationCo
 [ISteamUser#GetDurationControl](https://partner.steamgames.com/doc/api/ISteamUser#GetDurationControl)  
 [ISteamUser#MarketEligibilityResponse_t](https://partner.steamgames.com/doc/api/ISteamUser#MarketEligibilityResponse_t)
 
-## GetDurationControlCallResultProgress
-> GetDurationControlCallResultProgress(hCallResult as integer) as integer
+## GetDurationControlProgress
+> GetDurationControlProgress(hCallResult as integer) as integer
 > * _hCallResult_ - An GetDurationControl call result handle.  
 
 Returns the recommended progress for the given call result.
@@ -227,8 +227,8 @@ _This method should only be used when the call result returned by [GetDurationCo
 [ISteamUser#GetDurationControl](https://partner.steamgames.com/doc/api/ISteamUser#GetDurationControl)  
 [ISteamUser#MarketEligibilityResponse_t](https://partner.steamgames.com/doc/api/ISteamUser#MarketEligibilityResponse_t)
 
-## GetDurationControlCallResultNotification
-> GetDurationControlCallResultNotification(hCallResult as integer) as integer
+## GetDurationControlNotification
+> GetDurationControlNotification(hCallResult as integer) as integer
 > * _hCallResult_ - An GetDurationControl call result handle.  
 
 Returns the notification to show, if any (always k_EDurationControlNotification_None for API calls), for the given call result.

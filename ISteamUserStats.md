@@ -1073,8 +1073,8 @@ Checks to see whether user stats have been initialized after a RequestCurrentSta
 **Reference:**  
 [ISteamUserStats#RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
 
-## StatsInitializedForUser
-> StatsInitializedForUser(hSteamID as integer) as integer
+## StatsInitialized
+> StatsInitialized(hSteamID as integer) as integer
 > * _hSteamID_ - The Steam ID handle of the user to check.  
 
 Checks to see whether a user's stats have been initialized after a RequestUserStats call.
