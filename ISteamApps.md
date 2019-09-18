@@ -292,6 +292,9 @@ Gets a list of all installed depots for a given App ID in mount order.
 
 **Returns:** A JSON string of an integer array.
 
+**Reference:**  
+[ISteamApps#GetInstalledDepots](https://partner.steamgames.com/doc/api/ISteamApps#GetInstalledDepots)
+
 ## GetLaunchCommandLine
 > GetLaunchCommandLine() as string
 

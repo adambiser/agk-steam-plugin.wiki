@@ -122,6 +122,29 @@ You probably want GetCurrentGameLanguage instead, this should only be used in ve
 **Reference:**  
 [ISteamUtils#GetSteamUILanguage](https://partner.steamgames.com/doc/api/ISteamUtils#GetSteamUILanguage)
 
+## InitFilterText
+> InitFilterText() as integer
+
+Initializes text filtering. Returns false if filtering is unavailable for the language the user is currently running in.
+If the language is unsupported, the FilterText API will act as a passthrough.
+
+**Returns:** 1 if text filtering is available; otherwise 0.
+
+**Reference:**  
+[ISteamUtils#InitFilterText](https://partner.steamgames.com/doc/api/ISteamUtils#InitFilterText)
+
+## FilterText
+> FilterText(inputMessage as string, legalOnly as integer) as string
+> * _inputMessage_ - The input string that should be filtered.  
+> * _legalOnly_ - 0 if you want profanity and legally required filtering (where required) and 1 if you want legally required filtering only.  
+
+Filters the provided input message and places the filtered result into pchOutFilteredText.
+
+**Returns:** The filtered text.
+
+**Reference:**  
+[ISteamUtils#FilterText](https://partner.steamgames.com/doc/api/ISteamUtils#FilterText)
+
 ## IsOverlayEnabled
 > IsOverlayEnabled() as integer
 
@@ -133,6 +156,17 @@ The overlay process could take a few seconds to start and hook the game process,
 
 **Reference:**  
 [ISteamUtils#IsOverlayEnabled](https://partner.steamgames.com/doc/api/ISteamUtils#IsOverlayEnabled)
+
+## IsSteamChinaLauncher
+> IsSteamChinaLauncher() as integer
+
+Returns whether the current launcher is a Steam China launcher.
+You can cause the client to behave as the Steam China launcher by adding "-dev -steamchina" to the command line when running Steam.
+
+**Returns:** 1 when the current launcher is a Steam China launcher; otherwise 0.
+
+**Reference:**  
+[ISteamUtils#IsSteamChinaLauncher](https://partner.steamgames.com/doc/api/ISteamUtils#IsSteamChinaLauncher)
 
 ## IsSteamInBigPictureMode
 > IsSteamInBigPictureMode() as integer

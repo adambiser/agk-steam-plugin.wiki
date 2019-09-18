@@ -237,6 +237,10 @@ Type KeyValuePair
 EndType
 ```
 
+**Reference:**  
+[ISteamMatchmaking#GetLobbyDataCount](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyDataCount)  
+[ISteamMatchmaking#GetLobbyDataByIndex](https://partner.steamgames.com/doc/api/ISteamMatchmaking#GetLobbyDataByIndex)
+
 ## GetLobbyGameServerIP
 > GetLobbyGameServerIP(hLobbySteamID as integer) as string
 > * _hLobbySteamID_ - The Steam ID of the lobby to get the game server information from.  

@@ -50,7 +50,7 @@ Reconfigure the input to stop using all action set layers.
 > GetActiveActionSetLayerCount(hInput as integer) as integer
 > * _hInput_ - The handle of the input you want to get active action set layers for.  
 
-Gets the active action set layers for the given input.
+Gets the number of active action set layers for the given input.
 
 **Returns:** The number of active action set layers.
 
@@ -618,4 +618,37 @@ Convert an origin to another controller type.
 **Reference:**  
 [ISteamInput#TranslateActionOrigin](https://partner.steamgames.com/doc/api/ISteamInput#TranslateActionOrigin)  
 [ISteamInput#EInputActionOrigin](https://partner.steamgames.com/doc/api/ISteamInput#EInputActionOrigin)
+
+## GetDeviceBindingRevisionMajor
+> GetDeviceBindingRevisionMajor(hInput as integer) as integer
+> * _hInput_ - The handle of the input you want to query.  
+
+Gets the major device binding revisions for Steam Input API configurations.
+
+**Returns:** The major revision value or -1 if the binding is still loading.
+
+**Reference:**  
+[ISteamInput#GetDeviceBindingRevision](https://partner.steamgames.com/doc/api/ISteamInput#GetDeviceBindingRevision)
+
+## GetDeviceBindingRevisionMinor
+> GetDeviceBindingRevisionMinor(hInput as integer) as integer
+> * _hInput_ - The handle of the input you want to query.  
+
+Gets the minor device binding revisions for Steam Input API configurations.
+
+**Returns:** The minor revision value or -1 if the binding is still loading.
+
+**Reference:**  
+[ISteamInput#GetDeviceBindingRevision](https://partner.steamgames.com/doc/api/ISteamInput#GetDeviceBindingRevision)
+
+## GetRemotePlaySessionID
+> GetRemotePlaySessionID(hInput as integer) as integer
+> * _hInput_ - The handle of the input you want to query.  
+
+Get the Steam Remote Play session ID associated with a device, or 0 if there is no session associated with it.
+
+**Returns:** The Steam Remote Play session ID or 0.
+
+**Reference:**  
+[ISteamInput#GetRemotePlaySessionID](https://partner.steamgames.com/doc/api/ISteamInput#GetRemotePlaySessionID)
 

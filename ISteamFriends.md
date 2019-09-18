@@ -743,6 +743,10 @@ Gets a JSON integer array of SteamID handles of the list of members in a group.
 
 **Returns:** An integer array of Steam ID handles as a JSON string.
 
+**Reference:**  
+[ISteamFriends#GetFriendsGroupMembersCount](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendsGroupMembersCount)  
+[ISteamFriends#GetFriendsGroupMembersList](https://partner.steamgames.com/doc/api/ISteamFriends#GetFriendsGroupMembersList)
+
 ## GetFriendsGroupName
 > GetFriendsGroupName(hFriendsGroupID as integer) as string
 > * _hFriendsGroupID_ - The friends group ID handle to get the name of.  
@@ -869,6 +873,9 @@ Use [LoadImageFromHandle](Image-Loading#loadimagefromhandle) to load the image f
 Checks if current user is chat restricted.
 
 **Returns:** [Restriction flags.](https://partner.steamgames.com/doc/api/ISteamFriends#EUserRestriction)
+
+**Reference:**  
+[ISteamFriends#GetUserRestrictions](https://partner.steamgames.com/doc/api/ISteamFriends#GetUserRestrictions)
 
 ## HasFriend
 > HasFriend(hSteamIDUser as integer, [friendFlags as integer](https://partner.steamgames.com/doc/api/ISteamFriends#EFriendFlags)) as integer
@@ -1521,7 +1528,8 @@ If the game isn't running yet then the game will be automatically launched with 
 **Returns:** 1 when the callback has more responses to process; otherwise 0.
 
 **Associated Methods:**  
-[GetGameLobbyJoinRequestedLobby](ISteamFriends#GetGameLobbyJoinRequestedLobby)
+[GetGameLobbyJoinRequestedLobby](ISteamFriends#GetGameLobbyJoinRequestedLobby)  
+[GetGameLobbyJoinRequestedFriend](ISteamFriends#GetGameLobbyJoinRequestedFriend)
 
 **Reference:**  
 [ISteamFriends#GameLobbyJoinRequested_t](https://partner.steamgames.com/doc/api/ISteamFriends#GameLobbyJoinRequested_t)
@@ -1543,7 +1551,12 @@ _This method should only be used when HasGameLobbyJoinRequestedResponse has retu
 
 Returns the friend they joined through. This will be invalid if not directly via a friend.
 
+_This method should only be used when HasGameLobbyJoinRequestedResponse has returned 1._
+
 **Returns:** A Steam ID handle or 0.
+
+**Reference:**  
+[ISteamFriends#GameLobbyJoinRequested_t](https://partner.steamgames.com/doc/api/ISteamFriends#GameLobbyJoinRequested_t)
 
 ## IsGameOverlayActive
 > IsGameOverlayActive() as integer

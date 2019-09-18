@@ -18,6 +18,9 @@ Returns whether the Steam API is currently initialized.
 
 **Returns:** 1 when the Steam API is initialized; otherwise 0.
 
+**Reference:**  
+[steam_api#SteamAPI_Init](https://partner.steamgames.com/doc/api/steam_api#SteamAPI_Init)
+
 ## RestartAppIfNecessary
 > RestartAppIfNecessary(ownAppID as integer) as integer
 > * _ownAppID_ - The Steam AppID of your game.  

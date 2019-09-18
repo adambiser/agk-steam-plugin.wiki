@@ -744,7 +744,7 @@ Sends a request for another user's stats to Steam.
 **Returns:** 1 when sending the request succeeds; otherwise 0.  This is not an indication of whether user stats are initialized.  See StatsInitialized.
 
 **Reference:**  
-[ISteamUserStats#RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
+[ISteamUserStats#RequestUserStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestUserStats)
 
 ## ResetAllStats
 > ResetAllStats(achievementsToo as integer) as integer
@@ -1048,7 +1048,8 @@ _This method should only be used when HasUserStatsReceivedResponse has returned 
 **Returns:** 1 when the call is successful; otherwise 0.
 
 **Reference:**  
-[ISteamUserStats#UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)
+[ISteamUserStats#UserStatsReceived_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsReceived_t)  
+[steam_api#EResult](https://partner.steamgames.com/doc/api/steam_api#EResult)
 
 ## GetUserStatsReceivedUser
 > GetUserStatsReceivedUser() as integer
@@ -1069,6 +1070,9 @@ Checks to see whether user stats have been initialized after a RequestCurrentSta
 
 **Returns:** 1 when users stats are initialized; otherwise 0.
 
+**Reference:**  
+[ISteamUserStats#RequestCurrentStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestCurrentStats)
+
 ## StatsInitializedForUser
 > StatsInitializedForUser(hSteamID as integer) as integer
 > * _hSteamID_ - The Steam ID handle of the user to check.  
@@ -1076,6 +1080,9 @@ Checks to see whether user stats have been initialized after a RequestCurrentSta
 Checks to see whether a user's stats have been initialized after a RequestUserStats call.
 
 **Returns:** 1 when the user's stats are initialized; otherwise 0.
+
+**Reference:**  
+[ISteamUserStats#RequestUserStats](https://partner.steamgames.com/doc/api/ISteamUserStats#RequestUserStats)
 
 ## HasUserStatsUnloadedResponse
 > HasUserStatsUnloadedResponse() as integer
@@ -1125,5 +1132,6 @@ _This method should only be used when HasUserStatsStoredResponse has returned 1.
 **Returns:** 1 when the call is successful; otherwise 0.
 
 **Reference:**  
-[ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
+[ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)  
+[steam_api#EResult](https://partner.steamgames.com/doc/api/steam_api#EResult)
 
