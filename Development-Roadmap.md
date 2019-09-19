@@ -19,6 +19,10 @@ Development will roughly follow this progression.
 | [ISteamMatchmakingServers](https://partner.steamgames.com/doc/api/ISteamMatchmakingServers) | Follows in the same line as ISteamGameServer. |
 | ~~[ISteamMusic](https://partner.steamgames.com/doc/api/ISteamMusic)~~ | ~~Not very useful, but it looks easy to implement.~~ DONE in v1.3.1 |
 | [ISteamNetworking](https://partner.steamgames.com/doc/api/ISteamNetworking) | Needed for P2P multiplayer. |
+| [ISteamNetworkingSockets](https://partner.steamgames.com/doc/api/ISteamNetworkingSockets) | ? |
+| [ISteamNetworkingUtils](https://partner.steamgames.com/doc/api/ISteamNetworkingUtils) | ? |
+| [ISteamParties](https://partner.steamgames.com/doc/api/ISteamParties) | ? |
+| [ISteamRemotePlay](https://partner.steamgames.com/doc/api/ISteamRemotePlay) | ? |
 | ~~[ISteamRemoteStorage](https://partner.steamgames.com/doc/api/ISteamRemoteStorage)~~ | ~~There are a lot of commands in this, but many are also deprecated.  See what can easily be added to the plugin.~~ DONE in v1.5 |
 | [ISteamUGC](https://partner.steamgames.com/doc/api/ISteamUGC) | Steam Workshop.  This is a pretty specialized and involved interface. |
 | ~~[ISteamUtils](https://partner.steamgames.com/doc/api/ISteamUtils)~~ | ~~Many of these functions are only useful inside the plugin, but see if any can be exported.~~ DONE in v1.4.1 |
