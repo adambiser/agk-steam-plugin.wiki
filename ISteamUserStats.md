@@ -1129,9 +1129,8 @@ Returns whether the call was successful for the current UserStatsStored_t callba
 
 _This method should only be used when HasUserStatsStoredResponse has returned 1._
 
-**Returns:** 1 when the call is successful; otherwise 0.
+**Returns:** [An EResult value.](https://partner.steamgames.com/doc/api/steam_api#EResult)
 
 **Reference:**  
-[ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)  
-[steam_api#EResult](https://partner.steamgames.com/doc/api/steam_api#EResult)
+[ISteamUserStats#UserStatsStored_t](https://partner.steamgames.com/doc/api/ISteamUserStats#UserStatsStored_t)
 
