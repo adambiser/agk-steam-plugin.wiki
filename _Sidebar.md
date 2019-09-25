@@ -12,6 +12,7 @@
 * [[ISteamMatchmaking]]
 * [[ISteamMusic]]
 * [[ISteamRemoteStorage]]
+* [[ISteamScreenshots]]
 * [[ISteamUser]]
 * [[ISteamUserStats]]
 * [[ISteamUtils]]
