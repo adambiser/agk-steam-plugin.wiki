@@ -211,7 +211,7 @@ Gets the bytes downloaded of the download progress for DLC.
 
 _Note: Steamworks returns an unsigned 64-bit integer, but AppGameKit only supports signed 32-bit integers.  Files larger than 2 GB will cause problems._
 
-**Returns:** A JSON string of the download progress.
+**Returns:** The number of bytes downloaded.
 
 **Reference:**  
 [ISteamApps#GetDlcDownloadProgress](https://partner.steamgames.com/doc/api/ISteamApps#GetDlcDownloadProgress)
@@ -224,7 +224,7 @@ Gets the bytes total of the download progress for DLC.
 
 _Note: Steamworks returns an unsigned 64-bit integer, but AppGameKit only supports signed 32-bit integers.  Files larger than 2 GB will cause problems._
 
-**Returns:** A JSON string of the download progress.
+**Returns:** The total size of the download in bytes.
 
 **Reference:**  
 [ISteamApps#GetDlcDownloadProgress](https://partner.steamgames.com/doc/api/ISteamApps#GetDlcDownloadProgress)

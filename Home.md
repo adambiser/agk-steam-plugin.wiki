@@ -1,10 +1,14 @@
 # Installing the Plugin
 1. Add the Plugin to the AGK IDE. Copy [the SteamPlugin folder from inside the AGKPlugin folder of this project](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into the "Tier 1\Compiler\Plugins" folder where App Game Kit 2 is installed on your system.
-2. Copy [the steam_api.dll file (steam_api64.dll for 64-bit) from one of the example project folders](https://github.com/adambiser/agk-steam-plugin/tree/master/Examples/Achievements%20and%20Stats) into your project folder.
-3. Create a steam_appid.txt file in your project folder.  This file should only contain the app id for your game that was assigned by Steamworks. 
-4. [Make the steam_api.dll (steam_api64.dll for 64-bit) and steam_appid files read only](https://www.wikihow.com/Make-a-File-Read-Only) because the IDE will try to delete them both when your game closes.  This step is only needed for running from the IDE.  Running the project straight from its EXE does not do this.
+2. Create a steam_appid.txt file in your project folder.  This file should only contain the app id for your game that was assigned by Steamworks.
+3. Copy the contents of [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into your project folder.
+4. [Make steam_api.dll (steam_api64.dll for 64-bit) and steam_appid files read only](https://www.wikihow.com/Make-a-File-Read-Only) because the IDE will try to delete them both when your game closes.  This step is only needed for running from the IDE.  Running the project straight from its EXE does not do this.
 
-The AGK site has [a complete guide to creating, installing, and using AGK plugins](https://www.appgamekit.com/documentation/guides/14_plugins.htm) that you might find useful if you're new to them.
+## Notes on Linux
+In order for your game to use this plugin, it will need to be executed using the shell script found in [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin/GameFolder). 
+This script sets up the Steam environment variables needed to use the Steamworks API.
+
+To develop using this plugin on Linux, copy [AGKPlugin/AGK64SteamPlugin.sh](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into your AGKLinux folder and use it to start the IDE.
 
 # Using the Plugin
 
@@ -23,7 +27,7 @@ At the end of your program, you should call `Shutdown()` to shut down the Steam 
 Doing so will cause the Steam API to find and use the IDE's app id instead of your project's app id.
 
 ## Debugging with the Plugin
-In order to debug while using this plugin, place a copy of the steam_api.dll and steam_appid.txt files into the "App Game Kit 2\Tier 1\Compiler\interpreters" folder.
+In order to debug while using this plugin, place a copy of the [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) folder and your steam_appid.txt files into the "App Game Kit 2\Tier 1\Compiler\interpreters" folder.
 
 ## Example
 Here's a bare minimum example for using the plugin.
