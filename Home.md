@@ -4,14 +4,7 @@
 3. Copy the contents of [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into your project folder.
 4. [Make steam_api.dll (steam_api64.dll for 64-bit) and steam_appid files read only](https://www.wikihow.com/Make-a-File-Read-Only) because the IDE will try to delete them both when your game closes.  This step is only needed for running from the IDE.  Running the project straight from its EXE does not do this.
 
-## Notes on Linux
-In order for your game to use this plugin, it will need to be executed using the shell script found in [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin/GameFolder). 
-This script sets up the Steam environment variables needed to use the Steamworks API.
-
-To develop using this plugin on Linux, copy [AGKPlugin/AGK64SteamPlugin.sh](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into your AGKLinux folder and use it to start the IDE.
-
 # Using the Plugin
-
 The first thing that needs to be done is to import the plugin into the your project:
 
 `#import_plugin SteamPlugin As Steam`
@@ -22,9 +15,21 @@ The Steam API relies upon [asynchronous callbacks](https://github.com/adambiser/
 
 At the end of your program, you should call `Shutdown()` to shut down the Steam API.
 
-## Important!
+## On Linux
+In order for your game to use this plugin, it will need to be executed using the shell script found in [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin/GameFolder). 
+This script sets up the Steam environment variables needed to use the Steamworks API.
+
+To develop using this plugin on Linux, copy [AGKPlugin/AGK64SteamPlugin.sh](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) into your AGKLinux folder and use it to start the IDE.
+
+## For Steam Users
 **Do not run the AGK IDE from the Steam client when using this plugin!**  
 Doing so will cause the Steam API to find and use the IDE's app id instead of your project's app id.
+
+### Steam Version of AppGameKit Studio for Windows
+As of a [unaccounced update on January 24, 2022](https://steamdb.info/depot/1024641/history/?changeid=M:790996709495353675), the Steam version of AppGameKit Studio for Windows now utilizes the Steam DRM and must be run from the Steam client.
+This change makes it incompatible with the plugin since the IDE's app id will be used.
+
+[Try contacting TheGameCreators](https://www.thegamecreators.com/contact) to request a DRM-free version of the IDE be added to your TheGameCreators account.
 
 ## Debugging with the Plugin
 In order to debug while using this plugin, place a copy of the [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) folder and your steam_appid.txt files into the "App Game Kit 2\Tier 1\Compiler\interpreters" folder.
@@ -82,4 +87,4 @@ Since AGK does not have a boolean variable type, the plugin uses integers where 
 
 Since plugins cannot return class instances or have them as parameter values, the plugin maintains an internal array of the CSteamID objects and returns a 1-based index position that the AGK code can use instead.  These index positions are also called **handles** within the command reference.
 
-A CSteamID of 0 represents k_steamIDNil, which is a null and invalid steam ID and is useful for determining the success of some commands.
+A CSteamID of 0 represents `k_steamIDNil`, which is a null and invalid steam ID and is useful for determining the success of some commands.
