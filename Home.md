@@ -26,8 +26,7 @@ To develop using this plugin on Linux, copy [AGKPlugin/AGK64SteamPlugin.sh](http
 Doing so will cause the Steam API to find and use the IDE's app id instead of your project's app id.
 
 ### Steam Version of AppGameKit Studio for Windows
-As of a [unaccounced update on January 24, 2022](https://steamdb.info/depot/1024641/history/?changeid=M:790996709495353675), the Steam version of AppGameKit Studio for Windows now utilizes the Steam DRM and must be run from the Steam client.
-This change makes it incompatible with the plugin since the IDE's app id will be used.
+As of a [unaccounced update on January 24, 2022](https://steamdb.info/depot/1024641/history/?changeid=M:790996709495353675), the Steam version of AppGameKit Studio for Windows now utilizes the Steam DRM and the IDE must be run from the Steam client thus making this version incompatible with the plugin.
 
 [Try contacting TheGameCreators](https://www.thegamecreators.com/contact) to request a DRM-free version of the IDE be added to your TheGameCreators account.
 
