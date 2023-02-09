@@ -31,7 +31,13 @@ As of a [unaccounced update on January 24, 2022](https://steamdb.info/depot/1024
 [Try contacting TheGameCreators](https://www.thegamecreators.com/contact) to request a DRM-free version of the IDE be added to your TheGameCreators account.
 
 ## Debugging with the Plugin
-In order to debug while using this plugin, place a copy of the [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin) folder and your steam_appid.txt files into the "App Game Kit 2\Tier 1\Compiler\interpreters" folder.
+In order to debug while using this plugin, place a copy of the files from [AGKPlugin/GameFolder](https://github.com/adambiser/agk-steam-plugin/tree/master/AGKPlugin/GameFolder) as well as your steam_appid.txt file into AppGameKit's interpreter folder.
+
+For Classic, that folder is: "App Game Kit 2\Tier 1\Compiler\interpreters"
+
+For Studio, that folder is: "AppGameKit Studio\media\interpreters"
+
+Due to the nature of debugging, you shouldn't use `RestartAppIfNecessary()` and you'll need to change your steam_appid.txt file to match the project you're currently debugging.
 
 ## Example
 Here's a bare minimum example for using the plugin.
